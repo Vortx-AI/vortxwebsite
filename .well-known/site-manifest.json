@@ -1,8 +1,8 @@
 {
   "schema": "vortx.site_manifest.v1",
-  "cid": "4p2jhvwdl2ebiair6kdt6yztpwzrjl3yrmqah5dj23af3fuy7jvq",
-  "commit": "ef6a04000881ffb180265e9acffd11ae0ae6d900",
-  "generated_at": "2026-12-04T16:33:37Z",
+  "cid": "tt77z7me57sm7vrrynpv77am4hovag5dw246ea4btzac7ggtkdpq",
+  "commit": "937d4c30270e8263e72a28cfde7a8850ffe8a34e",
+  "generated_at": "2026-12-04T16:53:57Z",
   "files": {
     ".nojekyll": {
       "blake3": "v4jutopv7gq2nicajxvdnxgjjgn4wjojvxarfn6mtkj4vza7gjra",
@@ -681,16 +681,16 @@
       "bytes": 14114
     },
     "home-v2.css": {
-      "blake3": "ul42qfl2slyqxayjvoho3sgmsczsaobytoqjcczwq4nwam55yqlq",
-      "bytes": 20305
+      "blake3": "ubgzqmz6jlcpgotvssnwta6bqgbp4ivrn43t66irlq3pakymht6a",
+      "bytes": 22375
     },
     "home.css": {
       "blake3": "qjwoiowa6nini32tgi26uxczfschrtwixobqevnr7fxdlefejctq",
       "bytes": 77121
     },
     "index.html": {
-      "blake3": "kmxewykup2266cs5cmligpvexomzmc4tffyiharlmrm6hitkazsq",
-      "bytes": 29176
+      "blake3": "zxonesrkkjyrzj3lo4c6lgf3mqjtcwjtsud6hnh5njkaz2bqdcfq",
+      "bytes": 30330
     },
     "js/agents.js": {
       "blake3": "opkegrbp6gyyjgl7lv62vj3ajcjnrtiegbdt2q3ft3wcoapg3gra",
@@ -733,8 +733,8 @@
       "bytes": 52318
     },
     "js/home.js": {
-      "blake3": "doaeuag3ny75x2mk5k25lfpejysudy6opgnr5yjv4p2t3f5tibma",
-      "bytes": 6950
+      "blake3": "5atjdaim7hrqyknxleaq4qh3eckso7qvawbevjpjv237wbdt3iea",
+      "bytes": 7119
     },
     "js/ladder.js": {
       "blake3": "7c5rv6b2dt7bfevydbhgi4xbj3r4djkkmcu6z2bg4wyan5mg5nja",
@@ -797,7 +797,7 @@
       "bytes": 64055
     },
     "llms.txt": {
-      "blake3": "lgmhvmhgfqns5vqnmopt5if3oqlm7fzxyh7wo7mezyjt6bu6r7wa",
+      "blake3": "klsxopxkwu42kyotk4ebatk3etav7g36moyoglay5ie7fulhqq5q",
       "bytes": 7568
     },
     "llms/ask.txt": {
@@ -821,8 +821,8 @@
       "bytes": 4016
     },
     "llms/pages.txt": {
-      "blake3": "befldqxut7dulolidaajpz6sjjhkxp75u6wruslzldc4sdfvtpma",
-      "bytes": 2694
+      "blake3": "qe345nmk4wrwqims6o35b4sh4r5qfkdyyv23osu2fjocbbcajwca",
+      "bytes": 2806
     },
     "llms/plug.txt": {
       "blake3": "ztm3edhnxnjvga5rv6wglxdwtpfg6yyo775tpsqzxvbtsz4tabhq",
