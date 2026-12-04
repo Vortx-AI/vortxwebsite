@@ -14,7 +14,7 @@ count     tools           emem_tools at https://emem.dev/mcp
 read      emem.dev        https://emem.dev  open, Apache-2.0  source=https://github.com/Vortx-AI/emem
 deploy    geo.qa          https://geo.qa  your cameras, drones, satellites and sensors, in a private tenancy; only your agents read it; boundary enforced per organisation in code; priced on request (avijeet@vortx.ai)
 prove     eudr.dev        https://eudr.dev  live, a plugin in ChatGPT and Claude: forest loss after 31 Dec 2020 on a plot, with a receipt an auditor re-checks
-check     propcheck.dev   https://propcheck.dev  in development: flood, heat and land-change history of an address
+check     propcheck.dev   in development, not live yet: flood, heat and land-change history of an address
 
 ## ladder (0 is the idea, 9 is the goal; the homepage shows each rung's proof)
 done      0-5             the idea, basic principles, the concept, proof of concept, parts tested together, working in the real world

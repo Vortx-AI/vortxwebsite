@@ -38,6 +38,8 @@
 .sh-h { margin: 0 0 12px; font: 500 13px/1.2 var(--sh-mono); color: var(--sh-muted); letter-spacing: normal; text-transform: none; }
 .sh-col a { display: block; padding: 3px 0; color: var(--sh-text); text-decoration: none; }
 .sh-col a:hover { color: var(--sh-blue); }
+.sh-soon { display: block; padding: 3px 0; color: var(--sh-muted); }
+.sh-soon small { display: block; font: 500 11px/1.4 var(--sh-mono); color: var(--sh-muted); opacity: 0.8; }
 .sh-release { margin: 32px 0 0; color: var(--sh-muted); font-size: 13px; overflow-wrap: anywhere; }
 .sh-release a { color: var(--sh-blue); font: 0.95em var(--sh-mono); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; font-variant-ligatures: none; }
 .sh-release code { font: inherit; color: inherit; }
