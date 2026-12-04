@@ -5,7 +5,7 @@
 ## plug
 call      emem            https://emem.dev/mcp  transport=streamable-http  key=none  account=none
 mention   @emem           ChatGPT app  https://chatgpt.com/plugins/plugin_asdk_app_6a6a0832a59081918b19aec0ddf9ec77
-add       emem            Claude Code  `claude mcp add --transport http emem https://emem.dev/mcp` · Claude: add the emem plugin from the directory and type @emem, or add https://emem.dev/mcp as a custom connector
+add       emem            Claude Code  `claude mcp add --transport http emem https://emem.dev/mcp` · Claude: add the emem plugin (https://claude.ai/customize/plugins/id/45656313-c992-45e0-9707-56186689db56%40anthropic-plugin-directory?via=directory) and type @emem, or add https://emem.dev/mcp as a custom connector
 connect   emem            Salesforce Agentforce, as a remote MCP server  url=https://emem.dev/mcp  key=none  how=https://www.salesforce.com/agentforce/mcp-support/
 install   emem            GitHub MCP Registry, one click for VS Code and Copilot  https://github.com/mcp/Vortx-AI/emem
 configure emem            .vscode/mcp.json  {"servers":{"emem":{"type":"http","url":"https://emem.dev/mcp"}}}
