@@ -1,8 +1,8 @@
 {
   "schema": "vortx.site_manifest.v1",
-  "cid": "ffywzbkp5t5ljnos4haslteedbe254alypce6ree4zxxlsazcdka",
-  "commit": "a0f4291fba6f9a5aef8ea8a7defbcb53ca81686e",
-  "generated_at": "2026-12-04T18:34:58Z",
+  "cid": "gl2yqsmgsexppbvqivtvpkozcpdbnrn3duglf3b3wqqfdzxe7dba",
+  "commit": "dde9603b29ff61bfbc3523ea55180daa93663915",
+  "generated_at": "2026-12-04T21:03:38Z",
   "files": {
     ".nojekyll": {
       "blake3": "v4jutopv7gq2nicajxvdnxgjjgn4wjojvxarfn6mtkj4vza7gjra",
@@ -13,8 +13,8 @@
       "bytes": 9909
     },
     ".well-known/facts.json": {
-      "blake3": "vrn4cov5cx3co5ykcacunccksnwmk4fpcppp3th7t5arrzwakh4a",
-      "bytes": 5611
+      "blake3": "f2zri4bjxtgsaan5sb25khahphugk3bytuzttyaez7o3nf2wadxq",
+      "bytes": 5646
     },
     "404.html": {
       "blake3": "mz3bo2skmmmuknv3h2726funrgpgb32nq7fgqw2vnlkw4ix7apsa",
@@ -689,12 +689,12 @@
       "bytes": 702
     },
     "home-v2.css": {
-      "blake3": "vur6y3nm5tet46tpqmuek3zllv2amcrvhrerdot5kikarkzioxeq",
-      "bytes": 22115
+      "blake3": "yyxh62u3klfu2rrbvy7xh3lmcqmdyxaynhxb4qffj53wi5fle56q",
+      "bytes": 21744
     },
     "index.html": {
-      "blake3": "3ej3svqq5bgyedetqjd2rrwgts5qgfa4rows4gcrhrp676prpywa",
-      "bytes": 32583
+      "blake3": "a2zddqpez5bfowus4gvozqjq35slwizqeionasd7qkhlickhylwq",
+      "bytes": 32314
     },
     "js/encoder.js": {
       "blake3": "tcweuu5uyz56jzx2srkmwxn5sd2rshiievclo3murcxew3ebenla",
