@@ -16,7 +16,7 @@ read      /lab/             RLVR, the lab: tasks open now (live), the task, the 
 news      /press/           every release, upgrade and listing, dated; each date re-read live from the record that owns it; as data: /data/timeline.json
 watch     /press/#watch     the story on camera from the Seraphim Space pitch (Vimeo, 19 Jun 2025), in five chapters
 check     /trust/           one signed reading (Keylong, 25 Sep 2026), checked live in the browser
-go        products          https://emem.dev · https://geo.qa · https://eudr.dev · https://propcheck.dev, each on its own site
-retired   old pages         /emem/ /geo-qa/ /eudr/ /propcheck/ forward to their sites; /spatial-ai/ to /#story; /proof/ to /trust/; /demos/ and /research/ to /lab/
+go        products          https://emem.dev · https://geo.qa · https://eudr.dev, each on its own site; propcheck.dev is in development, not live yet
+retired   old pages         /emem/ /geo-qa/ /eudr/ forward to their sites; /propcheck/ to /#try until it launches; /spatial-ai/ to /#story; /proof/ to /trust/; /demos/ and /research/ to /lab/
 reach     /contact.html · /terms.html · /privacy.html · /refund.html · /shipping.html
 define    /prose/<cid26>.md the glossary: every term and verb on the site, one meaning each (its name is in llms.txt)

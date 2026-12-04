@@ -26,7 +26,7 @@ FOOT = [
     ("Read", [("RLVR", "/lab/"), ("Whitepaper", "https://doi.org/10.5281/zenodo.20706893"),
               ("Poster", "/research/emem-poster-bifold-esa-2026-10-19.pdf"), ("Press", "/press/"), ("Trust", "/trust/")]),
     ("Products", [("emem", "https://emem.dev"), ("geo.qa", "https://geo.qa"), ("eudr.dev", "https://eudr.dev"),
-                  ("propcheck.dev", "https://propcheck.dev")]),
+                  ("propcheck.dev", None)]),  # None: not live yet, shown as text
     ("Build", [("GitHub", "https://github.com/Vortx-AI/emem"), ("Protocol", "https://emem.dev/docs/protocol.html"), ("MCP server", "https://emem.dev/mcp"),
                ("Verify a receipt", "https://emem.dev/verify"), ("llms.txt", "/llms.txt"), ("agents.md", "/agents.md")]),
     # operational: this column stays exactly as it is
@@ -73,7 +73,7 @@ def header(rel):
 
 def footer(rel):
     cols = "".join(
-        f'\n        <div class="sh-col"><p class="sh-h">{name}</p>' + "".join(f'<a href="{h}">{t}</a>' for t, h in items) + "</div>"
+        f'\n        <div class="sh-col"><p class="sh-h">{name}</p>' + "".join(f'<a href="{h}">{t}</a>' if h else f'<span class="sh-soon">{t}<small>in development</small></span>' for t, h in items) + "</div>"
         for name, items in FOOT)
     return ("<!-- shell:footer -->\n"
             '  <footer class="sh-foot">\n'
