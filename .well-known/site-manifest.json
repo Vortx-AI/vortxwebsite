@@ -1,8 +1,8 @@
 {
   "schema": "vortx.site_manifest.v1",
-  "cid": "xgtw4vt2zrw7wamlx5tdhwc7tlp6gktiv2gedpvkphcdlbxv7pta",
-  "commit": "073997d679b6d0d471cae6abd56e63f17338ac2c",
-  "generated_at": "2026-12-04T17:26:12Z",
+  "cid": "jgcmsvvc3dkecuymro4pmfue264iq4epkzsc7hpompj3lfdxf75a",
+  "commit": "6eef45b9536026a9edbe386ec5f516210fe41fb5",
+  "generated_at": "2026-12-04T17:35:14Z",
   "files": {
     ".nojekyll": {
       "blake3": "v4jutopv7gq2nicajxvdnxgjjgn4wjojvxarfn6mtkj4vza7gjra",
@@ -17,7 +17,7 @@
       "bytes": 3796
     },
     "404.html": {
-      "blake3": "2vx5j6uppentzr4zfczvx24k5e2m37fhvxbrl33v5umgndqt3vvq",
+      "blake3": "7pnvop2yulr5x5zk3qbgy73v4edt6ikfxsyey4zm6xmqeycg4rpa",
       "bytes": 9020
     },
     "CNAME": {
@@ -25,8 +25,8 @@
       "bytes": 8
     },
     "agents.md": {
-      "blake3": "ii6kn6moityghwsuwdswqvq6kkii3kss4dthpo5t4542rvvebbfq",
-      "bytes": 10305
+      "blake3": "wejo6e525q2obmrf4h4od2shluifcswrfgxgq5ig3gqerrrtgf2a",
+      "bytes": 10350
     },
     "apple-touch-icon.png": {
       "blake3": "tmchv7hjynhrjydegkd3acu7oa3qh372hxubq42iwxv2zs3fy2pq",
@@ -641,7 +641,7 @@
       "bytes": 55044
     },
     "contact.html": {
-      "blake3": "tntsq523rjb6dbpw3bxqy6y6jw6nxf4f7xwwukcobe2uhqmapmtq",
+      "blake3": "636wryjvyp7qt3mg4ykczqhpigoagiesi2wzilynighy46vyjxoa",
       "bytes": 11997
     },
     "content/words.md": {
@@ -665,8 +665,8 @@
       "bytes": 12023
     },
     "data/timeline.json": {
-      "blake3": "nyo6mtf47xlo2pqrijidpkokk7kau6yj2aurrwka546uj6rgtjqq",
-      "bytes": 41373
+      "blake3": "gn77uv75woantvjyuvfwk62bikf3r4nck73tlud3rwsamuxsd7dq",
+      "bytes": 41402
     },
     "data/tle-sentinel-2.txt": {
       "blake3": "fvda6qc2zwwhhipfloc6snhe77q2lcytxayqiuuoyy6ftdmmx2eq",
@@ -677,11 +677,11 @@
       "bytes": 752
     },
     "emem/index.html": {
-      "blake3": "6rqefqxu6tg6kkdoffttm5ziw77yjow2qi5zwxgsrvws6kgppzwa",
+      "blake3": "rvmrl2sag4fg2lanbxshjo7cnourjdzu25xprxf6qpt6roafvvuq",
       "bytes": 33263
     },
     "eudr/index.html": {
-      "blake3": "a5q5mmvghnr7tt2mm7pnli7qr66pjx2dc6i5xvp2z6gl4g35ygkq",
+      "blake3": "zeecwvt2nkxurv5y5dnfkzjodsqdp7lvqpqj7hcz6fz5cgcfzl7q",
       "bytes": 15160
     },
     "favicon.ico": {
@@ -689,20 +689,20 @@
       "bytes": 4286
     },
     "geo-qa/index.html": {
-      "blake3": "amkintwzldf2e2f2opnwjdq63xwkoncb3nxcmjay7ersv52nkcpq",
+      "blake3": "4mx5a3idorzahgzpcj6cidqop3jsizwuvieyrvoxjxz2chilemkq",
       "bytes": 14316
     },
     "home-v2.css": {
-      "blake3": "q56m2po6yi5aqy5uctesowc7a4a3nebf35roeciobzgdl6bypvdq",
-      "bytes": 23606
+      "blake3": "envwfymsndblkup2tkwfcferv66y6b4neu23nlkivkd5ccnnyg5q",
+      "bytes": 23679
     },
     "home.css": {
       "blake3": "qjwoiowa6nini32tgi26uxczfschrtwixobqevnr7fxdlefejctq",
       "bytes": 77121
     },
     "index.html": {
-      "blake3": "xrj6zojqov6czdylorpk6vfs2cw56m65p5hksw2o2hkm6rwy2xmq",
-      "bytes": 31574
+      "blake3": "ytcqx3raacukhfo6clw5cifilhwrkog3oxsbqc5o7ukfgirgruyq",
+      "bytes": 32108
     },
     "js/agents.js": {
       "blake3": "opkegrbp6gyyjgl7lv62vj3ajcjnrtiegbdt2q3ft3wcoapg3gra",
@@ -805,12 +805,12 @@
       "bytes": 6379
     },
     "lab/index.html": {
-      "blake3": "h7wjwpsre5cmiqx73yw36i4vyaz5v4l7bc7hb75cjfvaqwsfxxfq",
+      "blake3": "fruezu7ihkfdpqzavft4mlnf4vnbgqswslu2piehi74zwla4ynaa",
       "bytes": 64119
     },
     "llms.txt": {
-      "blake3": "ufzscngsx47hlyw3g3nv5labibqntbsq2lz2idksoypbv7mxzwmq",
-      "bytes": 7824
+      "blake3": "y7zmben2kdyixwvzmmwb3osek4qjl2yqodoepcgsqomsttsgzodq",
+      "bytes": 7971
     },
     "llms/ask.txt": {
       "blake3": "vh26c7hyrdefcwjs3obim7h7hxssrrwfhksdinf2am5wtais7cua",
@@ -833,8 +833,8 @@
       "bytes": 4010
     },
     "llms/pages.txt": {
-      "blake3": "mvuux5jnodbqku6q6r5ptsd3zzzomed56bope6ewusw4o4jlcnca",
-      "bytes": 2828
+      "blake3": "wpxrxflfzofhfhiejv23vsktm2q222mw5qmuaqrjxbyjj4vje2la",
+      "bytes": 2973
     },
     "llms/plug.txt": {
       "blake3": "ztm3edhnxnjvga5rv6wglxdwtpfg6yyo775tpsqzxvbtsz4tabhq",
@@ -857,27 +857,27 @@
       "bytes": 2277
     },
     "log/index.html": {
-      "blake3": "hu3ucy22b57hlseff2fjzfip5omvn32wvomtrbdnqlmaj6pjupmq",
+      "blake3": "2ob3xjia4m4pt4wmrtl7b5sj7dbwp6yc2xucuhocskhlbxfyzq3a",
       "bytes": 1060
     },
     "press/index.html": {
-      "blake3": "vt4kdbfwvrtu3aj2o7jnfuxzycs6gemfhwtsn4o3ibte73c7bbhq",
-      "bytes": 90088
+      "blake3": "k3rdpbcnsy3fwhpa3eg73stekk324wleowcs5w3lelrxaunq27xa",
+      "bytes": 90117
     },
     "press/press.css": {
       "blake3": "jgwyvy3h46zeivnyk47smfirvbgjkjo25vg6mqlbibraso6s5mca",
       "bytes": 16200
     },
     "privacy.html": {
-      "blake3": "ff7uwgvci6finr26ododbov7lg32fuawwfczumg2czbral5vnpcq",
+      "blake3": "wl24oqfat7dmzd73jhcgxhdyrasuzih57wdqseswiazhalchzkiq",
       "bytes": 15828
     },
     "proof/index.html": {
-      "blake3": "i6vkfw3m2iunoxddhipmdzdrshfk2q3n6gbd2dgjhouu3uiauvxa",
+      "blake3": "zzg2lv56wpt7iiuylwdlvnanlpfg4f546mz4kogajkpkhoxtnucq",
       "bytes": 42337
     },
     "propcheck/index.html": {
-      "blake3": "u74bo6ruylys37gijp3mdi77xn7dvqfa2pwaxelmazl47erxtsjq",
+      "blake3": "hktd7asctguxjqalloos67suam7lmz5lg2mwj7u4pbfpqaarelpa",
       "bytes": 15512
     },
     "prose/njj3qbsmkzl2amub7vqfovnr7m.md": {
@@ -885,7 +885,7 @@
       "bytes": 13504
     },
     "refund.html": {
-      "blake3": "5ufoc3ft33aqfdfs6bltu7fnepxa6na4pytm3bjywdmteg7isrsa",
+      "blake3": "2sr2sklssrv2k3xmybmebi757ggmsplr6b3cgnjknqplid5fqsgq",
       "bytes": 12286
     },
     "research/emem-poster-bifold-esa-2026-10-19.pdf": {
@@ -893,15 +893,23 @@
       "bytes": 2409178
     },
     "research/index.html": {
-      "blake3": "zgyqvd5eli4orwsy2yiuq25kxirabebvlxdiegcxsmoe4cjz3zhq",
+      "blake3": "fkbhefagqptdcsmv6gcgxso6xanqu7qfxop4k3zik6ojayunhbrq",
       "bytes": 29640
+    },
+    "research/rlvr/index.html": {
+      "blake3": "kqrzlyednny2p6cuaqwhyazt4cwajwvsid4v4vowjgxeuwvqvnpq",
+      "bytes": 14779
+    },
+    "research/rlvr/rlvr.css": {
+      "blake3": "wpi4ig52asngtausurz45b4dvvzaywi3xwz75vczde42fnbc4huq",
+      "bytes": 5249
     },
     "robots.txt": {
       "blake3": "wekcptwfqvbg4rcu3yegchpojqcgzyz67of6l265f43tnm3finbq",
       "bytes": 61
     },
     "shipping.html": {
-      "blake3": "6et442rxkb5jmrj5qmzin2yjpge2e5zqm3fs6qjohnjscjscqzca",
+      "blake3": "eyqtfmghvslsg7z5qytzlabj7s4eqv6kskpx2p4j57xa5vy3he5a",
       "bytes": 11981
     },
     "site.css": {
@@ -909,11 +917,11 @@
       "bytes": 47679
     },
     "sitemap.xml": {
-      "blake3": "zkhpxywr5qiq6fuqmeyj5vox2loiljpoeud2cq24c3f3n7w5kloa",
-      "bytes": 2289
+      "blake3": "kmycxijhqqngq2czmvotwojwgsrwwn6axp23nbkqgjchzz2vnsva",
+      "bytes": 2452
     },
     "spatial-ai/index.html": {
-      "blake3": "by2fnnjrity6wbxc2zjlredc7dhzi7kbtro7j3qz22r4snjiknea",
+      "blake3": "eosadqya3pioletc3n67lm4cu4stlpzb3adyjktqldgxyxx24l6a",
       "bytes": 24010
     },
     "style.css": {
@@ -921,11 +929,11 @@
       "bytes": 110758
     },
     "terms.html": {
-      "blake3": "fgyh4l2arks4lp76hu4kuvxtnbp4decxur5rn6v23warnihik67a",
+      "blake3": "nu6aes7heswtlcn3oosjosfm75svkujgsbe24wj7ikcvh7myvimq",
       "bytes": 13402
     },
     "trust/index.html": {
-      "blake3": "zmogwglodxznilpp23mfxobacshrabc4dtytrvvyoy34f6udwlhq",
+      "blake3": "cfxubjnlxi7j57rhvb56irjkvcw7bydvlsbxhh2gjhln4avtnsva",
       "bytes": 9164
     },
     "trust/trust.css": {
