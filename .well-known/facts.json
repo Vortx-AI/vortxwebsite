@@ -53,7 +53,7 @@
     },
     "site.sample.token_bytes": {
       "value": 43,
-      "source": "https://vortx.ai/#how",
+      "source": "https://vortx.ai/lab/#how",
       "derive": "len(utf8('emem:tree:twlpco5kin6qlz5eplt2pjm7n4#row=68')), the token the home page's satellite run sends",
       "kind": "structural"
     },
@@ -68,11 +68,11 @@
     { "fact": "emem.token_types", "file": "proof/index.html", "pattern": "nine token shapes" },
     { "fact": "emem.token_types", "file": "llms/token.txt", "pattern": "nine token shapes" },
     { "fact": "emem.token_types", "file": "emem/index.html", "pattern": "Nine kinds of" },
-    { "fact": "emem.fanout_min_readings", "file": "index.html", "pattern": "twenty-plus signed readings" },
+    { "fact": "emem.fanout_min_readings", "file": "lab/index.html", "pattern": "twenty-plus signed readings" },
     { "fact": "emem.fanout_min_readings", "file": "agents.md", "pattern": "twenty-plus signed readings" },
-    { "fact": "site.sample.file_size", "file": "index.html", "pattern": "<b>{value}</b>" },
-    { "fact": "site.sample.raw_context_tokens", "file": "index.html", "pattern": "<b>{value}</b>" },
-    { "fact": "site.sample.token_bytes", "file": "index.html", "pattern": "<b>{value} bytes</b>" },
-    { "fact": "site.listings", "file": "index.html", "pattern": "All {value} listings" }
+    { "fact": "site.sample.file_size", "file": "lab/index.html", "pattern": "<b>{value}</b>" },
+    { "fact": "site.sample.raw_context_tokens", "file": "lab/index.html", "pattern": "<b>{value}</b>" },
+    { "fact": "site.sample.token_bytes", "file": "lab/index.html", "pattern": "<b>{value} bytes</b>" },
+    { "fact": "site.listings", "file": "lab/index.html", "pattern": "All {value} listings" }
   ]
 }
