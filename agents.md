@@ -94,7 +94,7 @@ A device keeps its files and sends tokens. The lab page writes the same note in 
 
 ## Pages on this site
 
-- `/` the homepage: the mission, today's proof (`/#today`), the ladder (`/#ladder`), try it (`/#try`), company, office hours (`/#build`)
+- `/` the homepage, a story in seven scenes: why copies drift (`/#story`), emem and a reading you can check (`/#today`), the ladder (`/#ladder`), try it (`/#try`), company (`/#company`), office hours (`/#build`)
 - `/research/emem-poster-bifold-esa-2026-10-19.pdf` the poster with the measured results
 - `/lab/` the emem lab: the live demos (devices, samples, encode, try @emem). Old homepage links such as `/?s=<cid>` and `/#how` forward here
 - `/proof/` every check, step by step

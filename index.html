@@ -18,7 +18,7 @@
     gtag('config', 'G-D71W1Q8YRZ', { allow_google_signals: false, allow_ad_personalization_signals: false });
   </script>
 
-  <title>Vortx AI · What satellites see, any AI can check</title>
+  <title>Vortx AI · Ground truth, from orbit</title>
   <meta name="description" content="Vortx AI turns each satellite reading into a signed record with a short reference that any AI agent can check back to the source pixel. Next, the same records grade AI: answers locked today, marked by what the planet does tomorrow. Built on emem, open source.">
   <meta name="author" content="Vortx AI Private Limited">
   <meta name="robots" content="index, follow, max-image-preview:large">
@@ -30,14 +30,14 @@
   <meta property="og:site_name" content="Vortx AI">
   <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://vortx.ai/">
-  <meta property="og:title" content="Vortx AI · What satellites see, any AI can check">
+  <meta property="og:title" content="Vortx AI · Ground truth, from orbit">
   <meta property="og:description" content="Each satellite reading becomes a signed record and a short reference. Agents pass the reference, and anyone can check it back to the source pixel.">
   <meta property="og:image" content="https://vortx.ai/assets/home/og-home.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="What satellites see, any AI can check. Three Sentinel-2 views of one spot on Gobind Sagar reservoir: dry in June, under water in October and December 2026.">
+  <meta property="og:image:alt" content="Ground truth, from orbit. Gobind Sagar reservoir in India, seen by Sentinel-2 on 22 October 2026.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Vortx AI · What satellites see, any AI can check">
+  <meta name="twitter:title" content="Vortx AI · Ground truth, from orbit">
   <meta name="twitter:description" content="Signed satellite readings any AI agent can check, back to the source pixel.">
   <meta name="twitter:image" content="https://vortx.ai/assets/home/og-home.jpg">
 
@@ -47,7 +47,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-  
+  <link rel="preload" href="/assets/home/gobind-sagar-2026-06-02.webp" as="image" type="image/webp" media="(min-width: 641px)">
+  <link rel="preload" as="image" type="image/webp" href="/assets/home/plate-2026-10-22-1280.webp" imagesrcset="/assets/home/plate-2026-10-22-1280.webp 1280w, /assets/home/plate-2026-10-22-1920.webp 1920w" imagesizes="100vw">
   <link rel="stylesheet" href="/home-v2.css">
 
   <script type="application/ld+json">
@@ -95,7 +96,7 @@
       <a class="brand" href="/" aria-label="Vortx AI home"><img src="/assets/vortx-logo.png" alt="" width="24" height="24"><span>vortx<b>.ai</b></span></a>
       <button class="menu" type="button" aria-expanded="false" aria-controls="nav" data-menu>Menu</button>
       <nav id="nav" class="nav" aria-label="Main">
-        <a href="#today">Today</a>
+        <a href="#story">Story</a>
         <a href="#ladder">Ladder</a>
         <a href="#try">Try it</a>
         <a href="#company">Company</a>
@@ -106,91 +107,134 @@
 
   <main id="main">
 
+    <!-- 1. The opening: the planet, and the promise -->
     <section class="hero" aria-labelledby="hero-h">
-      <div class="wrap">
-        <h1 id="hero-h">The next source of truth<br> for AI is in orbit.</h1>
-        <div class="hero-text">
-          <p class="lede">Text taught AI to talk. To know the physical world, AI needs something it can check. Satellites see every place, again and again. Vortx turns what they see into signed records that any AI can check, and into tests the planet marks.</p>
-          <ol class="arc">
-            <li><b>Today</b> every reading in emem is signed, and any agent can check it back to the source pixel.</li>
-            <li><b>Next</b> the planet grades AI: answers locked today, marked by what happens tomorrow.</li>
-            <li><b>Then</b> satellites sign what they see at the moment of capture.</li>
-          </ol>
-          <p class="actions"><a class="btn btn-main" href="#ladder">See where we are</a> <a class="btn" href="#try">Try @emem</a></p>
+      <div class="plate" aria-hidden="true">
+        <div class="plate-move">
+          <img src="/assets/home/plate-2026-10-22-1280.webp" srcset="/assets/home/plate-2026-10-22-1280.webp 1280w, /assets/home/plate-2026-10-22-1920.webp 1920w" sizes="100vw" width="1920" height="1080" alt="" fetchpriority="high">
         </div>
       </div>
-      <div class="wrap">
+      <div class="hero-in wrap">
+        <h1 id="hero-h">Ground truth, from orbit.</h1>
+        <p class="lede">The next source of truth for AI is in orbit. Vortx turns what satellites see into records any AI can check, and into tests the planet marks.</p>
+        <p class="actions"><a class="btn btn-main" href="#story">Follow the story</a> <a class="btn btn-glass" href="#try">Try @emem</a></p>
+      </div>
+      <div class="hero-foot wrap">
         <p class="works">emem is a connector in <a href="https://chatgpt.com/plugins/plugin_asdk_app_6a6a0832a59081918b19aec0ddf9ec77">ChatGPT</a>, <a href="#try">Claude</a>, <a href="https://marketplace.microsoft.com/en-us/product/wa200012803">Microsoft Marketplace</a>, <a href="https://www.salesforce.com/agentforce/mcp-support/">Salesforce Agentforce</a>, <a href="https://marketplace.dify.ai/plugin/vortx-ai/emem">Dify</a>, <a href="https://anypoint.mulesoft.com/exchange/68e53915-e89b-4e82-b794-12d37982db4c/vortxAi-asset/">MuleSoft</a> and the <a href="https://github.com/mcp/Vortx-AI/emem">GitHub MCP Registry</a>.</p>
+        <p class="credit">Gobind Sagar, India, 22 Oct 2026. Contains modified Copernicus Sentinel data 2026.</p>
       </div>
     </section>
 
-    <section class="today" id="today" aria-labelledby="today-h">
+    <!-- 2. Every day: copies drift -->
+    <section class="scene" id="story" aria-labelledby="drift-h">
       <div class="wrap">
-        <h2 id="today-h">What satellites see, any AI can check</h2>
-        <figure class="reservoir" aria-labelledby="res-cap">
-          <ol class="frames">
-            <li class="frame">
-              <div class="shot"><picture>
-                <source media="(max-width: 640px)" srcset="/assets/home/gobind-sagar-2026-06-02-480.webp">
-                <img src="/assets/home/gobind-sagar-2026-06-02.webp" width="960" height="540" alt="Gobind Sagar reservoir on 2 June 2026: the marked spot is dry ground." loading="lazy">
-              </picture><span class="pin" aria-hidden="true"></span></div>
-              <div class="frame-data">
-                <p class="frame-date">2 Jun 2026</p>
-                <p class="frame-reading">Dry. Water index <span class="num">−0.18</span></p>
-                <button class="check" type="button" data-token="emem:fact:defi.zb565.yEvA.xAqe:z36gxr3ocj3syr6kg32f7c6ngk6fe46lqqnrzcvveod5xwmom7fq" data-value="-0.17839826116034108">Check this reading</button>
-                <p class="check-out" aria-live="polite"></p>
-              </div>
-            </li>
-            <li class="frame">
-              <div class="shot"><picture>
-                <source media="(max-width: 640px)" srcset="/assets/home/gobind-sagar-2026-10-22-480.webp">
-                <img src="/assets/home/gobind-sagar-2026-10-22.webp" width="960" height="540" alt="Gobind Sagar reservoir on 22 October 2026: the marked spot is under water." loading="lazy">
-              </picture><span class="pin" aria-hidden="true"></span></div>
-              <div class="frame-data">
-                <p class="frame-date">22 Oct 2026</p>
-                <p class="frame-reading">Water. Water index <span class="num">0.72</span></p>
-                <button class="check" type="button" data-token="emem:fact:defi.zb565.yEvA.xAqe:efns6omcdys2yzgpo26rm6fftpsxbsap4vd74v4fhu3xbkvpc72q" data-value="0.7223796033994335">Check this reading</button>
-                <p class="check-out" aria-live="polite"></p>
-              </div>
-            </li>
-            <li class="frame">
-              <div class="shot"><picture>
-                <source media="(max-width: 640px)" srcset="/assets/home/gobind-sagar-2026-12-01-480.webp">
-                <img src="/assets/home/gobind-sagar-2026-12-01.webp" width="960" height="540" alt="Gobind Sagar reservoir on 1 December 2026: the marked spot is still under water." loading="lazy">
-              </picture><span class="pin" aria-hidden="true"></span></div>
-              <div class="frame-data">
-                <p class="frame-date">1 Dec 2026</p>
-                <p class="frame-reading">Still water. Water index <span class="num">0.56</span></p>
-                <button class="check" type="button" data-token="emem:fact:defi.zb565.yEvA.xAqe:tgmqzwkrzihu2lgto7rcxh4rdtrsxdptgbskphnoyz4xaesrbtpa" data-value="0.5644028103044495">Check this reading</button>
-                <p class="check-out" aria-live="polite"></p>
-              </div>
-            </li>
-          </ol>
-          <figcaption id="res-cap">One spot on Gobind Sagar reservoir, India, seen by Sentinel-2. Each reading is signed by emem; the button checks the signature in your browser. Water index above zero usually means water. Contains modified Copernicus Sentinel data 2026.</figcaption>
-        </figure>
-
-        <div class="why">
-          <div class="stat"><p class="big">254 <span>of 276</span></p><p>corrupted handoffs that AI agents acted on when the reading was passed as plain text.</p></div>
-          <div class="stat ok"><p class="big">0 <span>of 276</span></p><p>when it was passed as an emem reference and the agent was told to check it.</p></div>
-          <a class="poster" href="/research/emem-poster-bifold-esa-2026-10-19.pdf"><img src="/assets/home/emem-poster-2026-10-19.webp" width="480" height="679" alt="The emem poster, A0" loading="lazy"><span>Measured on three Claude models, 29 Sep to 4 Oct 2026. Presented at Agentic AI for Earth Observation, ESA Φ-lab and BIFOLD, Berlin, 19 Oct 2026. Read the poster (PDF).</span></a>
-        </div>
-        <p class="limit">A signature proves who wrote a reading and that it has not changed. It does not prove the reading is right.</p>
+        <h2 id="drift-h" class="reveal">Every copy drifts.</h2>
+        <p class="say reveal">AI learned the world by reading what people wrote. Every time a number is copied, it moves a little.</p>
+        <ol class="drift reveal" aria-label="One reading, handed over eight ways">
+          <li class="true"><span class="v">0.4709</span><span class="c">the signed reading</span></li>
+          <li><span class="v">0.47</span><span class="c">rounded in a sentence</span></li>
+          <li><span class="v">0.3016</span><span class="c">the pixel next door</span></li>
+          <li><span class="v">0.4237</span><span class="c">the wrong date</span></li>
+          <li><span class="v">0.4370</span><span class="c">another satellite</span></li>
+          <li><span class="v">0.2824</span><span class="c">a point 597 m away</span></li>
+          <li><span class="v">0.2966</span><span class="c">an offset left out</span></li>
+          <li class="impossible"><span class="v">1.1427</span><span class="c">an offset applied twice</span></li>
+        </ol>
+        <p class="note reveal">One Sentinel-2 vegetation reading at Keylong, Lahaul, 25 Sep 2026, handed over eight ways. Six of the seven copies flip a simple watering decision. One is impossible.</p>
       </div>
     </section>
 
-    <section class="ladder-sec" id="ladder" aria-labelledby="ladder-h">
+    <!-- 3. Until one day: we measured it -->
+    <section class="scene scene-dark" aria-labelledby="measure-h">
       <div class="wrap">
-        <div class="sec-head">
-          <h2 id="ladder-h">Where we are, and where this goes</h2>
-          <p>Measured on NASA's <a href="https://esto.nasa.gov/trl">Technology Readiness Levels</a>. The goal is at the top, the idea at the bottom. A rung moves when its test is met, and we ship faster than this page changes.</p>
+        <h2 id="measure-h" class="reveal">We measured it.</h2>
+        <p class="say reveal">We handed AI agents corrupted readings and watched what they did.</p>
+        <div class="pair reveal">
+          <div class="stat bad"><p class="big">254<small> of 276</small></p><p>acted on, when the reading came as plain text</p></div>
+          <div class="stat good"><p class="big">0<small> of 276</small></p><p>acted on, when it came as an emem reference with an instruction to check</p></div>
         </div>
+        <p class="note reveal">Three Claude models, 29 Sep to 4 Oct 2026. Presented at Agentic AI for Earth Observation, ESA Φ-lab and BIFOLD, Berlin, 19 Oct 2026. <a href="/research/emem-poster-bifold-esa-2026-10-19.pdf">Read the poster</a>.</p>
+      </div>
+    </section>
 
+    <!-- 4. Because of that: emem -->
+    <section class="scene" id="today" aria-labelledby="built-h">
+      <div class="wrap">
+        <h2 id="built-h" class="reveal">So we built emem.</h2>
+        <p class="say reveal">Every reading gets an address, a signature and a short reference. Agents pass the reference, never the copy.</p>
+        <div class="squeeze reveal">
+          <p class="from"><span class="v">2.02 GB</span><span class="c">one Sentinel-2 scene</span></p>
+          <p class="arrow" aria-hidden="true">→</p>
+          <p class="to"><span class="v">84 characters</span><span class="c">one signed reading from it</span></p>
+        </div>
+        <p class="token reveal"><code>emem:fact:defi.zb572.xoso.zb1ec:oj5ceccile62uvm6hedpuk67cjt2pqc7z33mtsyuffgakxbxmyaa</code></p>
+        <p class="token-check reveal"><button class="check" type="button" data-token="emem:fact:defi.zb572.xoso.zb1ec:oj5ceccile62uvm6hedpuk67cjt2pqc7z33mtsyuffgakxbxmyaa" data-value="0.4708994708994709">Check this reference</button></p>
+        <p class="check-out center" aria-live="polite"></p>
+
+        <h3 class="sub reveal">Check it yourself.</h3>
+        <ol class="frames reveal">
+          <li class="frame">
+            <div class="shot"><picture>
+              <source media="(max-width: 640px)" srcset="/assets/home/gobind-sagar-2026-06-02-480.webp">
+              <img src="/assets/home/gobind-sagar-2026-06-02.webp" width="960" height="540" alt="Gobind Sagar reservoir on 2 June 2026: the marked spot is dry ground." loading="lazy">
+            </picture><span class="pin" aria-hidden="true"></span></div>
+            <p class="frame-date">2 Jun 2026</p>
+            <p class="frame-reading">Dry <span class="num">−0.18</span></p>
+            <button class="check" type="button" data-token="emem:fact:defi.zb565.yEvA.xAqe:z36gxr3ocj3syr6kg32f7c6ngk6fe46lqqnrzcvveod5xwmom7fq" data-value="-0.17839826116034108">Check</button>
+            <p class="check-out" aria-live="polite"></p>
+          </li>
+          <li class="frame">
+            <div class="shot"><picture>
+              <source media="(max-width: 640px)" srcset="/assets/home/gobind-sagar-2026-10-22-480.webp">
+              <img src="/assets/home/gobind-sagar-2026-10-22.webp" width="960" height="540" alt="Gobind Sagar reservoir on 22 October 2026: the marked spot is under water." loading="lazy">
+            </picture><span class="pin" aria-hidden="true"></span></div>
+            <p class="frame-date">22 Oct 2026</p>
+            <p class="frame-reading">Water <span class="num">0.72</span></p>
+            <button class="check" type="button" data-token="emem:fact:defi.zb565.yEvA.xAqe:efns6omcdys2yzgpo26rm6fftpsxbsap4vd74v4fhu3xbkvpc72q" data-value="0.7223796033994335">Check</button>
+            <p class="check-out" aria-live="polite"></p>
+          </li>
+          <li class="frame">
+            <div class="shot"><picture>
+              <source media="(max-width: 640px)" srcset="/assets/home/gobind-sagar-2026-12-01-480.webp">
+              <img src="/assets/home/gobind-sagar-2026-12-01.webp" width="960" height="540" alt="Gobind Sagar reservoir on 1 December 2026: the marked spot is still under water." loading="lazy">
+            </picture><span class="pin" aria-hidden="true"></span></div>
+            <p class="frame-date">1 Dec 2026</p>
+            <p class="frame-reading">Still water <span class="num">0.56</span></p>
+            <button class="check" type="button" data-token="emem:fact:defi.zb565.yEvA.xAqe:tgmqzwkrzihu2lgto7rcxh4rdtrsxdptgbskphnoyz4xaesrbtpa" data-value="0.5644028103044495">Check</button>
+            <p class="check-out" aria-live="polite"></p>
+          </li>
+        </ol>
+        <p class="note reveal">One spot on Gobind Sagar reservoir, read from Sentinel-2. The number is a water index: above zero usually means water. Each Check verifies emem's signature in your browser. A signature proves who wrote a reading and that it has not changed, not that the reading is right.</p>
+      </div>
+    </section>
+
+    <!-- 5. Because of that: the planet grades AI -->
+    <section class="scene scene-dark" aria-labelledby="grade-h">
+      <div class="wrap">
+        <h2 id="grade-h" class="reveal">The planet grades AI.</h2>
+        <p class="say reveal">Benchmarks leak. Tomorrow doesn't. Models forecast the weather at 32 places; each answer is locked before the outcome exists, then marked by what happens.</p>
+        <ol class="timeline reveal">
+          <li class="past"><span class="d">1 Dec</span><span class="c">Forecasts locked</span></li>
+          <li><span class="d">7 Dec</span><span class="c">Data frozen</span></li>
+          <li><span class="d">10 Dec</span><span class="c">First rewards</span></li>
+          <li><span class="d">19 Dec</span><span class="c">Leak test published</span></li>
+        </ol>
+        <p class="note reveal">To earn a reward, a model must beat climatology, which beat persistence 1.18 °C to 1.81 °C over 45,280 cases. Running now at <a href="https://emem.dev">emem.dev</a>.</p>
+      </div>
+    </section>
+
+    <!-- 6. Until finally: the ladder -->
+    <section class="scene" id="ladder" aria-labelledby="ladder-h">
+      <span class="alias" id="research"></span>
+      <div class="wrap">
+        <h2 id="ladder-h" class="reveal">Where we are.</h2>
+        <p class="say reveal">NASA's <a href="https://esto.nasa.gov/trl">Technology Readiness Levels</a>, goal at the top. A rung moves when its test is met.</p>
         <ol class="ladder" reversed start="9">
           <li class="rung">
             <span class="rung-n">9</span>
             <div class="rung-body">
               <h3>Orbit is the checker</h3>
-              <p>Satellites sign and encode each reading at the moment of capture. Any model's claim about the physical world can be checked against what orbit saw.</p>
+              <p>Satellites sign each reading at capture. Any claim about the physical world can be checked against what orbit saw.</p>
               <details><summary>Context</summary><p>Compute is heading to orbit too: Google put a test satellite with four TPUs in orbit on 1 Oct 2026 (<a href="https://www.opb.org/article/2026/10/01/google-launches-project-suncatcher-a-step-towards-ai-data-centers-in-space/">OPB</a>). Our part is the checker.</p></details>
             </div>
             <span class="state">Not dated</span>
@@ -199,15 +243,15 @@
             <span class="rung-n">8</span>
             <div class="rung-body">
               <h3>Checked by others</h3>
-              <p>Outside labs train and grade on our tasks and get the same numbers. An independent audit.</p>
+              <p>Outside labs grade on our tasks and get the same numbers. An independent audit.</p>
             </div>
             <span class="state">Next</span>
           </li>
           <li class="rung">
             <span class="rung-n">7</span>
             <div class="rung-body">
-              <h3>Models that learned from the planet</h3>
-              <p>Models trained on world-graded rewards beat the reference on outcomes they never saw, and answer real questions on <a href="https://geo.qa">geo.qa</a>.</p>
+              <h3>Trained on the planet</h3>
+              <p>Models trained on world grades beat the reference on outcomes they never saw, and answer on <a href="https://geo.qa">geo.qa</a>.</p>
             </div>
             <span class="state">Next</span>
           </li>
@@ -215,9 +259,8 @@
             <span class="rung-n">6</span>
             <div class="rung-body">
               <p class="here">We are here, December 2026</p>
-              <h3>The planet marks the answer</h3>
-              <p>Benchmarks leak. Tomorrow doesn't. Forecasts are locked before the outcome exists, then scored against what happened.</p>
-              <details><summary>Proof</summary><p>Air temperature 72 hours ahead at 32 places. To earn a reward a model must beat climatology, which beat persistence <span class="num">1.18 °C</span> to <span class="num">1.81 °C</span> over <span class="num">45,280</span> cases. Tasks locked 1 Dec, first rewards 10 Dec, leak test 19 Dec. Running at <a href="https://emem.dev">emem.dev</a>.</p></details>
+              <h3>The planet grades AI</h3>
+              <p>Forecasts locked before the outcome, scored against what happened.</p>
             </div>
             <span class="state">Running</span>
           </li>
@@ -225,17 +268,17 @@
             <span class="rung-n">5</span>
             <div class="rung-body">
               <h3>Live where agents work</h3>
-              <p>emem is a connector in ChatGPT, Claude, Microsoft Marketplace, Salesforce Agentforce, Dify and the GitHub MCP Registry.</p>
-              <details><summary>Proof</summary><p>Listings are linked at the top of this page. emem's public log head is time-stamped by DigiCert (29 Nov 2026) and Sectigo (2 Dec 2026). See <a href="https://emem.dev">emem.dev</a>.</p></details>
+              <p>A connector in ChatGPT, Claude, Microsoft Marketplace, Salesforce Agentforce, Dify and the GitHub MCP Registry.</p>
+              <details><summary>Proof</summary><p>The listings are linked at the top of this page. emem's public log head is time-stamped by DigiCert (29 Nov 2026) and Sectigo (2 Dec 2026).</p></details>
             </div>
             <span class="state">Done</span>
           </li>
           <li class="rung done">
             <span class="rung-n">4</span>
             <div class="rung-body">
-              <h3>Checked to the source pixel</h3>
-              <p>A script with no emem code checks a reading all the way back to the satellite pixel.</p>
-              <details><summary>Proof</summary><p>698 lines of Python checked 15 links in 17.9 s, all verified. The pixel re-read caught our own bug: 162 of 200 archived records carried a neighbour's values; 0 of 54 after the fix. <a href="/research/emem-poster-bifold-esa-2026-10-19.pdf">Poster</a>, 19 Oct 2026.</p></details>
+              <h3>Checked to the pixel</h3>
+              <p>A script with no emem code checks a reading back to the satellite pixel.</p>
+              <details><summary>Proof</summary><p>698 lines of Python checked 15 links in 17.9 s. The pixel re-read caught a bug in our own reader: 162 of 200 records, 0 of 54 after the fix. <a href="/research/emem-poster-bifold-esa-2026-10-19.pdf">Poster</a>, 19 Oct 2026.</p></details>
             </div>
             <span class="state">Done, Oct 2026</span>
           </li>
@@ -243,17 +286,17 @@
             <span class="rung-n">3</span>
             <div class="rung-body">
               <h3>References beat copies</h3>
-              <p>A reference survives a handoff between agents. A copied number does not.</p>
-              <details><summary>Proof</summary><p>Corrupted handoffs acted on: 254 of 276 as prose, 164 of 276 as JSON, 220 of 276 as retrieved text, 0 with an emem reference and a check. Claude Haiku 4.5, Sonnet 5.5 and Opus 5.5, 29 Sep to 4 Oct 2026. <a href="/research/emem-poster-bifold-esa-2026-10-19.pdf">Poster</a>, Berlin, 19 Oct 2026.</p></details>
+              <p>A reference survives a handoff. A copied number does not.</p>
+              <details><summary>Proof</summary><p>Corrupted handoffs acted on: 254 of 276 as prose, 164 of 276 as JSON, 220 of 276 as retrieved text, 0 with an emem reference and a check. <a href="/research/emem-poster-bifold-esa-2026-10-19.pdf">Poster</a>, 19 Oct 2026.</p></details>
             </div>
             <span class="state">Done, Oct 2026</span>
           </li>
           <li class="rung done">
             <span class="rung-n">2</span>
             <div class="rung-body">
-              <h3>One address, one record, one reference</h3>
-              <p>Every place has an address. Every reading has a signed record. An 84-character reference carries it.</p>
-              <details><summary>Proof</summary><p>The spec and the code are open, Apache-2.0: <a href="https://github.com/Vortx-AI/emem">github.com/Vortx-AI/emem</a>. The reference to one NDVI reading from a 2.02 GB scene is 84 characters.</p></details>
+              <h3>One reference per reading</h3>
+              <p>An address for every place, a signed record for every reading, 84 characters to carry it.</p>
+              <details><summary>Proof</summary><p>The spec and the code are open, Apache-2.0: <a href="https://github.com/Vortx-AI/emem">github.com/Vortx-AI/emem</a>.</p></details>
             </div>
             <span class="state">Done</span>
           </li>
@@ -262,7 +305,7 @@
             <div class="rung-body">
               <h3>The principle</h3>
               <p>Name a fact by its own bytes, and no copy can change it unseen.</p>
-              <details><summary>Proof</summary><p>The whitepaper and a paper on Zenodo, 15 Jun 2026: <a href="https://doi.org/10.5281/zenodo.20706893">10.5281/zenodo.20706893</a> and <a href="https://doi.org/10.5281/zenodo.20706317">10.5281/zenodo.20706317</a>. Not peer reviewed yet.</p></details>
+              <details><summary>Proof</summary><p>Whitepaper and paper on Zenodo, 15 Jun 2026: <a href="https://doi.org/10.5281/zenodo.20706893">10.5281/zenodo.20706893</a> and <a href="https://doi.org/10.5281/zenodo.20706317">10.5281/zenodo.20706317</a>. Not peer reviewed yet.</p></details>
             </div>
             <span class="state">Done, Jun 2026</span>
           </li>
@@ -275,47 +318,47 @@
             <span class="state">2024</span>
           </li>
         </ol>
-        <p class="more">Every dated release: <a href="/press/">the newsroom</a>. Every check, step by step: <a href="/proof/">/proof/</a>. The live demos: <a href="/lab/">the emem lab</a>.</p>
+        <p class="note center">We ship faster than this page changes. Every dated release: <a href="/press/">the newsroom</a>. Every check, step by step: <a href="/proof/">/proof/</a>. The live demos: <a href="/lab/">the emem lab</a>.</p>
       </div>
     </section>
 
-    <section class="products" id="try" aria-labelledby="try-h">
-      <span class="alias" id="products"></span><span class="alias" id="research"></span>
+    <!-- 7. And ever since: the vision -->
+    <section class="finale" aria-labelledby="finale-h">
+      <div class="plate" aria-hidden="true">
+        <div class="plate-move">
+          <img src="/assets/home/plate-2026-12-01-1280.webp" srcset="/assets/home/plate-2026-12-01-1280.webp 1280w, /assets/home/plate-2026-12-01-1920.webp 1920w" sizes="100vw" width="1920" height="1080" alt="" loading="lazy">
+        </div>
+      </div>
+      <div class="finale-in wrap">
+        <h2 id="finale-h" class="reveal">Orbit is the checker.</h2>
+        <p class="say reveal">One day, every claim an AI makes about the physical world will be checked against what orbit saw. That is what we are building.</p>
+        <p class="actions reveal"><a class="btn btn-main" href="#build">Work with us</a> <a class="btn btn-glass" href="#try">Try @emem</a></p>
+      </div>
+    </section>
+
+    <!-- Try it -->
+    <section class="scene" id="try" aria-labelledby="try-h">
+      <span class="alias" id="products"></span>
       <div class="wrap">
-        <h2 id="try-h">Try it</h2>
+        <h2 id="try-h">Try it.</h2>
         <div class="connect">
           <p><b>ChatGPT</b> Open the emem app and type @emem.</p>
           <p><b>Claude</b> Settings, then Connectors. Add <code>https://emem.dev/mcp</code>.</p>
           <p><b>Any agent</b> MCP at <code>https://emem.dev/mcp</code>. No key, no account.</p>
         </div>
         <dl class="plist">
-          <div class="prow">
-            <dt><a href="https://emem.dev">emem</a></dt>
-            <dd>Open memory for AI agents. Signed readings, short references, checks anyone can run. Free, Apache-2.0.</dd>
-            <dd class="state live">Live</dd>
-          </div>
-          <div class="prow">
-            <dt><a href="https://geo.qa">geo.qa</a></dt>
-            <dd>Answers about any place on Earth, each with a receipt, private to your organisation.</dd>
-            <dd class="state live">Live</dd>
-          </div>
-          <div class="prow">
-            <dt><a href="/eudr/">eudr.dev</a></dt>
-            <dd>Forest-loss checks for farm plots, for goods entering the EU.</dd>
-            <dd class="state">In testing</dd>
-          </div>
-          <div class="prow">
-            <dt><a href="/propcheck/">propcheck.dev</a></dt>
-            <dd>The history of a property and its records.</dd>
-            <dd class="state">In development</dd>
-          </div>
+          <div class="prow"><dt><a href="https://emem.dev">emem</a></dt><dd>Open memory for AI agents. Signed readings, short references, checks anyone can run. Free, Apache-2.0.</dd><dd class="state live">Live</dd></div>
+          <div class="prow"><dt><a href="https://geo.qa">geo.qa</a></dt><dd>Answers about any place on Earth, each with a receipt, private to your organisation.</dd><dd class="state live">Live</dd></div>
+          <div class="prow"><dt><a href="/eudr/">eudr.dev</a></dt><dd>Forest-loss checks for farm plots, for goods entering the EU.</dd><dd class="state">In testing</dd></div>
+          <div class="prow"><dt><a href="/propcheck/">propcheck.dev</a></dt><dd>The history of a property and its records.</dd><dd class="state">In development</dd></div>
         </dl>
       </div>
     </section>
 
-    <section class="company" id="company" aria-labelledby="company-h">
+    <!-- Company and work with us -->
+    <section class="scene scene-dark" id="company" aria-labelledby="company-h">
       <div class="wrap">
-        <h2 id="company-h">Who we are</h2>
+        <h2 id="company-h">Who we are.</h2>
         <div class="company-grid">
           <div>
             <p>Vortx AI Private Limited builds the infrastructure that lets AI learn from the physical world and prove what it says about it.</p>
@@ -325,7 +368,7 @@
             </ul>
           </div>
           <div>
-            <h3>Supported by</h3>
+            <h3 class="small-h">Supported by</h3>
             <ul class="support">
               <li>Seraphim Space</li>
               <li>NVIDIA Inception</li>
@@ -336,26 +379,14 @@
       </div>
     </section>
 
-    <section class="build" id="build" aria-labelledby="build-h">
+    <section class="scene" id="build" aria-labelledby="build-h">
       <span class="alias" id="book"></span><span class="alias" id="consult"></span><span class="alias" id="join"></span>
       <div class="wrap">
-        <h2 id="build-h">Work with us</h2>
+        <h2 id="build-h">Work with us.</h2>
         <div class="doors">
-          <div>
-            <h3>AI labs</h3>
-            <p>Run an episode, or ask for the task data and the grading code.</p>
-            <a href="https://emem.dev" data-track="click_emem" data-where="build">emem.dev</a>
-          </div>
-          <div>
-            <h3>Investors and partners</h3>
-            <p>Satellite operators, sensor makers and funds: write to us.</p>
-            <a href="mailto:avijeet@vortx.ai" data-track="click_email" data-where="build">avijeet@vortx.ai</a>
-          </div>
-          <div>
-            <h3>Engineers</h3>
-            <p>Read the code and try to break it.</p>
-            <a href="https://github.com/Vortx-AI/emem" data-track="click_github" data-where="build">github.com/Vortx-AI/emem</a>
-          </div>
+          <div><h3>AI labs</h3><p>Run an episode, or ask for the task data and the grading code.</p><a href="https://emem.dev" data-track="click_emem" data-where="build">emem.dev</a></div>
+          <div><h3>Investors and partners</h3><p>Satellite operators, sensor makers and funds: write to us.</p><a href="mailto:avijeet@vortx.ai" data-track="click_email" data-where="build">avijeet@vortx.ai</a></div>
+          <div><h3>Engineers</h3><p>Read the code and try to break it.</p><a href="https://github.com/Vortx-AI/emem" data-track="click_github" data-where="build">github.com/Vortx-AI/emem</a></div>
         </div>
         <p class="hours">Free office hours: 30 minutes with the founders, open to anyone. <a class="btn btn-main" href="https://outlook.office.com/book/meetvortxfounders@vortx.ai/" rel="noopener" data-track="office_hours_click" data-where="build">Book office hours</a></p>
       </div>
@@ -368,7 +399,7 @@
       <div class="foot-cols">
         <div class="foot-brand">
           <a class="brand" href="/" aria-label="Vortx AI home"><img src="/assets/vortx-logo.png" alt="" width="24" height="24" loading="lazy"><span>vortx<b>.ai</b></span></a>
-          <p>The next source of truth for AI is in orbit.</p>
+          <p>Ground truth, from orbit.</p>
         </div>
         <div><h4>Read</h4><a href="/research/emem-poster-bifold-esa-2026-10-19.pdf">Poster</a><a href="https://doi.org/10.5281/zenodo.20706893">Whitepaper</a><a href="/press/">News</a><a href="/proof/">Proof</a><a href="/lab/">emem lab</a></div>
         <div><h4>Build</h4><a href="https://github.com/Vortx-AI/emem">GitHub</a><a href="https://emem.dev">emem docs</a><a href="https://emem.dev/mcp">MCP server</a><a href="/llms.txt">llms.txt</a><a href="/agents.md">agents.md</a></div>

@@ -1,4 +1,5 @@
 /* home.js: the only script on the homepage. The page reads the same without it.
+ *   reveal   fade each scene in as it scrolls into view
  *   menu     open and close the menu on small screens
  *   check    "Check this reading": fetch the reading from emem.dev and verify its ed25519 signature here
  *   release  this site's own content address, from /.well-known/site-manifest.json
@@ -10,6 +11,16 @@
 
   var EMEM = 'https://emem.dev';
   var KEY = '777er3yihgifqmv5hmc2wwmyszgddzderzhsx6rex4yoakwomvka'; // emem's published responder key
+
+  /* reveal: scenes fade in as they arrive. Without this script, or with reduced motion, everything just shows. */
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if ('IntersectionObserver' in window && !calm) {
+    document.documentElement.classList.add('js');
+    var seen = new IntersectionObserver(function (list) {
+      list.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); seen.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    document.querySelectorAll('.reveal').forEach(function (el) { seen.observe(el); });
+  }
 
   /* menu */
   var menu = document.querySelector('[data-menu]'), nav = document.getElementById('nav');
@@ -40,10 +51,19 @@
     return core;
   }
 
-  function say(out, cls, text) { out.className = 'check-out' + (cls ? ' ' + cls : ''); out.textContent = text; }
+  function say(out, cls, text) { out.classList.remove('ok', 'bad'); if (cls) out.classList.add(cls); out.textContent = text; }
+
+  /* the answer goes in the frame's own line, or in the line right after the button's paragraph */
+  function outFor(btn) {
+    var frame = btn.closest('.frame');
+    if (frame) return frame.querySelector('.check-out');
+    var next = btn.closest('p').nextElementSibling;
+    return next && next.classList.contains('check-out') ? next : null;
+  }
 
   async function check(btn) {
-    var out = btn.parentNode.querySelector('.check-out');
+    var out = outFor(btn);
+    if (!out) return;
     var token = btn.getAttribute('data-token'), shown = btn.getAttribute('data-value');
     var cid = token.split(':').pop();
     btn.disabled = true;
