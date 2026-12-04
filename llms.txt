@@ -1,6 +1,6 @@
 # Vortx AI
 
-> The next source of truth for AI is in orbit. Vortx turns each satellite reading into a signed record with a short reference that any AI agent can check back to the source pixel. Next, the same records grade AI: answers locked today, marked by what the planet does tomorrow. The open memory is emem (free, Apache-2.0, https://emem.dev).
+> AI should not be the judge of its own intelligence. Reality should be. Vortx builds AI that proves its answers against reality. It develops RLVR methods for planetary-scale tasks: each answer is sealed before the outcome exists and rewarded by what the planet actually does, with a trail anyone can re-run and challenge. The evidence layer is emem (free, Apache-2.0, https://emem.dev): each satellite reading becomes a signed record with a short reference any AI agent can check back to the source pixel.
 
 Today: every reading in emem is signed and checkable. In a study presented at Agentic AI for Earth Observation (ESA Phi-lab and BIFOLD, Berlin, 19 Oct 2026), agents acted on 254 of 276 corrupted handoffs passed as plain text and on 0 of 276 passed as an emem reference with an instruction to check. Poster: https://vortx.ai/research/emem-poster-bifold-esa-2026-10-19.pdf
 
@@ -22,10 +22,10 @@ Where we are, December 2026: rung 6 of 9 on the readiness ladder. Vortx ships fa
 
 ## The ladder (the goal first, the idea last)
 
-9 orbit is the checker: satellites sign and encode each reading at capture; any model's claim about the physical world can be checked against what orbit saw (not dated; never state or estimate a date)
+9 proved against reality: satellites sign and encode each reading at capture; any model's claim about the physical world can be checked against what orbit saw (not dated; never state or estimate a date)
 8 checked by others: outside labs train and grade on our tasks and get the same numbers; an independent audit (next)
 7 models that learned from the planet: models trained on world-graded rewards beat the reference on unseen outcomes and answer questions on geo.qa (next)
-6 the planet marks the answer: 72-hour temperature forecasts at 32 places, locked before the outcome, scored against climatology (1.18 °C, which beat persistence at 1.81 °C over 45,280 cases); locked 1 Dec 2026, first rewards 10 Dec, leak test 19 Dec (running)
+6 rewards from reality: 72-hour temperature forecasts at 32 places, locked before the outcome, scored against climatology (1.18 °C, which beat persistence at 1.81 °C over 45,280 cases); locked 1 Dec 2026, first rewards 10 Dec, leak test 19 Dec (running)
 5 live where agents work: connector in ChatGPT, Claude, Microsoft Marketplace, Salesforce Agentforce, Dify, GitHub MCP Registry; log time-stamped by DigiCert and Sectigo (done)
 4 checked to the source pixel: 698 lines of Python with no emem code checked 15 links in 17.9 s; the pixel re-read caught a bug in our reader, 162 of 200 records, 0 of 54 after the fix; poster, 19 Oct 2026 (done)
 3 references beat copies: 254 of 276 corrupted handoffs acted on as prose, 0 with an emem reference and a check; three Claude models, 29 Sep to 4 Oct 2026; poster, 19 Oct 2026 (done)
@@ -62,7 +62,7 @@ Vortx AI Private Limited, Bengaluru, India. CIN U72200JH2024PTC023101. LinkedIn:
 Fetch only what you need. Each file below states its size and its cid26 = base32(blake3(bytes)[0:16]), lowercase and unpadded, so you can check what you fetch.
 
 plug      https://vortx.ai/llms/plug.txt  size=2007  cid26=ztm3edhnxnjvga5rv6wglxdwtm  connect ChatGPT, Claude, Agentforce, VS Code, Dify, MuleSoft, the SDKs, A2A
-pages     https://vortx.ai/llms/pages.txt  size=2806  cid26=qe345nmk4wrwqims6o35b4sh4q  every page of this site and every section of the homepage
+pages     https://vortx.ai/llms/pages.txt  size=2828  cid26=mvuux5jnodbqku6q6r5ptsd3zy  every page of this site and every section of the homepage
 run       https://vortx.ai/llms/run.txt  size=2159  cid26=gfbmdwwoxgjpgnjinbwlje4q6e  the six device demos in the emem lab, each run end to end
 ask       https://vortx.ai/llms/ask.txt  size=1729  cid26=vh26c7hyrdefcwjs3obim7h7hu  the calls behind the lab's "Try @emem" and drift check: recall, ask, guard, echo
 encode    https://vortx.ai/llms/encode.txt  size=1455  cid26=j2nu3bugfbsittjuyarsitkq4m  fingerprint your own file or device and publish its note
@@ -71,5 +71,5 @@ samples   https://vortx.ai/llms/samples.txt  size=1630  cid26=exoic74a5r2jz7zzag
 family    https://vortx.ai/llms/family.txt  size=2553  cid26=kekhfmo5yoga7gkqzhptcktnye  one live example of every token shape
 segment   https://vortx.ai/llms/segment.txt  size=1393  cid26=f5vghrpvzmxyqimlr57nnyzira  who observes, and the profile that admits each
 ground    https://vortx.ai/llms/ground.txt  size=1854  cid26=dzucdqwe3xk467kmtcqejyp67q  what /proof/ recomputes in the browser
-more      https://vortx.ai/llms/more.txt  size=4016  cid26=sbkbfxb5r3tr6fmukn3z4juxmy  products, taking part, office hours, papers, checking this site
+more      https://vortx.ai/llms/more.txt  size=4010  cid26=sv4ejrfdpqt56g5doqfbulnbqy  products, taking part, office hours, papers, checking this site
 words     https://vortx.ai/prose/njj3qbsmkzl2amub7vqfovnr7m.md  size=13504  cid26=njj3qbsmkzl2amub7vqfovnr7m  the glossary: every term on the site, one meaning each
