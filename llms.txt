@@ -55,7 +55,7 @@ Where we are, December 2026: rung 6 of 9 on the readiness ladder. Vortx ships fa
 
 ## Company
 
-Vortx AI Private Limited, Bengaluru, India. CIN U72200JH2024PTC023101. Founders: Avijeet Kumar Singh (CEO, https://www.linkedin.com/in/avijeeet/) and Jaya Kumari (CTO, https://www.linkedin.com/in/jaya-kr/). Supported by Seraphim Space, NVIDIA Inception and AWS Activate. Email avijeet@vortx.ai. Office hours: free, 30 minutes, a person books at https://vortx.ai/#build. Code: https://github.com/Vortx-AI.
+Vortx AI Private Limited, Bengaluru, India. CIN U72200JH2024PTC023101. LinkedIn: https://www.linkedin.com/company/vortxai/. Founders: Avijeet Kumar Singh (CEO, https://www.linkedin.com/in/avijeeet/) and Jaya Kumari (CTO, https://www.linkedin.com/in/jaya-kr/). Supported by Seraphim Space, NVIDIA Inception and AWS Activate. Email avijeet@vortx.ai. Office hours: free, 30 minutes, a person books at https://vortx.ai/#build. Code: https://github.com/Vortx-AI.
 
 ## More detail
 
