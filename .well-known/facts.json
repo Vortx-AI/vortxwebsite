@@ -58,7 +58,7 @@
       "kind": "structural"
     },
     "site.listings": {
-      "value": 15,
+      "value": 19,
       "source": "https://vortx.ai/press/#listed",
       "derive": "the dated listings on the newsroom",
       "kind": "structural"

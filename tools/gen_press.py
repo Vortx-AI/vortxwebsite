@@ -142,7 +142,7 @@ def watch(videos, chapters):
                     f'<span class="nr-peek" aria-hidden="true">' + "".join(peek(v["thumb"]) for v in vs[:4]) + '</span></summary>\n'
                     f'<ul class="wv-grid">\n' + "\n".join(cards) + "\n</ul></details>")
     return ('    <section class="section nr-sec" id="watch" aria-labelledby="watch-h">\n      <div class="wrap">\n'
-            f'        <h2 class="nr-h" id="watch-h"><b class="v">watch</b> Vortx AI and emem, on camera</h2>\n'
+            f'        <h2 class="nr-h" id="watch-h">On camera.</h2>\n'
             + "\n".join(rows) +
             '\n        <p class="nr-part"><b class="v">see</b> every video: <a class="lk" href="https://www.youtube.com/@vortxai" target="_blank" rel="noopener">@vortxai ↗</a> <a class="lk" href="https://www.youtube.com/@emem_dev" target="_blank" rel="noopener">@emem_dev ↗</a></p>\n'
             "      </div>\n    </section>")

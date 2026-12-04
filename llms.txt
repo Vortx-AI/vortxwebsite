@@ -18,7 +18,7 @@ Where we are, December 2026: rung 6 of 9 on the readiness ladder. Vortx ships fa
 - [eudr.dev](https://vortx.ai/eudr/): forest-loss checks for farm plots under the EU Deforestation Regulation; a plugin in [ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ac09a423a3c8191a16bd94c86b368fa) and [Claude](https://claude.ai/customize/plugins/id/8bdeb044-b8de-4bd8-8170-87bdfa24da47%40anthropic-plugin-directory?via=directory)
 - [emem lab](https://vortx.ai/lab/): the live demos that used to be the homepage
 - [Proof](https://vortx.ai/proof/): every check, step by step
-- [News](https://vortx.ai/press/): every dated release and listing
+- [Press](https://vortx.ai/press/): every dated release and listing, each date checked against its source
 
 ## The ladder (the goal first, the idea last)
 

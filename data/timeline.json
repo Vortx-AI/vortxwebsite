@@ -11,6 +11,67 @@
   },
   "entries": [
     {
+      "date": "2026-12-04",
+      "kind": "vortx",
+      "verb": "relaunch",
+      "noun": "vortx.ai as one story: benchmarks leak, tomorrow doesn't",
+      "what": "seven scenes, from one reading that drifts to the planet grading AI; the old homepage lives on at /lab/",
+      "img": "/assets/press/vortx-story.webp",
+      "alt": "vortx.ai: Benchmarks leak. Tomorrow doesn't, over Gobind Sagar seen by Sentinel-2",
+      "proof": [
+        {
+          "t": "the homepage",
+          "u": "https://vortx.ai/"
+        },
+        {
+          "t": "the commit",
+          "u": "https://github.com/Vortx-AI/vortxwebsite/commit/289d70905a4620e99a037f85a8a644c3d78eb4f6"
+        }
+      ],
+      "check": {
+        "src": "commit",
+        "repo": "Vortx-AI/vortxwebsite",
+        "sha": "289d70905a4620e99a037f85a8a644c3d78eb4f6"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "research",
+      "verb": "score",
+      "noun": "AI against what the planet does next: the first answers are sealed",
+      "what": "72-hour temperature at 32 places; a reward only for beating climatology; first rewards 10 Dec, leak test 19 Dec",
+      "card": [
+        "72-hour 2 m temperature · 32 places",
+        "beat climatology: 1.18 °C off (persistence 1.81 °C)",
+        "sealed 1 Dec · rewards 10 Dec · leak test 19 Dec"
+      ],
+      "proof": [
+        {
+          "t": "the bar to beat",
+          "u": "https://vortx.ai/#ladder"
+        },
+        {
+          "t": "running at emem.dev",
+          "u": "https://emem.dev"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-19",
+      "kind": "research",
+      "verb": "tell",
+      "noun": "the handoff result in Berlin: agents acted on 254 of 276 bad readings as prose, 0 with emem",
+      "what": "a poster at Agentic AI for Earth Observation, ESA Φ-lab and BIFOLD, Berlin; three Claude models, 29 Sep to 4 Oct 2026",
+      "img": "/assets/press/emem-poster.webp",
+      "alt": "the emem poster: An Earth observation that survives an agent handoff",
+      "proof": [
+        {
+          "t": "the poster, PDF",
+          "u": "https://vortx.ai/research/emem-poster-bifold-esa-2026-10-19.pdf"
+        }
+      ]
+    },
+    {
       "date": "2026-09-25",
       "kind": "vortx",
       "verb": "open",
@@ -949,6 +1010,30 @@
       "what": "@emem, an app",
       "u": "https://chatgpt.com/plugins/plugin_asdk_app_6a6a0832a59081918b19aec0ddf9ec77",
       "date": "2026-08-19"
+    },
+    {
+      "verb": "plug",
+      "where": "Claude",
+      "what": "emem, a plugin",
+      "u": "https://claude.ai/customize/plugins/id/45656313-c992-45e0-9707-56186689db56%40anthropic-plugin-directory?via=directory"
+    },
+    {
+      "verb": "list",
+      "where": "Microsoft Marketplace",
+      "what": "emem",
+      "u": "https://marketplace.microsoft.com/en-us/product/wa200012803"
+    },
+    {
+      "verb": "mention",
+      "where": "ChatGPT",
+      "what": "eudr.dev, an app",
+      "u": "https://chatgpt.com/plugins/plugin_asdk_app_6ac09a423a3c8191a16bd94c86b368fa"
+    },
+    {
+      "verb": "plug",
+      "where": "Claude",
+      "what": "eudr.dev, a plugin",
+      "u": "https://claude.ai/customize/plugins/id/8bdeb044-b8de-4bd8-8170-87bdfa24da47%40anthropic-plugin-directory?via=directory"
     },
     {
       "verb": "install",

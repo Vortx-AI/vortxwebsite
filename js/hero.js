@@ -718,7 +718,7 @@
   }
   function hit() { card.classList.add('is-hit'); setTimeout(function () { card.classList.remove('is-hit'); }, 1600); }
   function drawFlight() {
-    var box = stage.getBoundingClientRect(), bot = root.querySelector('.hd-bot');
+    var box = stage.getBoundingClientRect(), bot = root.querySelector('.hd-bot') || card;
     var from = null, pin = pins.filter(function (p) { return p.item.cid === card.getAttribute('data-cid'); })[0];
     if (pin && pin.s) from = pin.s;
     if (!from && flight.sat && window.vxOrbit) from = onStage(window.vxOrbit.sat(flight.sat));
