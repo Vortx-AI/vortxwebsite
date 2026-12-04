@@ -252,12 +252,16 @@ details.rung-body > p { margin: 2px 0 8px; }
 /* work with us */
 .doors { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; margin-top: 36px; text-align: left; }
 .doors p { color: var(--muted); margin: 8px 0 10px; }
+.doors a { display: inline-block; margin-right: 16px; overflow-wrap: anywhere; }
 .hours { margin: 36px 0 0; padding-top: 24px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: center; justify-content: space-between; text-align: left; }
 
 /* footer */
 .foot { padding: 48px 0 28px; border-top: 1px solid var(--line-soft); font-size: 15px; }
 .foot-cols { display: grid; grid-template-columns: minmax(0, 2fr) repeat(3, minmax(0, 1fr)); gap: 32px; }
 .foot-brand p { color: var(--muted); margin-top: 12px; }
+.foot-brand .follow { margin-top: 4px; }
+.foot-brand .follow a { color: var(--text); text-decoration: none; }
+.foot-brand .follow a:hover { color: var(--blue); }
 .foot h4 { font: 500 13px var(--mono); color: var(--muted); margin: 0 0 12px; }
 .foot-cols > div > a { display: block; color: var(--text); text-decoration: none; padding: 3px 0; }
 .foot-cols > div > a:hover { color: var(--blue); }
