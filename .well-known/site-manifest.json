@@ -1,23 +1,23 @@
 {
   "schema": "vortx.site_manifest.v1",
-  "cid": "u4s646qtq6mcgrqykiozlbw5pt3qjpo75ivtyqdbjm7ghrrujauq",
-  "commit": "56477b35cef72dc7fa036af3db1fdd9444b79f60",
-  "generated_at": "2026-11-12T20:12:34Z",
+  "cid": "jdnp5erhkmsoazafpw2aq7lah2rj7cjynnkz73e3eyzzk623jczq",
+  "commit": "289d70905a4620e99a037f85a8a644c3d78eb4f6",
+  "generated_at": "2026-12-04T12:11:16Z",
   "files": {
     ".nojekyll": {
       "blake3": "v4jutopv7gq2nicajxvdnxgjjgn4wjojvxarfn6mtkj4vza7gjra",
       "bytes": 0
     },
     ".well-known/agent-card.json": {
-      "blake3": "4z3jce2uwem237yqf2guxi2gx6unczgt2mijxi4qi5xjtdl533cq",
-      "bytes": 10012
+      "blake3": "dtzpnsklcl25ucnh6uhhcvnrmfjw4i65s7ls7hytcjjm2unmz5fa",
+      "bytes": 10038
     },
     ".well-known/facts.json": {
-      "blake3": "dv2zlo7cigep22qdjn3zmlgnibfqaxwozzs7ipvr37njgtbjcxca",
-      "bytes": 3772
+      "blake3": "jc5t3tmt5xynwjzqotqyhdep7mpdm7p67j2bsnw5btetiecn62lq",
+      "bytes": 3796
     },
     "404.html": {
-      "blake3": "uhustkn6cfgdvw75ifiqz3lexaiulabmk6facpqcirybpw6floja",
+      "blake3": "3ju7lbfi4fosa7xnsaic3bv6wqzcre7z3jseyf35juz3druyrygq",
       "bytes": 8818
     },
     "CNAME": {
@@ -25,8 +25,8 @@
       "bytes": 8
     },
     "agents.md": {
-      "blake3": "vrgyafo57rpmshjjbeotusnhvba3shyufkcazb365wr6fsstbxpq",
-      "bytes": 17205
+      "blake3": "h7ltlaxdphuqrj2z2yj6dgab3eetsvxcscgujxettvvrhktjjz2q",
+      "bytes": 9686
     },
     "apple-touch-icon.png": {
       "blake3": "tmchv7hjynhrjydegkd3acu7oa3qh372hxubq42iwxv2zs3fy2pq",
@@ -55,6 +55,54 @@
     "assets/emem-companion.webp": {
       "blake3": "kmfah723jmumkvxsrpbiwgjpjosix4tfvzptob2n64kvr5zwiqjq",
       "bytes": 142408
+    },
+    "assets/home/emem-poster-2026-10-19.webp": {
+      "blake3": "vioahyzhmiquz6enufzrzilwa2xtsgqby547v4lkakqbfxregalq",
+      "bytes": 84682
+    },
+    "assets/home/gobind-sagar-2026-06-02-480.webp": {
+      "blake3": "lizlwf6bdaqwyblprmbtdrwoczsj2zrcmvf3hwbhucepxvxx3vga",
+      "bytes": 27332
+    },
+    "assets/home/gobind-sagar-2026-06-02.webp": {
+      "blake3": "gj232zd65x4wamma6hocojfqzn7s6i4gqspgkrru6lxffmjiz3zq",
+      "bytes": 90792
+    },
+    "assets/home/gobind-sagar-2026-10-22-480.webp": {
+      "blake3": "3qub465zmvgs7ljfqcbfrlcnbcqu5qxv2luzq3dwmpkl244xphda",
+      "bytes": 27002
+    },
+    "assets/home/gobind-sagar-2026-10-22.webp": {
+      "blake3": "bxl3x5xkcysu76qdvou7ocrtmkjrkpas6g56sopzgnugzmccjlbq",
+      "bytes": 104704
+    },
+    "assets/home/gobind-sagar-2026-12-01-480.webp": {
+      "blake3": "42ihjuapaejghujfp5kxjymrwk3mhu66xzctpkto5vjkja5o2bxa",
+      "bytes": 29248
+    },
+    "assets/home/gobind-sagar-2026-12-01.webp": {
+      "blake3": "sh5dk2vwvkvr6betjunvsvuiu7k2qq5idlaovqwv2wi3g4w5dtha",
+      "bytes": 120670
+    },
+    "assets/home/og-home.jpg": {
+      "blake3": "dbcqyrhey6vlqxxfwejv7gbji2gqrgeac6xks3xlfwfkhj4qscva",
+      "bytes": 215895
+    },
+    "assets/home/plate-2026-10-22-1280.webp": {
+      "blake3": "s5tlavgwwbenuqklmsh6grbmc6orcupahhekttukk6vdn4g27ujq",
+      "bytes": 239000
+    },
+    "assets/home/plate-2026-10-22-1920.webp": {
+      "blake3": "7czzp5pj4j4gjxrlmszzfcyskdskybvhftiupknb474yss5eiipq",
+      "bytes": 484750
+    },
+    "assets/home/plate-2026-12-01-1280.webp": {
+      "blake3": "s4f2bon6lgusp2wouzzc5nclhyhnudra6jszmwrqx3vtyrp2ndcq",
+      "bytes": 251936
+    },
+    "assets/home/plate-2026-12-01-1920.webp": {
+      "blake3": "jjlhmgb6tfrs26ls4eo74kzn5oe462jj3b2uelg4qsuq3c7h6vkq",
+      "bytes": 514338
     },
     "assets/observations/2re7jfo2v34uwsqxkmpwxoxesu.webp": {
       "blake3": "ullh4yewuchz4w523zbxlnsmg3y427xpifhujtoljmqp4dwcyzfq",
@@ -581,7 +629,7 @@
       "bytes": 55044
     },
     "contact.html": {
-      "blake3": "nd3whusu7vy24kr6om4wfzxclkoot6w5sjmmfei7f47rtsj4ryyq",
+      "blake3": "xg26jxjdcaem5oukxcnwfunq2hqgdym4byeur6sg4cl2kryagiha",
       "bytes": 11795
     },
     "content/words.md": {
@@ -617,11 +665,11 @@
       "bytes": 752
     },
     "emem/index.html": {
-      "blake3": "gzu6havl5hovuo64vd2s5ehhrnxwpxmpc7gtdxvcstqocqjd7vkq",
+      "blake3": "k3i322pkd3tzygtohdjykkgin22s2gceblnlfi3bymb6z7wb7jqa",
       "bytes": 33061
     },
     "eudr/index.html": {
-      "blake3": "3526md4h6luiyhk3kh5hliiypehaed6ykzfk3wm6zu7qtdpdstmq",
+      "blake3": "mfk4rphbijaatvvpofkh4oucbijk3icpmsmpdnzkrdhy7xytocca",
       "bytes": 14958
     },
     "favicon.ico": {
@@ -629,16 +677,20 @@
       "bytes": 4286
     },
     "geo-qa/index.html": {
-      "blake3": "3vf3ce3ririnod43czxh4a2dvifoyefi7oxmti5lslxygj7aegha",
+      "blake3": "vmsfqo63uzstc6xksdee2la7n7s4ip7hcych653l5z6sgiqetcqq",
       "bytes": 14114
+    },
+    "home-v2.css": {
+      "blake3": "esaj7h6zxe3zwj6jamhedgqjtxopv5grjiz4x5yho56dvtgs2tsq",
+      "bytes": 20432
     },
     "home.css": {
       "blake3": "qjwoiowa6nini32tgi26uxczfschrtwixobqevnr7fxdlefejctq",
       "bytes": 77121
     },
     "index.html": {
-      "blake3": "nbtpbfft7tyksjebbf3fy4z3dmgbus643n4jusgnvwakngzx7n3a",
-      "bytes": 63754
+      "blake3": "lynikmj3jj6vwmcganu7ysrwyrvwhluqbnajjiflsdbqnwh3hunq",
+      "bytes": 28941
     },
     "js/agents.js": {
       "blake3": "opkegrbp6gyyjgl7lv62vj3ajcjnrtiegbdt2q3ft3wcoapg3gra",
@@ -679,6 +731,10 @@
     "js/hero.js": {
       "blake3": "ndwwmqnjty3lz2e6yccvs7gavvvyhvcay3v56dtngdechu7fzp4q",
       "bytes": 52318
+    },
+    "js/home.js": {
+      "blake3": "doaeuag3ny75x2mk5k25lfpejysudy6opgnr5yjv4p2t3f5tibma",
+      "bytes": 6950
     },
     "js/ladder.js": {
       "blake3": "7c5rv6b2dt7bfevydbhgi4xbj3r4djkkmcu6z2bg4wyan5mg5nja",
@@ -736,17 +792,21 @@
       "blake3": "bakpshs3dextmuzxld62zy773f3ibpei2dhnk3tqin3f3ctv3nja",
       "bytes": 6379
     },
+    "lab/index.html": {
+      "blake3": "j3fj2hw2foz63kddkxfdwfz3feadvoetqo4rf23ymou4h6ohbjiq",
+      "bytes": 64055
+    },
     "llms.txt": {
-      "blake3": "mh6f4az6qnepufah7ymj4xxkffmenuugobv6tymz36thxyqgp2gq",
-      "bytes": 5312
+      "blake3": "wbetzxnxez7ksqesn4pmvtgb7lxyu6wdp23k3bmmmebcx32k6mia",
+      "bytes": 7143
     },
     "llms/ask.txt": {
-      "blake3": "fvewah6o3jwdqaiyn6okhsqvxyfocj5eu6irzngxst7ayn6vfbmq",
-      "bytes": 1717
+      "blake3": "vh26c7hyrdefcwjs3obim7h7hxssrrwfhksdinf2am5wtais7cua",
+      "bytes": 1729
     },
     "llms/encode.txt": {
-      "blake3": "45y34pj7xmjz5dnaj2hkk7f6olnzszvm4qwkpxzcmcciq4ta5cpa",
-      "bytes": 1451
+      "blake3": "j2nu3bugfbsittjuyarsitkq4okddmvrgp5v6a5gnvboggdnnqqq",
+      "bytes": 1455
     },
     "llms/family.txt": {
       "blake3": "kekhfmo5yoga7gkqzhptcktnye6hjkw2pqxrmbksxbvonkgi72qa",
@@ -757,24 +817,24 @@
       "bytes": 1854
     },
     "llms/more.txt": {
-      "blake3": "r5holy76offtyzafgndi24l5jhtuxzgtmckjsck5cqdn5xm54wpa",
-      "bytes": 3821
+      "blake3": "wqz4cebssq35cwbh5fa7erapav7xxtpmr5rfqeyn7noggfcsemba",
+      "bytes": 4046
     },
     "llms/pages.txt": {
-      "blake3": "t5uuaatz4fjmlg373g3iwuj6xa4tv2gz2mvgcze7edsctuguio4a",
-      "bytes": 3084
+      "blake3": "xrg3yoiqrtpph4scxjjijiy23zpwj3aujsr2k5sxwdg53ymozywq",
+      "bytes": 2640
     },
     "llms/plug.txt": {
-      "blake3": "ybu26jaxa6dg6f5y34z3jzvq2rpxqxl2ywzfqjhvivmqztwsmeeq",
-      "bytes": 1847
+      "blake3": "hw2ohc2grkez277wqr4d5z7ikv4z6ofkwn7yf46t5ijoqdb467sq",
+      "bytes": 1905
     },
     "llms/run.txt": {
-      "blake3": "naaeglwudtxo5jadxm5q5jzjgpzdqog5xprpqh3vbcg6q3tlgseq",
-      "bytes": 2133
+      "blake3": "gfbmdwwoxgjpgnjinbwlje4q6hz67mxyk2u4xwdeutpuddsnlhga",
+      "bytes": 2159
     },
     "llms/samples.txt": {
-      "blake3": "khxn253cmxfpkxn4m7lkqliqyspmykp3wxffnpz4wd43h2fw74mq",
-      "bytes": 1626
+      "blake3": "exoic74a5r2jz7zzagfqysevd34e2woqu4aqlgsev6agdktzbmaa",
+      "bytes": 1630
     },
     "llms/segment.txt": {
       "blake3": "f5vghrpvzmxyqimlr57nnyzirdd3bbe3vj3ylhekw4xib7wbzghq",
@@ -785,11 +845,11 @@
       "bytes": 2277
     },
     "log/index.html": {
-      "blake3": "gbz4sxypisei3mdide6qit6fcczyvo7aifexyeyghbceac4md4na",
+      "blake3": "3ht273wyqkexjg5yk47bh5i4ogp7gmzpqtcldu2yhxrkcy4h7wzq",
       "bytes": 1060
     },
     "press/index.html": {
-      "blake3": "xlbfcqgt256bc5sq5ytxcg5w4q23etlpcmfycny6dzxxkvm6bz5q",
+      "blake3": "snncb4iw2zok7kwtxhnrqf6zxo5hbhl25cmjoehdyahdudbtvjpq",
       "bytes": 90988
     },
     "press/press.css": {
@@ -797,15 +857,15 @@
       "bytes": 14665
     },
     "privacy.html": {
-      "blake3": "2re53djjo6byz74u4u6v2nwb7ve47u3dqzo3yeklovczpzfes7iq",
+      "blake3": "mq6ovh4ghyfmzmbnjulb7sb5dniymkr7xxaqmcoc72pvgn4nohia",
       "bytes": 15626
     },
     "proof/index.html": {
-      "blake3": "4xarhg6q43fwbnyfi6o5ou4wvki6qidemynhljyvh34eeoque6qa",
+      "blake3": "vpue2w6pqdxtj7qtkj3fdflfw6zpsovk2czzitr3gjggblzdvvsq",
       "bytes": 42135
     },
     "propcheck/index.html": {
-      "blake3": "dtxblpxkruvqdjpvn4ugoth4ihmufc43zmxpe7li7pf35mpgwvna",
+      "blake3": "4gwl3eq2tmkqurrqehvhyuryurvihghdq5wjczxw7qgbhbgzwjwq",
       "bytes": 15310
     },
     "prose/njj3qbsmkzl2amub7vqfovnr7m.md": {
@@ -813,11 +873,15 @@
       "bytes": 13504
     },
     "refund.html": {
-      "blake3": "xpygyofovhzmfsjkibckuatxuvsdhq7tjcnwflcdnlp57p6xqbpa",
+      "blake3": "67jrsach7xq6noixxhknpu5kg6imex435fpvuft2miwc2mkrv46q",
       "bytes": 12084
     },
+    "research/emem-poster-bifold-esa-2026-10-19.pdf": {
+      "blake3": "cwpam5y4fxb5xgio5cg7dw5kigmbam7w6iykrxcexpxzjm3epdpq",
+      "bytes": 2409178
+    },
     "research/index.html": {
-      "blake3": "hsfplieoyq4o4m2eshyir5fktn6kmzyhhzhvxzn6v3z62puhhkka",
+      "blake3": "iqcph5o4bz3m3h4fdlv5sm5upeewibw7okdwkautbjh5rqmgo5gq",
       "bytes": 29438
     },
     "robots.txt": {
@@ -825,7 +889,7 @@
       "bytes": 61
     },
     "shipping.html": {
-      "blake3": "4mzbww2bzmqocpop4maucybddpqw2qvweqr4puwao4gj5sne4u6a",
+      "blake3": "n4xrcxaat4sopwnxesfu5vefwopvjxkius2a7to6cngjaskzilia",
       "bytes": 11779
     },
     "site.css": {
@@ -833,11 +897,11 @@
       "bytes": 47635
     },
     "sitemap.xml": {
-      "blake3": "vwwo35xbsy4xoo2ztsg7ojwp2kaikzan3zls5p5ydjd5ax25rwuq",
-      "bytes": 2135
+      "blake3": "zkhpxywr5qiq6fuqmeyj5vox2loiljpoeud2cq24c3f3n7w5kloa",
+      "bytes": 2289
     },
     "spatial-ai/index.html": {
-      "blake3": "2sfu55heu7xlfkt6woo5lwizndxhxlq3an7a5bxhfcru54fioxja",
+      "blake3": "dkbmrfimwhvq5lhcq6y3s5vfvsqzhz3ha2njpfl2zuzgr6a3f32a",
       "bytes": 23808
     },
     "style.css": {
@@ -845,11 +909,11 @@
       "bytes": 110758
     },
     "terms.html": {
-      "blake3": "g3xyuezwki3efw2or6q3jtjqxb5k7fzqo5yfcvb3skykkhbqbkfa",
+      "blake3": "gsxvohbe6l3u5ixdx6ppzuqpyfqfl5wvxp6kiem73xkyipwpthbq",
       "bytes": 13200
     },
     "trust/index.html": {
-      "blake3": "w6xvysejxs4g6ihpwr2c7b4o7zkrqjrk2bduqqgkcks2lsknjv5q",
+      "blake3": "gasmgxc377woyck7jhiljqb5hiwl2dqojhwostue55q3uulqpxhq",
       "bytes": 20019
     },
     "vendor/emem-verify-core.js": {
