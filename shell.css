@@ -7,13 +7,14 @@
   --sh-blue: #79c0ff; --sh-orange: #ffa657;
   --sh-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --sh-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  font-family: var(--sh-sans); -webkit-font-smoothing: antialiased; letter-spacing: normal;
+  font-family: var(--sh-sans); -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; letter-spacing: normal;
+  text-rendering: auto; font-feature-settings: normal; font-variant-ligatures: normal; text-transform: none; word-spacing: normal;
 }
 .sh-top *, .sh-foot * { box-sizing: border-box; }
 .sh-wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
 
 /* header */
-.sh-top { position: sticky; top: 0; z-index: 60; background: rgba(13, 17, 23, 0.86); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(255, 255, 255, 0.06); }
+.sh-top { position: sticky; top: 0; z-index: 60; color: var(--sh-text); font-size: 16px; line-height: 1.6; background: rgba(13, 17, 23, 0.86); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(255, 255, 255, 0.06); }
 .sh-top-in { display: flex; align-items: center; justify-content: space-between; height: 58px; }
 .sh-brand { display: inline-flex; align-items: center; gap: 9px; color: var(--sh-text); text-decoration: none; font: 500 17px/1 var(--sh-sans); }
 .sh-brand picture { display: inline-flex; }

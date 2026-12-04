@@ -197,7 +197,7 @@
   /* this site's release id */
   var rel = document.querySelector('[data-release]');
   if (rel) fetch('/.well-known/site-manifest.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (m) {
-    if (m && typeof m.cid === 'string' && m.cid.length >= 32) { var a = rel.querySelector('a'); if (a) a.textContent = m.cid; rel.hidden = false; }
+    if (m && typeof m.cid === 'string' && m.cid.length >= 32) { var a = rel.querySelector('code') || rel.querySelector('a'); if (a) a.textContent = m.cid; rel.hidden = false; }
   }).catch(function () {});
 
   /* analytics after load and idle, so it never delays a first paint; never for a browser that asks not to be
