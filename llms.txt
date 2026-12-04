@@ -6,7 +6,7 @@ Today: every reading in emem is signed and checkable. In a study presented at Ag
 
 In ChatGPT and Claude, type @emem. emem is also a connector in Microsoft Marketplace (https://marketplace.microsoft.com/en-us/product/wa200012803), Salesforce Agentforce, Dify, MuleSoft and the GitHub MCP Registry.
 
-Where we are, December 2026: rung 6 of 9 on NASA's Technology Readiness Levels. Vortx ships faster than its pages change; when this file and a live endpoint disagree, trust the endpoint.
+Where we are, December 2026: rung 6 of 9 on the readiness ladder. Vortx ships faster than its pages change; when this file and a live endpoint disagree, trust the endpoint.
 
 ## Start here
 
@@ -71,5 +71,5 @@ samples   https://vortx.ai/llms/samples.txt  size=1630  cid26=exoic74a5r2jz7zzag
 family    https://vortx.ai/llms/family.txt  size=2553  cid26=kekhfmo5yoga7gkqzhptcktnye  one live example of every token shape
 segment   https://vortx.ai/llms/segment.txt  size=1393  cid26=f5vghrpvzmxyqimlr57nnyzira  who observes, and the profile that admits each
 ground    https://vortx.ai/llms/ground.txt  size=1854  cid26=dzucdqwe3xk467kmtcqejyp67q  what /proof/ recomputes in the browser
-more      https://vortx.ai/llms/more.txt  size=4046  cid26=wqz4cebssq35cwbh5fa7erapau  products, taking part, office hours, papers, checking this site
+more      https://vortx.ai/llms/more.txt  size=4016  cid26=sbkbfxb5r3tr6fmukn3z4juxmy  products, taking part, office hours, papers, checking this site
 words     https://vortx.ai/prose/njj3qbsmkzl2amub7vqfovnr7m.md  size=13504  cid26=njj3qbsmkzl2amub7vqfovnr7m  the glossary: every term on the site, one meaning each

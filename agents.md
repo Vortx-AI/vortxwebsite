@@ -15,7 +15,7 @@ Measured: agents acted on 254 of 276 corrupted handoffs passed as plain text, an
 
 ## Where we are
 
-Vortx measures itself on NASA's Technology Readiness Levels (https://esto.nasa.gov/trl). The table lists the goal first and the idea last. In December 2026 Vortx is on rung 6, and it ships faster than this page changes.
+Vortx measures itself on a readiness ladder from 0 (the idea) to 9 (the goal). The table lists the goal first and the idea last. In December 2026 Vortx is on rung 6, and it ships faster than this page changes.
 
 | Rung | Meaning | Proof | Status |
 |---|---|---|---|
