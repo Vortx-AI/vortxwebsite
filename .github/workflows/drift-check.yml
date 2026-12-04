@@ -31,6 +31,8 @@ on:
       - 'data/pictures.json'
       - 'assets/wow/**'
       - 'tools/wow_media.py'
+      - 'shell.css'
+      - 'tools/gen_shell.py'
   schedule:
     - cron: '17 3 * * 1'
   workflow_dispatch:
@@ -53,6 +55,8 @@ jobs:
           else
             python3 tools/drift_check.py
           fi
+      - name: Every page shares the one header and the one footer
+        run: python3 tools/gen_shell.py --check
       - name: One verb, one meaning; every page and every rung of llms.txt names the current words note
         run: |
           pip install blake3

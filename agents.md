@@ -7,7 +7,7 @@ This file is for AI agents. It says what Vortx AI does, where things are, how to
 AI should not be the judge of its own intelligence; reality should be. Vortx builds AI that proves its answers against reality. It develops RLVR methods for planetary-scale tasks: each answer is sealed before the outcome exists and rewarded by what the planet actually does, with a trail anyone can re-run and challenge. The evidence layer is emem: each satellite reading becomes a signed record with a short reference, an agent passes the reference instead of a copied number, and the next agent checks it back to the source pixel. Later, satellites sign what they see at the moment of capture.
 
 - **emem** (https://emem.dev): open memory for AI agents. Each reading is signed and named by the hash of its bytes. Free, Apache-2.0, no key, no account. Called with @emem in ChatGPT and Claude; a connector in Microsoft Marketplace, Salesforce Agentforce, Dify, MuleSoft and the GitHub MCP Registry.
-- **RLVR**: answers sealed before the outcome, rewarded by what happened, with a reward anyone can recompute. First task: 72-hour temperature at 32 places. Floods, crops, forests and reservoirs next. Running now at emem.dev. Method note: https://vortx.ai/research/rlvr/. A sealed season: forecasts for 400 farm fields in Narsinghpur district, India, sealed 4 Dec 2026, scored on or after 10 Jun 2027: https://emem.dev/memories/by_attester/k572x7go/narsinghpur-rabi-2026-27-forecast-seal.md
+- **RLVR**: answers sealed before the outcome, rewarded by what happened, with a reward anyone can recompute. First task: 72-hour temperature at 32 places. Floods, crops, forests and reservoirs next. Running now at emem.dev. The lab: https://vortx.ai/lab/. A sealed season: forecasts for 400 farm fields in Narsinghpur district, India, sealed 4 Dec 2026, scored on or after 10 Jun 2027: https://emem.dev/memories/by_attester/k572x7go/narsinghpur-rabi-2026-27-forecast-seal.md
 - **geo.qa** (https://geo.qa): answers about any place on Earth, each with a receipt, private to one organisation.
 - Also on emem: eudr.dev (forest-loss checks under the EU Deforestation Regulation, https://vortx.ai/eudr/; a plugin in ChatGPT, https://chatgpt.com/plugins/plugin_asdk_app_6ac09a423a3c8191a16bd94c86b368fa, and Claude, https://claude.ai/customize/plugins/id/8bdeb044-b8de-4bd8-8170-87bdfa24da47%40anthropic-plugin-directory?via=directory) and propcheck.dev (property records, in development, https://vortx.ai/propcheck/).
 
@@ -85,7 +85,7 @@ curl -s -X POST https://emem.dev/v1/memory_token/resolve \
 
 ## Encode your own data
 
-A device keeps its files and sends tokens. The lab page writes the same note in the browser, with nothing uploaded: https://vortx.ai/lab/#connect
+A device keeps its files and sends tokens. The demos page writes the same note in the browser, with nothing uploaded: https://vortx.ai/demos/#connect
 
 - **install** `pip install blake3 "ememdev[signing]"`
 - **encode** `python3 emem_point.py FILE [--source URL] [--stamp] > FILE.md` with https://vortx.ai/tools/emem_point.py
@@ -96,7 +96,8 @@ A device keeps its files and sends tokens. The lab page writes the same note in 
 
 - `/` the homepage, a story in seven scenes: why copies drift (`/#story`), emem and a reading you can check (`/#today`), the ladder (`/#ladder`), try it (`/#try`), company (`/#company`), office hours (`/#build`)
 - `/research/emem-poster-bifold-esa-2026-10-19.pdf` the poster with the measured results
-- `/lab/` the emem lab: the live demos (devices, samples, encode, try @emem). Old homepage links such as `/?s=<cid>` and `/#how` forward here
+- `/lab/` the lab: RLVR on the physical world, the method, the sealed season and the tasks open now
+- `/demos/` the live emem demos (devices, samples, encode, try @emem). Old homepage links such as `/?s=<cid>` and `/#how` forward here
 - `/proof/` every check, step by step
 - `/press/` every dated release and listing; as data: `/data/timeline.json`
 - `/research/` papers and models · `/emem/` the protocol · `/geo-qa/` · `/eudr/` · `/propcheck/` · `/trust/` · `/spatial-ai/`

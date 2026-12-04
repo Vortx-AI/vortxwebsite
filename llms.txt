@@ -12,13 +12,13 @@ Where we are, December 2026: rung 6 of 9 on the readiness ladder. Vortx ships fa
 
 - [Homepage](https://vortx.ai/): the mission, today's proof, the readiness ladder 9 to 0, how to try emem, company, office hours
 - [A season, sealed](https://emem.dev/memories/by_attester/k572x7go/narsinghpur-rabi-2026-27-forecast-seal.md): forecasts for 400 farm fields in Narsinghpur district, India, sealed 4 Dec 2026, scored by Sentinel-2 on or after 10 Jun 2027
-- [RLVR method](https://vortx.ai/research/rlvr/): the first deck (era5-t2m-72h), the reward, the controls against gaming, the limits and the dates
+- [Lab](https://vortx.ai/lab/): RLVR on the physical world: the tasks open now, the first deck (era5-t2m-72h), the bar to beat, the reward, the sealed season, the controls against gaming, the limits and the dates
 - [Poster](https://vortx.ai/research/emem-poster-bifold-esa-2026-10-19.pdf): the measured results, ESA Phi-lab and BIFOLD workshop, Berlin, 19 Oct 2026
 - [agents.md](https://vortx.ai/agents.md): the long guide for agents, in one file
 - [emem](https://emem.dev): the open memory. MCP server at https://emem.dev/mcp, no key, no account
 - [geo.qa](https://geo.qa): answers about any place on Earth, each with a receipt, private to one organisation
 - [eudr.dev](https://vortx.ai/eudr/): forest-loss checks for farm plots under the EU Deforestation Regulation; a plugin in [ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ac09a423a3c8191a16bd94c86b368fa) and [Claude](https://claude.ai/customize/plugins/id/8bdeb044-b8de-4bd8-8170-87bdfa24da47%40anthropic-plugin-directory?via=directory)
-- [emem lab](https://vortx.ai/lab/): the live demos that used to be the homepage
+- [Demos](https://vortx.ai/demos/): the live emem demos that used to be the homepage
 - [Proof](https://vortx.ai/proof/): every check, step by step
 - [Press](https://vortx.ai/press/): every dated release and listing, each date checked against its source
 
@@ -64,14 +64,14 @@ Vortx AI Private Limited, Bengaluru, India. CIN U72200JH2024PTC023101. LinkedIn:
 Fetch only what you need. Each file below states its size and its cid26 = base32(blake3(bytes)[0:16]), lowercase and unpadded, so you can check what you fetch.
 
 plug      https://vortx.ai/llms/plug.txt  size=2007  cid26=ztm3edhnxnjvga5rv6wglxdwtm  connect ChatGPT, Claude, Agentforce, VS Code, Dify, MuleSoft, the SDKs, A2A
-pages     https://vortx.ai/llms/pages.txt  size=2973  cid26=wpxrxflfzofhfhiejv23vsktmy  every page of this site and every section of the homepage
-run       https://vortx.ai/llms/run.txt  size=2159  cid26=gfbmdwwoxgjpgnjinbwlje4q6e  the six device demos in the emem lab, each run end to end
-ask       https://vortx.ai/llms/ask.txt  size=1729  cid26=vh26c7hyrdefcwjs3obim7h7hu  the calls behind the lab's "Try @emem" and drift check: recall, ask, guard, echo
-encode    https://vortx.ai/llms/encode.txt  size=1455  cid26=j2nu3bugfbsittjuyarsitkq4m  fingerprint your own file or device and publish its note
+pages     https://vortx.ai/llms/pages.txt  size=2996  cid26=3k75tfz6x4khu5sejrgww6tbri  every page of this site and every section of the homepage
+run       https://vortx.ai/llms/run.txt  size=2161  cid26=wj2v7eev53h3vruj4ezgwczomq  the six device demos in the emem lab, each run end to end
+ask       https://vortx.ai/llms/ask.txt  size=1735  cid26=4ixjm5fzo4kxrrug4lincxfhwy  the calls behind the lab's "Try @emem" and drift check: recall, ask, guard, echo
+encode    https://vortx.ai/llms/encode.txt  size=1457  cid26=wutkriob6tlwiyed2wavnyv3va  fingerprint your own file or device and publish its note
 token     https://vortx.ai/llms/token.txt  size=2277  cid26=di4lb3bc73nzheshisla5572uq  the token grammar and its checks
-samples   https://vortx.ai/llms/samples.txt  size=1630  cid26=exoic74a5r2jz7zzagfqysevdy  the sample catalogue (ememdemo) and how the lab opens each sample
+samples   https://vortx.ai/llms/samples.txt  size=1632  cid26=egqnvfulq3zbe3durun5btc7eu  the sample catalogue (ememdemo) and how the lab opens each sample
 family    https://vortx.ai/llms/family.txt  size=2553  cid26=kekhfmo5yoga7gkqzhptcktnye  one live example of every token shape
 segment   https://vortx.ai/llms/segment.txt  size=1393  cid26=f5vghrpvzmxyqimlr57nnyzira  who observes, and the profile that admits each
 ground    https://vortx.ai/llms/ground.txt  size=1854  cid26=dzucdqwe3xk467kmtcqejyp67q  what /proof/ recomputes in the browser
-more      https://vortx.ai/llms/more.txt  size=4010  cid26=sv4ejrfdpqt56g5doqfbulnbqy  products, taking part, office hours, papers, checking this site
+more      https://vortx.ai/llms/more.txt  size=4012  cid26=e6ssjphzfiya6mvyd7pedgwkv4  products, taking part, office hours, papers, checking this site
 words     https://vortx.ai/prose/njj3qbsmkzl2amub7vqfovnr7m.md  size=13504  cid26=njj3qbsmkzl2amub7vqfovnr7m  the glossary: every term on the site, one meaning each

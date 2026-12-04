@@ -43,19 +43,6 @@ h3 { font: 500 19px/1.35 var(--sans); }
 .skip { position: absolute; left: -999px; top: 8px; background: var(--text); color: var(--bg); padding: 8px 12px; z-index: 10; }
 .skip:focus { left: 8px; }
 
-/* header */
-.top { position: sticky; top: 0; z-index: 5; background: rgba(13, 17, 23, 0.86); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(255, 255, 255, 0.06); }
-.top-in { display: flex; align-items: center; justify-content: space-between; height: 58px; }
-.brand { display: inline-flex; align-items: center; gap: 9px; color: var(--text); text-decoration: none; font: 500 17px var(--sans); }
-.brand picture { display: inline-flex; }
-.top .brand img { width: 28px; height: 28px; }
-.brand b { font-weight: 500; color: var(--muted); }
-.nav { display: flex; align-items: center; gap: 26px; }
-.nav a { color: var(--muted); text-decoration: none; font-size: 15px; }
-.nav a:hover { color: var(--text); }
-.nav .nav-cta { color: var(--bg); background: var(--text); padding: 7px 14px; border-radius: 6px; font-weight: 500; }
-.nav .nav-cta:hover { color: var(--bg); background: #fff; }
-.menu { display: none; background: none; border: 1px solid var(--line); color: var(--text); font: 14px var(--sans); padding: 6px 12px; border-radius: 6px; cursor: pointer; }
 
 /* buttons */
 .btn { display: inline-block; padding: 12px 20px; border: 1px solid var(--line); border-radius: 6px; color: var(--text); text-decoration: none; font: 500 15px var(--sans); }
@@ -280,19 +267,6 @@ details.rung-body > p { margin: 2px 0 8px; }
 .doors a { display: inline-block; margin-right: 16px; overflow-wrap: anywhere; }
 .hours { margin: 36px 0 0; padding-top: 24px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: center; justify-content: space-between; text-align: left; }
 
-/* footer */
-.foot { padding: 48px 0 28px; border-top: 1px solid var(--line-soft); font-size: 15px; }
-.foot-cols { display: grid; grid-template-columns: minmax(0, 2fr) repeat(3, minmax(0, 1fr)); gap: 32px; }
-.foot-brand p { color: var(--muted); margin-top: 12px; }
-.foot-brand .follow { margin-top: 4px; }
-.foot-brand .follow a { color: var(--text); text-decoration: none; }
-.foot-brand .follow a:hover { color: var(--blue); }
-.foot h4 { font: 500 13px var(--mono); color: var(--muted); margin: 0 0 12px; }
-.foot-cols > div > a { display: block; color: var(--text); text-decoration: none; padding: 3px 0; }
-.foot-cols > div > a:hover { color: var(--blue); }
-.foot-cols .foot-brand > .brand { display: inline-flex; padding: 0; }
-.release { margin: 32px 0 0; color: var(--muted); font-size: 13px; overflow-wrap: anywhere; }
-.base { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line-soft); color: var(--muted); font-size: 13px; }
 
 /* scroll reveal: only while the script runs, never for people who ask for less motion */
 .js .reveal { opacity: 0; transform: translateY(14px); transition: opacity 0.7s ease, transform 0.7s ease; }
@@ -306,13 +280,11 @@ details.rung-body > p { margin: 2px 0 8px; }
   .js .reveal { opacity: 1; transform: none; transition: none; }
 }
 
-/* small screens */
+/* small screens (the header and footer live in shell.css) */
 @media (max-width: 900px) {
   .drift { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .company-grid { grid-template-columns: 1fr; gap: 32px; }
   .doors, .connect { grid-template-columns: 1fr; gap: 16px; }
-  .foot-cols { grid-template-columns: 1fr 1fr; }
-  .foot-brand { grid-column: 1 / -1; }
   .prow { grid-template-columns: 1fr auto; gap: 6px 16px; }
   .prow .state { grid-column: 2; grid-row: 1; }
   .prow dd:not(.state) { grid-column: 1 / -1; }
@@ -320,11 +292,6 @@ details.rung-body > p { margin: 2px 0 8px; }
 @media (max-width: 720px) {
   :root { --gutter: 20px; }
   body { font-size: 16px; }
-  .menu { display: block; }
-  .nav { display: none; position: absolute; top: 58px; left: 0; right: 0; flex-direction: column; align-items: flex-start; gap: 0; padding: 8px 20px 20px; background: var(--bg); border-bottom: 1px solid var(--line); }
-  .nav.open, .nav.is-open { display: flex; }
-  .nav a { padding: 10px 0; font-size: 17px; }
-  .nav .nav-cta { margin-top: 8px; }
   .hero { min-height: calc(100svh - 58px); }
   .lede { font-size: 16px; margin-top: 16px; }
   .scene { padding: 68px 0; }
