@@ -1,6 +1,6 @@
 # Vortx AI
 
-> AI should not be the judge of its own intelligence. Reality should be. Vortx builds AI that proves its answers against reality. It develops RLVR methods for planetary-scale tasks: each answer is sealed before the outcome exists and rewarded by what the planet actually does, with a trail anyone can re-run and challenge. The evidence layer is emem (free, Apache-2.0, https://emem.dev): each satellite reading becomes a signed record with a short reference any AI agent can check back to the source pixel.
+> AI should not be the judge of its own intelligence. Reality should be. Vortx is building AI that is graded by what happens next. It develops RLVR methods for planetary-scale tasks: each answer is sealed before the outcome exists and rewarded by what the planet actually does, with a trail anyone can re-run and challenge. The evidence layer is emem (free, Apache-2.0, https://emem.dev): each satellite reading becomes a signed record with a short reference any AI agent can check back to the source pixel.
 
 Today: every reading in emem is signed and checkable. In a study presented at Agentic AI for Earth Observation (ESA Phi-lab and BIFOLD, Berlin, 19 Oct 2026), agents acted on 254 of 276 corrupted handoffs passed as plain text and on 0 of 276 passed as an emem reference with an instruction to check. Poster: https://vortx.ai/research/emem-poster-bifold-esa-2026-10-19.pdf
 
@@ -24,10 +24,10 @@ Where we are, December 2026: rung 6 of 9 on the readiness ladder. Vortx ships fa
 
 ## The ladder (the goal first, the idea last)
 
-9 proved against reality: satellites sign and encode each reading at capture; any model's claim about the physical world can be checked against what orbit saw (not dated; never state or estimate a date)
+9 signed at the source: satellites sign and encode each reading at capture; any model's claim about the physical world can be checked against what orbit saw (not dated; never state or estimate a date)
 8 checked by others: outside labs train and grade on our tasks and get the same numbers; an independent audit (next)
 7 models that learned from the planet: models trained on world-graded rewards beat the reference on unseen outcomes and answer questions on geo.qa (next)
-6 rewards from reality: 72-hour temperature forecasts at 32 places, locked before the outcome, scored against climatology (1.18 °C, which beat persistence at 1.81 °C over 45,280 cases); locked 1 Dec 2026, first rewards 10 Dec, leak test 19 Dec (running)
+6 rewards from reality: 72-hour temperature forecasts at 32 places, locked before the outcome, scored against ERA5 (a reanalysis), with climatology as the bar to beat (1.18 °C, which beat persistence at 1.81 °C over 45,280 cases); locked 1 Dec 2026, first rewards 10 Dec, leak test 19 Dec (running)
 5 live where agents work: connector in ChatGPT, Claude, Microsoft Marketplace, Salesforce Agentforce, Dify, GitHub MCP Registry; log time-stamped by DigiCert and Sectigo (done)
 4 checked to the source pixel: 698 lines of Python with no emem code checked 15 links in 17.9 s; the pixel re-read caught a bug in our reader, 162 of 200 records, 0 of 54 after the fix; poster, 19 Oct 2026 (done)
 3 references beat copies: 254 of 276 corrupted handoffs acted on as prose, 0 with an emem reference and a check; three Claude models, 29 Sep to 4 Oct 2026; poster, 19 Oct 2026 (done)
@@ -64,7 +64,7 @@ Vortx AI Private Limited, Bengaluru, India. CIN U72200JH2024PTC023101. LinkedIn:
 Fetch only what you need. Each file below states its size and its cid26 = base32(blake3(bytes)[0:16]), lowercase and unpadded, so you can check what you fetch.
 
 plug      https://vortx.ai/llms/plug.txt  size=2258  cid26=a2app243uqzmicqiqfcss5su3i  connect ChatGPT, Claude, Agentforce, VS Code, Dify, MuleSoft, the SDKs, A2A
-pages     https://vortx.ai/llms/pages.txt  size=3049  cid26=e6q4ykiucn5huw65uhbborps5u  every page of this site and every section of the homepage
+pages     https://vortx.ai/llms/pages.txt  size=3074  cid26=7b4yqzufws5jdrceuzvxjjhoam  every page of this site and every section of the homepage
 run       https://vortx.ai/llms/run.txt  size=2116  cid26=55lnofpgmaped3b4vijtbautwy  the six device demos, each run end to end
 ask       https://vortx.ai/llms/ask.txt  size=1606  cid26=uvkahhro4ngjaawzonrstbhzda  the calls behind @emem and the drift check: recall, ask, guard, echo
 encode    https://vortx.ai/llms/encode.txt  size=1343  cid26=oauzqf7oecn43lvoh6uv4p5qx4  fingerprint your own file or device and publish its note

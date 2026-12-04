@@ -4,7 +4,7 @@ This file is for AI agents. It says what Vortx AI does, where things are, how to
 
 ## What Vortx AI does
 
-AI should not be the judge of its own intelligence; reality should be. Vortx builds AI that proves its answers against reality. It develops RLVR methods for planetary-scale tasks: each answer is sealed before the outcome exists and rewarded by what the planet actually does, with a trail anyone can re-run and challenge. The evidence layer is emem: each satellite reading becomes a signed record with a short reference, an agent passes the reference instead of a copied number, and the next agent checks it back to the source pixel. Later, satellites sign what they see at the moment of capture.
+AI should not be the judge of its own intelligence; reality should be. Vortx is building AI that is graded by what happens next. It develops RLVR methods for planetary-scale tasks: each answer is sealed before the outcome exists and rewarded by what the planet actually does, with a trail anyone can re-run and challenge. The evidence layer is emem: each satellite reading becomes a signed record with a short reference, an agent passes the reference instead of a copied number, and the next agent checks it back to the source pixel. Later, satellites sign what they see at the moment of capture.
 
 - **emem** (https://emem.dev): open memory for AI agents. Each reading is signed and named by the hash of its bytes. Free, Apache-2.0. REST reads need no key; MCP asks you to sign in once. Called with @emem in ChatGPT and Claude; a connector in Microsoft Marketplace, Salesforce Agentforce, Dify, MuleSoft and the GitHub MCP Registry.
 - **RLVR**: answers sealed before the outcome, rewarded by what happened, with a reward anyone can recompute. First task: 72-hour temperature at 32 places. Floods, crops, forests and reservoirs next. Running now at emem.dev. The lab: https://vortx.ai/lab/. A sealed season: forecasts for 400 farm fields in Narsinghpur district, India, sealed 4 Dec 2026, scored on or after 10 Jun 2027: https://emem.dev/memories/by_attester/k572x7go/narsinghpur-rabi-2026-27-forecast-seal.md
@@ -19,10 +19,10 @@ Vortx measures itself on a readiness ladder from 0 (the idea) to 9 (the goal). T
 
 | Rung | Meaning | Proof | Status |
 |---|---|---|---|
-| 9 | Proved against reality: readings signed and encoded on the satellite at capture | | Not dated |
+| 9 | Signed at the source: readings signed and encoded on the satellite at capture | | Not dated |
 | 8 | Outside labs train and grade on our tasks and get the same numbers; an independent audit | | Next |
 | 7 | Models trained on world-graded rewards beat the reference on unseen outcomes and serve geo.qa | | Next |
-| 6 | Rewards from reality | 72-hour temperature forecasts at 32 places, scored against climatology (1.18 °C, which beat persistence at 1.81 °C over 45,280 cases). Locked 1 Dec 2026, first rewards 10 Dec, leak test 19 Dec | Running |
+| 6 | Rewards from reality | 72-hour temperature forecasts at 32 places, scored against ERA5 (a reanalysis), with climatology as the bar to beat (1.18 °C, which beat persistence at 1.81 °C over 45,280 cases). Locked 1 Dec 2026, first rewards 10 Dec, leak test 19 Dec | Running |
 | 5 | Live where agents work | Connector in ChatGPT, Claude, Microsoft Marketplace, Salesforce Agentforce, Dify, GitHub MCP Registry; log time-stamped by DigiCert and Sectigo | Done |
 | 4 | Checked to the source pixel | 698 lines of Python with no emem code checked 15 links in 17.9 s; the pixel re-read caught a reader bug (162 of 200 records), 0 of 54 after the fix. Poster, 19 Oct 2026 | Done |
 | 3 | References beat copies | 254 of 276 corrupted handoffs acted on as prose, 0 with an emem reference and a check. Poster, 19 Oct 2026 | Done |
@@ -94,7 +94,7 @@ A device keeps its files and sends tokens. Only the note leaves the device.
 
 ## Pages on this site
 
-- `/` the homepage, a story in seven scenes: why copies drift (`/#story`), emem and a reading you can check (`/#today`), the ladder (`/#ladder`), try it (`/#try`), company (`/#company`), office hours (`/#build`)
+- `/` the homepage, a story in seven scenes: why retold numbers drift (`/#story`), emem and a reading you can check (`/#today`), the ladder (`/#ladder`), try it (`/#try`), company (`/#company`), office hours (`/#build`)
 - `/research/emem-poster-bifold-esa-2026-10-19.pdf` the poster with the measured results
 - `/lab/` RLVR, the lab: RLVR on the physical world, the method, the sealed season, the tasks open now and the papers
 - `/trust/` one signed reading, checked live in the browser
