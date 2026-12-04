@@ -212,14 +212,21 @@
     <section class="scene scene-dark" aria-labelledby="grade-h">
       <div class="wrap">
         <h2 id="grade-h" class="reveal">The planet grades AI.</h2>
-        <p class="say reveal">Models forecast the weather at 32 places. Each answer is locked before the outcome exists, then marked by what happens.</p>
+        <p class="say reveal">Every benchmark has an answer key, and keys leak. Tomorrow has no key yet. So the planet sets the exam, and each answer is sealed before the outcome exists.</p>
+        <div class="race reveal" role="img" aria-label="Average miss on 72-hour temperature forecasts at 32 places: persistence 1.81 °C, climatology 1.18 °C. AI models are sealed; first marks 10 December 2026.">
+          <div class="lane"><p class="who">Persistence<small>tomorrow looks like today</small></p><div class="track"><span class="bar slow"></span></div><p class="miss slow">1.81 °C off</p></div>
+          <div class="lane"><p class="who">Climatology<small>the usual for that date</small></p><div class="track"><span class="bar par"></span></div><p class="miss par">1.18 °C off</p></div>
+          <div class="lane ai"><p class="who">AI models<small>answers sealed 1 Dec</small></p><div class="track"><span class="bar sealed"></span></div><p class="miss" data-after="2026-12-10" data-then="Marked. See emem.dev">Marked 10 Dec</p></div>
+        </div>
+        <p class="note reveal">Average miss on 72-hour temperature at 32 places, over 45,280 cases. Shorter wins. A model earns a reward only when it misses by less than climatology, and anyone can recompute the reward.</p>
         <ol class="timeline reveal">
-          <li class="past" data-d="2026-12-01"><span class="d">1 Dec</span><span class="c">Forecasts locked</span></li>
+          <li class="past" data-d="2026-12-01"><span class="d">1 Dec</span><span class="c">Answers sealed</span></li>
           <li data-d="2026-12-07"><span class="d">7 Dec</span><span class="c">Data frozen</span></li>
           <li data-d="2026-12-10"><span class="d">10 Dec</span><span class="c">First rewards</span></li>
           <li data-d="2026-12-19"><span class="d">19 Dec</span><span class="c">Leak test published</span></li>
         </ol>
-        <p class="note reveal">To earn a reward, a model must beat climatology, which beat persistence 1.18 °C to 1.81 °C over 45,280 cases. Running now at <a href="https://emem.dev">emem.dev</a>.</p>
+        <p class="say reveal">Temperature is the first exam. Water, crops, forest and fire come next, from readings emem already signs.</p>
+        <p class="note reveal">Running now at <a href="https://emem.dev">emem.dev</a>.</p>
       </div>
     </section>
 
