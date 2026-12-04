@@ -1,8 +1,8 @@
 {
   "schema": "vortx.site_manifest.v1",
-  "cid": "4iqnp2k2kz625ktiaj2rsn4dfpc3jo3npv4zcqzty344tghpuh4q",
-  "commit": "1a56e02cf95e2bc894ca9f50d311f5b86e51c468",
-  "generated_at": "2026-12-04T16:29:05Z",
+  "cid": "5c56cauahedhhrforqhuxfowbkbdscsdoljhy3llfwq5cfggdhia",
+  "commit": "3cd90b120b9416247ef8835dffb7ac98fedb850f",
+  "generated_at": "2026-12-04T16:30:37Z",
   "files": {
     ".nojekyll": {
       "blake3": "v4jutopv7gq2nicajxvdnxgjjgn4wjojvxarfn6mtkj4vza7gjra",
@@ -689,8 +689,8 @@
       "bytes": 77121
     },
     "index.html": {
-      "blake3": "od2zb4ps2bowvdyzbxcdv3agjielkcf52r6gl6fzswbowakgripq",
-      "bytes": 29265
+      "blake3": "xpl6xfbiwj2dyqau5scuf7j2iu3pq4vl24xe3afqt54l5yhzzcfa",
+      "bytes": 29176
     },
     "js/agents.js": {
       "blake3": "opkegrbp6gyyjgl7lv62vj3ajcjnrtiegbdt2q3ft3wcoapg3gra",
