@@ -2,7 +2,6 @@
  *   nav      open/close on small screens; mark the section in view
  *   copy     [data-copy] buttons
  *   log      the transparency-log head, its ed25519 signature checked here
- *   stars    GitHub stars for emem, shown only when GitHub answers
  *   count    live counts from emem (skills, topics, log size, coverage)
  *   release  this site's own content address (.well-known/site-manifest.json)
  *   reveal   legacy .reveal blocks on inner pages
@@ -154,13 +153,6 @@
         consistent(prev.tree_size, vx.unb32(prev.root_b32), s.tree_size, vx.unb32(s.root_b32), (c.consistency_proof_b32 || []).map(vx.unb32));
       if (fine) { say('is-ok', 'Since ' + when(prev.seen_at) + ' it grew by ' + grew(s.tree_size - prev.tree_size) + ', and the proof that it only grew checks here ✓'); keep(); }
       else say('is-bad', 'The proof that the log only grew since ' + when(prev.seen_at) + ' did not check.');
-    }).catch(function () {});
-  }
-
-  /* GitHub stars: not shown in the top bar any more (a count is not a check); kept for pages that ask with data-stars-show */
-  if (document.querySelector('[data-stars][data-stars-show]')) {
-    fetch('https://api.github.com/repos/Vortx-AI/emem').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) {
-      if (typeof j.stargazers_count === 'number') setText('[data-stars]', '★ ' + j.stargazers_count);
     }).catch(function () {});
   }
 

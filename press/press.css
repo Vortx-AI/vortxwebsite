@@ -16,7 +16,7 @@
 .nr-hero { padding: 104px 0 72px; text-align: center; }
 .nr-hero h1 { font-size: min(calc((100vw - 2 * var(--gutter)) / 9.6), 72px); }
 .nr-hero .lede { text-shadow: none; color: #d6dde4; }
-.nr-n { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; max-width: 820px; margin: 44px auto 0; padding: 0; list-style: none; }
+.nr-n { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; max-width: 900px; margin: 44px auto 0; padding: 0; list-style: none; }
 .nr-n li { display: grid; gap: 6px; padding: 20px 14px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); min-width: 0; }
 .nr-n b { font: 400 40px/1 var(--serif); color: var(--text); font-variant-numeric: tabular-nums; }
 .nr-n b.is-live { color: var(--green); }

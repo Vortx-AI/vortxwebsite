@@ -187,6 +187,4 @@
   get('https://registry.modelcontextprotocol.io/v0/servers?search=' + encodeURIComponent('io.github.Vortx-AI/emem') + '&limit=100').then(function (j) { put('releases', (j.servers || []).filter(function (x) { return (x.server || x).name === 'io.github.Vortx-AI/emem'; }).length); }).catch(function () {});
   get('https://emem.dev/v1/tools').then(function (j) { var t = j.tools || j; put('tools', Array.isArray(t) ? t.length : null); }).catch(function () {});
   get('https://emem.dev/v1/log/sth').then(function (j) { put('log', +((j.sth || j).tree_size)); }).catch(function () {});
-  get('https://marketplace.dify.ai/api/v1/plugins/vortx-ai/emem').then(function (j) { put('dify', +(((j.data || {}).plugin || {}).install_count)); }).catch(function () {});
-  get('https://api.github.com/repos/Vortx-AI/emem').then(function (j) { put('stars', +j.stargazers_count); }).catch(function () {});
 })();
