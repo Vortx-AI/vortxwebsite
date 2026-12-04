@@ -62,7 +62,7 @@ Vortx AI Private Limited, Bengaluru, India. CIN U72200JH2024PTC023101. Founders:
 Fetch only what you need. Each file below states its size and its cid26 = base32(blake3(bytes)[0:16]), lowercase and unpadded, so you can check what you fetch.
 
 plug      https://vortx.ai/llms/plug.txt  size=2007  cid26=ztm3edhnxnjvga5rv6wglxdwtm  connect ChatGPT, Claude, Agentforce, VS Code, Dify, MuleSoft, the SDKs, A2A
-pages     https://vortx.ai/llms/pages.txt  size=2640  cid26=xrg3yoiqrtpph4scxjjijiy23y  every page of this site and every section of the homepage
+pages     https://vortx.ai/llms/pages.txt  size=2694  cid26=befldqxut7dulolidaajpz6sji  every page of this site and every section of the homepage
 run       https://vortx.ai/llms/run.txt  size=2159  cid26=gfbmdwwoxgjpgnjinbwlje4q6e  the six device demos in the emem lab, each run end to end
 ask       https://vortx.ai/llms/ask.txt  size=1729  cid26=vh26c7hyrdefcwjs3obim7h7hu  the calls behind the lab's "Try @emem" and drift check: recall, ask, guard, echo
 encode    https://vortx.ai/llms/encode.txt  size=1455  cid26=j2nu3bugfbsittjuyarsitkq4m  fingerprint your own file or device and publish its note

@@ -32,8 +32,8 @@ p { margin: 0 0 1em; }
 h1, h2, h3, h4 { margin: 0; font-weight: 400; }
 
 /* Every heading stays on one line. Each size comes from the heading's measured width in
-   Newsreader: the hero line is 11.3em wide, the longest scene title 9.5em. */
-h1 { font: 400 min(calc((100vw - 2 * var(--gutter)) / 11.8), 90px)/1.05 var(--serif); letter-spacing: -0.015em; white-space: nowrap; }
+   Newsreader: the hero line is 16.0em wide, the longest scene title 9.5em. */
+h1 { font: 400 min(calc((100vw - 2 * var(--gutter)) / 16.6), 66px)/1.05 var(--serif); letter-spacing: -0.015em; white-space: nowrap; }
 h2 { font: 400 min(calc((100vw - 2 * var(--gutter)) / 10.2), 60px)/1.1 var(--serif); letter-spacing: -0.01em; white-space: nowrap; }
 h3 { font: 500 19px/1.35 var(--sans); }
 
@@ -265,7 +265,6 @@ details.rung-body > p { margin: 2px 0 8px; }
 }
 @media (max-width: 720px) {
   :root { --gutter: 20px; }
-  h1 { font-size: min(calc((100vw - 2 * var(--gutter)) / 8.4), 76px); }
   body { font-size: 16px; }
   .menu { display: block; }
   .nav { display: none; position: absolute; top: 58px; left: 0; right: 0; flex-direction: column; align-items: flex-start; gap: 0; padding: 8px 20px 20px; background: var(--bg); border-bottom: 1px solid var(--line); }
@@ -273,7 +272,7 @@ details.rung-body > p { margin: 2px 0 8px; }
   .nav a { padding: 10px 0; font-size: 17px; }
   .nav .nav-cta { margin-top: 8px; }
   .hero { min-height: calc(100svh - 58px); }
-  .lede { font-size: 18px; }
+  .lede { font-size: 16px; margin-top: 16px; }
   .scene { padding: 68px 0; }
   .say { font-size: 19px; }
   .drift .v { font-size: 22px; }
@@ -291,8 +290,6 @@ details.rung-body > p { margin: 2px 0 8px; }
   .rung .state, .rung.fold .state { grid-column: 2; text-align: left; padding-top: 0; }
   .rung.fold .rung-n { width: 34px; height: 34px; font-size: 14px; }
   details.rung-body > summary { min-height: 34px; }
-  .h1-lead { display: none; }
-  .h1-word { text-transform: capitalize; }
   .finale { min-height: 560px; }
   .hours { flex-direction: column; align-items: flex-start; }
 }
