@@ -1,5 +1,6 @@
 /* home.js: the only script on the homepage. The page reads the same without it.
  *   reveal   fade each scene in as it scrolls into view
+ *   timeline mark the dates that have passed
  *   menu     open and close the menu on small screens
  *   check    "Check this reading": fetch the reading from emem.dev and verify its ed25519 signature here
  *   release  this site's own content address, from /.well-known/site-manifest.json
@@ -21,6 +22,14 @@
     }, { rootMargin: '0px 0px -8% 0px' });
     document.querySelectorAll('.reveal').forEach(function (el) { seen.observe(el); });
   }
+
+  /* timeline: dates already passed fill in, the next one is ringed. The page ships with 1 Dec filled. */
+  var today = new Date().toISOString().slice(0, 10), nextSet = false;
+  document.querySelectorAll('.timeline [data-d]').forEach(function (li) {
+    var past = li.getAttribute('data-d') <= today;
+    li.classList.toggle('past', past);
+    if (!past && !nextSet) { li.classList.add('next'); nextSet = true; }
+  });
 
   /* menu */
   var menu = document.querySelector('[data-menu]'), nav = document.getElementById('nav');

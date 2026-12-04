@@ -104,7 +104,7 @@ A device keeps its files and sends tokens. The lab page writes the same note in 
 
 ## Company
 
-Vortx AI Private Limited, Bengaluru, India. CIN U72200JH2024PTC023101. Founders: Avijeet Kumar Singh, co-founder and CEO; Jaya Kumari, co-founder and CTO. Supported by Seraphim Space, NVIDIA Inception and AWS Activate.
+Vortx AI Private Limited, Bengaluru, India. CIN U72200JH2024PTC023101. Founders: Avijeet Kumar Singh, co-founder and CEO (https://www.linkedin.com/in/avijeeet/); Jaya Kumari, co-founder and CTO (https://www.linkedin.com/in/jaya-kr/). Supported by Seraphim Space, NVIDIA Inception and AWS Activate.
 
 - **email** avijeet@vortx.ai for labs, partners, investors, geo.qa and press
 - **office hours** free, 30 minutes, open to anyone; a person books at https://outlook.office.com/book/meetvortxfounders@vortx.ai/

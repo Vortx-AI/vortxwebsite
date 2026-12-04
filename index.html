@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr" data-words="njj3qbsmkzl2amub7vqfovnr7m" data-words-size="13504" data-llms-size="7000">
+<html lang="en" dir="ltr" data-words="njj3qbsmkzl2amub7vqfovnr7m" data-words-size="13504" data-llms-size="7077">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
@@ -64,8 +64,8 @@
     "foundingDate": "2024",
     "email": "avijeet@vortx.ai",
     "founder": [
-      { "@type": "Person", "name": "Avijeet Kumar Singh", "jobTitle": "Co-founder and CEO" },
-      { "@type": "Person", "name": "Jaya Kumari", "jobTitle": "Co-founder and CTO" }
+      { "@type": "Person", "name": "Avijeet Kumar Singh", "jobTitle": "Co-founder and CEO", "sameAs": "https://www.linkedin.com/in/avijeeet/" },
+      { "@type": "Person", "name": "Jaya Kumari", "jobTitle": "Co-founder and CTO", "sameAs": "https://www.linkedin.com/in/jaya-kr/" }
     ],
     "funder": [
       { "@type": "Organization", "name": "Seraphim Space" },
@@ -116,7 +116,7 @@
       </div>
       <div class="hero-in wrap">
         <h1 id="hero-h">Ground truth, from orbit.</h1>
-        <p class="lede">The next source of truth for AI is in orbit. Vortx turns what satellites see into records any AI can check, and into tests the planet marks.</p>
+        <p class="lede">AI learned the world from what people wrote. Next, it learns from what satellites see: readings any AI can check, and tests the planet marks.</p>
         <p class="actions"><a class="btn btn-main" href="#story">Follow the story</a> <a class="btn btn-glass" href="#try">Try @emem</a></p>
       </div>
       <div class="hero-foot wrap">
@@ -129,18 +129,18 @@
     <section class="scene" id="story" aria-labelledby="drift-h">
       <div class="wrap">
         <h2 id="drift-h" class="reveal">Every copy drifts.</h2>
-        <p class="say reveal">AI learned the world by reading what people wrote. Every time a number is copied, it moves a little.</p>
+        <p class="say reveal">Every time a number is copied, it moves a little. A little is enough.</p>
         <ol class="drift reveal" aria-label="One reading, handed over eight ways">
-          <li class="true"><span class="v">0.4709</span><span class="c">the signed reading</span></li>
-          <li><span class="v">0.47</span><span class="c">rounded in a sentence</span></li>
-          <li><span class="v">0.3016</span><span class="c">the pixel next door</span></li>
-          <li><span class="v">0.4237</span><span class="c">the wrong date</span></li>
-          <li><span class="v">0.4370</span><span class="c">another satellite</span></li>
-          <li><span class="v">0.2824</span><span class="c">a point 597 m away</span></li>
-          <li><span class="v">0.2966</span><span class="c">an offset left out</span></li>
-          <li class="impossible"><span class="v">1.1427</span><span class="c">an offset applied twice</span></li>
+          <li class="true"><span class="v">0.4709</span><span class="c">the signed reading</span><span class="t">clears the line</span></li>
+          <li><span class="v">0.47</span><span class="c">rounded in a sentence</span><span class="t">wrong side</span></li>
+          <li><span class="v">0.3016</span><span class="c">the pixel next door</span><span class="t">wrong side</span></li>
+          <li><span class="v">0.4237</span><span class="c">the wrong date</span><span class="t">wrong side</span></li>
+          <li><span class="v">0.4370</span><span class="c">another satellite</span><span class="t">wrong side</span></li>
+          <li><span class="v">0.2824</span><span class="c">a point 597 m away</span><span class="t">wrong side</span></li>
+          <li><span class="v">0.2966</span><span class="c">an offset left out</span><span class="t">wrong side</span></li>
+          <li class="impossible"><span class="v">1.1427</span><span class="c">an offset applied twice</span><span class="t">cannot exist</span></li>
         </ol>
-        <p class="note reveal">One Sentinel-2 vegetation reading at Keylong, Lahaul, 25 Sep 2026, handed over eight ways. Six of the seven copies flip a simple watering decision. One is impossible.</p>
+        <p class="note reveal">One Sentinel-2 vegetation reading at Keylong, Lahaul, 25 Sep 2026, handed over eight ways. In our test, an irrigation rule switches at 0.4705. The true reading clears it by 0.0004. Even the rounded copy lands on the wrong side. This index never goes above 1.</p>
       </div>
     </section>
 
@@ -150,10 +150,10 @@
         <h2 id="measure-h" class="reveal">We measured it.</h2>
         <p class="say reveal">We handed AI agents corrupted readings and watched what they did.</p>
         <div class="pair reveal">
-          <div class="stat bad"><p class="big">254<small> of 276</small></p><p>acted on, when the reading came as plain text</p></div>
-          <div class="stat good"><p class="big">0<small> of 276</small></p><p>acted on, when it came as an emem reference with an instruction to check</p></div>
+          <div class="stat bad"><div class="dots" aria-hidden="true"><svg viewBox="0 0 276 144"><defs><pattern id="dot-off" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="3.6" fill="#30363d"/></pattern></defs><rect width="276" height="144" fill="url(#dot-off)"/></svg><svg class="hit" viewBox="0 0 276 144"><defs><pattern id="dot-red" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="3.6" fill="#ff7b72"/></pattern></defs><rect width="276" height="132" fill="url(#dot-red)"/><rect y="132" width="12" height="12" fill="url(#dot-red)"/></svg></div><p class="big">254<small> of 276</small></p><p>acted on, when the reading came as plain text</p></div>
+          <div class="stat good"><div class="dots" aria-hidden="true"><svg viewBox="0 0 276 144"><defs><pattern id="dot-held" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="3.6" fill="#7ee787" fill-opacity="0.5"/></pattern></defs><rect width="276" height="144" fill="url(#dot-held)"/></svg></div><p class="big">0<small> of 276</small></p><p>acted on, when it came as an emem reference with an instruction to check</p></div>
         </div>
-        <p class="note reveal">Three Claude models, 29 Sep to 4 Oct 2026. Presented at Agentic AI for Earth Observation, ESA Φ-lab and BIFOLD, Berlin, 19 Oct 2026. <a href="/research/emem-poster-bifold-esa-2026-10-19.pdf">Read the poster</a>.</p>
+        <p class="note reveal">Each dot is one corrupted handoff; red means an agent acted on it. Three Claude models, 29 Sep to 4 Oct 2026. Presented at Agentic AI for Earth Observation, ESA Φ-lab and BIFOLD, Berlin, 19 Oct 2026. <a href="/research/emem-poster-bifold-esa-2026-10-19.pdf">Read the poster</a>.</p>
       </div>
     </section>
 
@@ -168,10 +168,10 @@
           <p class="to"><span class="v">84 characters</span><span class="c">one signed reading from it</span></p>
         </div>
         <p class="token reveal"><code>emem:fact:defi.zb572.xoso.zb1ec:oj5ceccile62uvm6hedpuk67cjt2pqc7z33mtsyuffgakxbxmyaa</code></p>
-        <p class="token-check reveal"><button class="check" type="button" data-token="emem:fact:defi.zb572.xoso.zb1ec:oj5ceccile62uvm6hedpuk67cjt2pqc7z33mtsyuffgakxbxmyaa" data-value="0.4708994708994709">Check this reference</button></p>
+        <p class="token-check reveal"><button class="check" type="button" data-token="emem:fact:defi.zb572.xoso.zb1ec:oj5ceccile62uvm6hedpuk67cjt2pqc7z33mtsyuffgakxbxmyaa" data-value="0.4708994708994709">Check the Keylong reading</button></p>
         <p class="check-out center" aria-live="polite"></p>
 
-        <h3 class="sub reveal">Check it yourself.</h3>
+        <h3 class="sub reveal">One spot, three dates.</h3>
         <ol class="frames reveal">
           <li class="frame">
             <div class="shot"><picture>
@@ -212,12 +212,12 @@
     <section class="scene scene-dark" aria-labelledby="grade-h">
       <div class="wrap">
         <h2 id="grade-h" class="reveal">The planet grades AI.</h2>
-        <p class="say reveal">Benchmarks leak. Tomorrow doesn't. Models forecast the weather at 32 places; each answer is locked before the outcome exists, then marked by what happens.</p>
+        <p class="say reveal">Benchmarks leak. Tomorrow doesn't. Models forecast the weather at 32 places. Each answer is locked before the outcome exists, then marked by what happens.</p>
         <ol class="timeline reveal">
-          <li class="past"><span class="d">1 Dec</span><span class="c">Forecasts locked</span></li>
-          <li><span class="d">7 Dec</span><span class="c">Data frozen</span></li>
-          <li><span class="d">10 Dec</span><span class="c">First rewards</span></li>
-          <li><span class="d">19 Dec</span><span class="c">Leak test published</span></li>
+          <li class="past" data-d="2026-12-01"><span class="d">1 Dec</span><span class="c">Forecasts locked</span></li>
+          <li data-d="2026-12-07"><span class="d">7 Dec</span><span class="c">Data frozen</span></li>
+          <li data-d="2026-12-10"><span class="d">10 Dec</span><span class="c">First rewards</span></li>
+          <li data-d="2026-12-19"><span class="d">19 Dec</span><span class="c">Leak test published</span></li>
         </ol>
         <p class="note reveal">To earn a reward, a model must beat climatology, which beat persistence 1.18 °C to 1.81 °C over 45,280 cases. Running now at <a href="https://emem.dev">emem.dev</a>.</p>
       </div>
@@ -334,6 +334,7 @@
         <p class="say reveal">One day, every claim an AI makes about the physical world will be checked against what orbit saw. That is what we are building.</p>
         <p class="actions reveal"><a class="btn btn-main" href="#build">Work with us</a> <a class="btn btn-glass" href="#try">Try @emem</a></p>
       </div>
+      <p class="credit finale-credit">Gobind Sagar again, 1 Dec 2026. Contains modified Copernicus Sentinel data 2026.</p>
     </section>
 
     <!-- Try it -->
@@ -363,8 +364,8 @@
           <div>
             <p>Vortx AI Private Limited builds the infrastructure that lets AI learn from the physical world and prove what it says about it.</p>
             <ul class="people">
-              <li><b>Avijeet Kumar Singh</b>, co-founder and CEO</li>
-              <li><b>Jaya Kumari</b>, co-founder and CTO</li>
+              <li><a href="https://www.linkedin.com/in/avijeeet/" rel="noopener">Avijeet Kumar Singh</a>, co-founder and CEO</li>
+              <li><a href="https://www.linkedin.com/in/jaya-kr/" rel="noopener">Jaya Kumari</a>, co-founder and CTO</li>
             </ul>
           </div>
           <div>
