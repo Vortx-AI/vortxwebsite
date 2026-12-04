@@ -9,7 +9,7 @@ The next source of truth for AI is in orbit. Vortx turns each satellite reading 
 - **emem** (https://emem.dev): open memory for AI agents. Each reading is signed and named by the hash of its bytes. Free, Apache-2.0, no key, no account. Called with @emem in ChatGPT and Claude; a connector in Microsoft Marketplace, Salesforce Agentforce, Dify, MuleSoft and the GitHub MCP Registry.
 - **Grading**: forecasts locked before the outcome, scored against what happened, with a reward anyone can recompute. Running now at emem.dev.
 - **geo.qa** (https://geo.qa): answers about any place on Earth, each with a receipt, private to one organisation.
-- Also on emem: eudr.dev (forest-loss checks, in testing, https://vortx.ai/eudr/) and propcheck.dev (property records, in development, https://vortx.ai/propcheck/).
+- Also on emem: eudr.dev (forest-loss checks under the EU Deforestation Regulation, https://vortx.ai/eudr/; a plugin in ChatGPT, https://chatgpt.com/plugins/plugin_asdk_app_6ac09a423a3c8191a16bd94c86b368fa, and Claude, https://claude.ai/customize/plugins/id/8bdeb044-b8de-4bd8-8170-87bdfa24da47%40anthropic-plugin-directory?via=directory) and propcheck.dev (property records, in development, https://vortx.ai/propcheck/).
 
 Measured: agents acted on 254 of 276 corrupted handoffs passed as plain text, and on 0 of 276 passed as an emem reference with an instruction to check. Three Claude models, 29 Sep to 4 Oct 2026. Presented at Agentic AI for Earth Observation, ESA Phi-lab and BIFOLD, Berlin, 19 Oct 2026: https://vortx.ai/research/emem-poster-bifold-esa-2026-10-19.pdf
 
