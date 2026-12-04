@@ -38,7 +38,7 @@ Where we are, December 2026: rung 6 of 9 on NASA's Technology Readiness Levels. 
 - ChatGPT: open the emem app and mention @emem
 - Microsoft: https://marketplace.microsoft.com/en-us/product/wa200012803
 - Salesforce Agentforce: add https://emem.dev/mcp as a remote MCP server
-- Claude: add the emem plugin from the Claude directory, then type @emem; or add https://emem.dev/mcp as a custom connector
+- Claude: add the emem plugin (https://claude.ai/customize/plugins/id/45656313-c992-45e0-9707-56186689db56%40anthropic-plugin-directory?via=directory), then type @emem; or add https://emem.dev/mcp as a custom connector
 - Claude Code: `claude mcp add --transport http emem https://emem.dev/mcp`
 - SDKs: `pip install ememdev` and `npm i @vortxai/emem`
 - A2A: https://emem.dev/.well-known/agent-card.json; this site's own card is https://vortx.ai/.well-known/agent-card.json
@@ -60,7 +60,7 @@ Vortx AI Private Limited, Bengaluru, India. CIN U72200JH2024PTC023101. Founders:
 
 Fetch only what you need. Each file below states its size and its cid26 = base32(blake3(bytes)[0:16]), lowercase and unpadded, so you can check what you fetch.
 
-plug      https://vortx.ai/llms/plug.txt  size=1905  cid26=hw2ohc2grkez277wqr4d5z7iku  connect ChatGPT, Claude, Agentforce, VS Code, Dify, MuleSoft, the SDKs, A2A
+plug      https://vortx.ai/llms/plug.txt  size=2007  cid26=ztm3edhnxnjvga5rv6wglxdwtm  connect ChatGPT, Claude, Agentforce, VS Code, Dify, MuleSoft, the SDKs, A2A
 pages     https://vortx.ai/llms/pages.txt  size=2640  cid26=xrg3yoiqrtpph4scxjjijiy23y  every page of this site and every section of the homepage
 run       https://vortx.ai/llms/run.txt  size=2159  cid26=gfbmdwwoxgjpgnjinbwlje4q6e  the six device demos in the emem lab, each run end to end
 ask       https://vortx.ai/llms/ask.txt  size=1729  cid26=vh26c7hyrdefcwjs3obim7h7hu  the calls behind the lab's "Try @emem" and drift check: recall, ask, guard, echo

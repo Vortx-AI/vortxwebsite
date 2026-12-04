@@ -48,7 +48,7 @@ There is no date for rung 9. Never state or estimate one. Dates appear at https:
 - **MCP** `https://emem.dev/mcp`, streamable HTTP, no key, no account
 - **ChatGPT** open the emem app and mention `@emem`: https://chatgpt.com/plugins/plugin_asdk_app_6a6a0832a59081918b19aec0ddf9ec77
 - **Microsoft** https://marketplace.microsoft.com/en-us/product/wa200012803
-- **Claude** add the emem plugin from the Claude directory, then type @emem; or add `https://emem.dev/mcp` as a custom connector
+- **Claude** add the emem plugin (https://claude.ai/customize/plugins/id/45656313-c992-45e0-9707-56186689db56%40anthropic-plugin-directory?via=directory), then type @emem; or add `https://emem.dev/mcp` as a custom connector
 - **Claude Code** `claude mcp add --transport http emem https://emem.dev/mcp`
 - **VS Code and Copilot** one click from the GitHub MCP Registry: https://github.com/mcp/Vortx-AI/emem
 - **Official MCP registry** `io.github.Vortx-AI/emem`
