@@ -16,7 +16,7 @@ deploy    geo.qa          https://vortx.ai/geo-qa/ · https://geo.qa  your camer
 prove     eudr.dev        https://vortx.ai/eudr/  in testing, waitlist: forest loss after 31 Dec 2020 on a plot, with a receipt an auditor re-checks
 check     propcheck.dev   https://vortx.ai/propcheck/  in testing, waitlist: flood, heat and land-change history of an address
 
-## ladder (NASA Technology Readiness Levels, with rung 0 for the idea; the homepage shows each rung's proof)
+## ladder (0 is the idea, 9 is the goal; the homepage shows each rung's proof)
 done      0-5             the idea, basic principles, the concept, proof of concept, parts tested together, working in the real world
 running   6               the world marks the answer: 72-hour temperature forecasts at 32 places, locked before the outcome, scored against climatology
 next      7-8             a model trained on world grades serving geo.qa; an outside lab recomputes the grades
