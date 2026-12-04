@@ -13,10 +13,10 @@ on:
     branches: [main]
     paths:
       - 'index.html'
-      - 'proof/index.html'
+      - 'lab/index.html'
       - 'llms.txt'
       - 'agents.md'
-      - 'emem/index.html'
+      - '.well-known/agent-card.json'
       - '.well-known/facts.json'
       - 'tools/drift_check.py'
       - 'press/index.html'

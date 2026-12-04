@@ -1,8 +1,8 @@
 # vortx.ai · ground
 
-> A rung of https://vortx.ai/llms.txt: what the proof page recomputes in the browser, pixel by pixel. Verbs first: each line reads `verb noun ref key=value`.
+> A rung of https://vortx.ai/llms.txt: what a checker recomputes, pixel by pixel. Verbs first: each line reads `verb noun ref key=value`.
 
-## ground (what https://vortx.ai/proof/#handoff runs in the browser, and the hero decodes once per visit; run it anywhere)
+## ground (run it anywhere)
 recall    indices.ndvi                   at a cell; pick the newest by sources[0].captured_at
 mint      token                          emem:fact:<cell>:<fact_cid>; hand it to a second agent (the page uses a Web Worker)
 hash      fact                           the second agent fetches the CBOR and recomputes the cid; values are read from those bytes only

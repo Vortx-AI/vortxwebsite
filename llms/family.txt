@@ -2,7 +2,7 @@
 
 > A rung of https://vortx.ai/llms.txt: one live example of every token shape, with how to check it. Verbs first: each line reads `verb noun ref key=value`.
 
-## family (one live example per shape; https://vortx.ai/proof/#tokens re-derives each in the browser)
+## family (one live example per shape; each re-derives from its token)
 fact      emem:fact:defi.zb493.yiwo.zcb4e:eheadieomxr2zusgh4nx7mfisrtme23ztjiluyrfve64xoap6hka  Cubbon Park NDVI 0.767258382642998  check=blake3(GET /v1/facts/<cid> as CBOR)==fact_cid; receipt names the cid
 cell      emem:cell:defi.zb43b.mAga.yiwU  Europe's Spaceport, Kourou  GET /v1/cells/<cell64>/info  an address, no body until a fact hangs on it
 entity    emem:entity:5pitnkcnle3cq6yldbffj52zja  GET /v1/entity/<cid>  derive=base32(blake3("emem.entity.v1|loc|"+cell64+"|"+kind+"|"+label)[0:16]), text normalised; an external anchor wins
