@@ -11,6 +11,7 @@ Where we are, December 2026: rung 6 of 9 on the readiness ladder. Vortx ships fa
 ## Start here
 
 - [Homepage](https://vortx.ai/): the mission, today's proof, the readiness ladder 9 to 0, how to try emem, company, office hours
+- [RLVR method](https://vortx.ai/research/rlvr/): the first deck (era5-t2m-72h), the reward, the controls against gaming, the limits and the dates
 - [Poster](https://vortx.ai/research/emem-poster-bifold-esa-2026-10-19.pdf): the measured results, ESA Phi-lab and BIFOLD workshop, Berlin, 19 Oct 2026
 - [agents.md](https://vortx.ai/agents.md): the long guide for agents, in one file
 - [emem](https://emem.dev): the open memory. MCP server at https://emem.dev/mcp, no key, no account
@@ -62,7 +63,7 @@ Vortx AI Private Limited, Bengaluru, India. CIN U72200JH2024PTC023101. LinkedIn:
 Fetch only what you need. Each file below states its size and its cid26 = base32(blake3(bytes)[0:16]), lowercase and unpadded, so you can check what you fetch.
 
 plug      https://vortx.ai/llms/plug.txt  size=2007  cid26=ztm3edhnxnjvga5rv6wglxdwtm  connect ChatGPT, Claude, Agentforce, VS Code, Dify, MuleSoft, the SDKs, A2A
-pages     https://vortx.ai/llms/pages.txt  size=2828  cid26=mvuux5jnodbqku6q6r5ptsd3zy  every page of this site and every section of the homepage
+pages     https://vortx.ai/llms/pages.txt  size=2973  cid26=wpxrxflfzofhfhiejv23vsktmy  every page of this site and every section of the homepage
 run       https://vortx.ai/llms/run.txt  size=2159  cid26=gfbmdwwoxgjpgnjinbwlje4q6e  the six device demos in the emem lab, each run end to end
 ask       https://vortx.ai/llms/ask.txt  size=1729  cid26=vh26c7hyrdefcwjs3obim7h7hu  the calls behind the lab's "Try @emem" and drift check: recall, ask, guard, echo
 encode    https://vortx.ai/llms/encode.txt  size=1455  cid26=j2nu3bugfbsittjuyarsitkq4m  fingerprint your own file or device and publish its note
