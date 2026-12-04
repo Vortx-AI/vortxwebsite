@@ -30,6 +30,9 @@
     li.classList.toggle('past', past);
     if (!past && !nextSet) { li.classList.add('next'); nextSet = true; }
   });
+  document.querySelectorAll('[data-after]').forEach(function (el) {
+    if (el.getAttribute('data-after') <= today) el.textContent = el.getAttribute('data-then');
+  });
 
   /* menu */
   var menu = document.querySelector('[data-menu]'), nav = document.getElementById('nav');

@@ -154,6 +154,27 @@ h3 { font: 500 19px/1.35 var(--sans); }
 .timeline .d { display: block; font: 500 16px var(--mono); }
 .timeline .c { display: block; font-size: 14px; color: var(--muted); }
 
+/* the bar to beat: average miss, 0 to 2 °C, shorter wins */
+.race { max-width: 760px; margin: 52px auto 0; display: grid; gap: 30px; text-align: left; }
+.lane { display: grid; grid-template-columns: 190px minmax(0, 1fr) 150px; gap: 20px; align-items: center; }
+.who { margin: 0; font: 500 16px/1.3 var(--sans); }
+.who small { display: block; margin-top: 2px; font: 400 13px var(--sans); color: var(--muted); }
+.track { position: relative; height: 14px; border-radius: 7px; background: var(--line-soft); }
+.track::after { content: ""; position: absolute; left: 59%; top: -8px; bottom: -8px; border-left: 2px dashed rgba(255, 166, 87, 0.85); }
+.bar { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 7px; transform-origin: left center; }
+.bar.slow { width: 90.5%; background: var(--red); }
+.bar.par { width: 59%; background: var(--orange); }
+.bar.sealed { width: 100%; background: repeating-linear-gradient(-45deg, rgba(139, 148, 158, 0.38) 0 6px, rgba(139, 148, 158, 0.12) 6px 12px); animation: seal 1.6s linear infinite; }
+@keyframes seal { to { background-position: 33.94px 0; } }
+.lane.ai .track::before { content: "beat 1.18 °C"; position: absolute; left: 59%; bottom: 22px; transform: translateX(-50%); font: 500 12px var(--mono); color: var(--orange); white-space: nowrap; }
+.miss { margin: 0; text-align: right; font: 500 16px var(--mono); color: var(--muted); }
+.miss.slow { color: var(--red); }
+.miss.par { color: var(--orange); }
+.js .race .bar.slow, .js .race .bar.par { transform: scaleX(0); transition: transform 1.2s cubic-bezier(0.2, 0.7, 0.2, 1) 0.3s; }
+.js .race .bar.par { transition-delay: 0.8s; }
+.js .race.in .bar.slow, .js .race.in .bar.par { transform: none; }
+.race + .note { margin-top: 26px; }
+
 /* 6. the ladder: goal at the top, rail green from where we are down to the idea */
 .ladder { list-style: none; margin: 48px auto 0; padding: 0; max-width: 780px; text-align: left; }
 .rung { position: relative; display: grid; grid-template-columns: 52px minmax(0, 1fr) 128px; gap: 22px; padding: 16px 0; border-bottom: 1px solid var(--line-soft); }
@@ -247,7 +268,8 @@ details.rung-body > p { margin: 2px 0 8px; }
 .js .reveal.in { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .plate-move, .pin::before, .rung.now .rung-n::after { animation: none; }
+  .plate-move, .pin::before, .rung.now .rung-n::after, .bar.sealed { animation: none; }
+  .js .race .bar.slow, .js .race .bar.par { transform: none; transition: none; }
   .js .dots .hit { clip-path: none; transition: none; }
   .js .reveal { opacity: 1; transform: none; transition: none; }
 }
@@ -281,6 +303,11 @@ details.rung-body > p { margin: 2px 0 8px; }
   .squeeze .arrow { align-self: center; transform: rotate(90deg); font-size: 30px; line-height: 1; }
   .frames { grid-template-columns: 1fr; gap: 28px; }
   .timeline { grid-template-columns: 1fr 1fr; row-gap: 26px; }
+  .race { gap: 26px; }
+  .lane { grid-template-columns: minmax(0, 1fr) auto; gap: 8px 12px; }
+  .lane .track { grid-column: 1 / -1; grid-row: 2; }
+  .lane.ai { padding-bottom: 20px; }
+  .lane.ai .track::before { bottom: auto; top: 20px; }
   .timeline::before { display: none; }
   .rung { grid-template-columns: 44px minmax(0, 1fr); gap: 14px; }
   .rung-n { width: 44px; height: 44px; font-size: 17px; }
