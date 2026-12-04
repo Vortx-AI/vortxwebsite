@@ -1,16 +1,16 @@
 {
   "schema": "vortx.site_manifest.v1",
-  "cid": "ydnpejkp4ytcrpvcvunqokepyg3gfwqyxplxiq7avriasffh4ooq",
-  "commit": "7d6e123f86a5d69406e4d6d2ab9ab0c772c84d77",
-  "generated_at": "2026-12-04T12:44:22Z",
+  "cid": "tu5rgjmduttf5x6sw7ryzzqgkgld7bcg4rzhkucvhjb3akeaqexa",
+  "commit": "902c83ce145f946fdf7d1b240953e9f4a3a6dc77",
+  "generated_at": "2026-12-04T12:46:14Z",
   "files": {
     ".nojekyll": {
       "blake3": "v4jutopv7gq2nicajxvdnxgjjgn4wjojvxarfn6mtkj4vza7gjra",
       "bytes": 0
     },
     ".well-known/agent-card.json": {
-      "blake3": "dtzpnsklcl25ucnh6uhhcvnrmfjw4i65s7ls7hytcjjm2unmz5fa",
-      "bytes": 10038
+      "blake3": "ul37icatc3pucjiqlektsxsyxy3xah4wqtrlcavhd2wgvup4mnga",
+      "bytes": 10072
     },
     ".well-known/facts.json": {
       "blake3": "jc5t3tmt5xynwjzqotqyhdep7mpdm7p67j2bsnw5btetiecn62lq",
