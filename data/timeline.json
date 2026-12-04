@@ -37,7 +37,7 @@
       "kind": "vortx",
       "verb": "relaunch",
       "noun": "vortx.ai as one story: benchmarks leak, tomorrow doesn't",
-      "what": "seven scenes, from one reading that drifts to the planet grading AI; the old homepage lives on at /lab/",
+      "what": "seven scenes, from one reading that drifts to the planet grading AI; the old homepage lives on at /demos/",
       "img": "/assets/press/vortx-story.webp",
       "alt": "vortx.ai: Benchmarks leak. Tomorrow doesn't, over Gobind Sagar seen by Sentinel-2",
       "proof": [
@@ -70,7 +70,7 @@
       "proof": [
         {
           "t": "the method",
-          "u": "https://vortx.ai/research/rlvr/"
+          "u": "https://vortx.ai/lab/"
         },
         {
           "t": "the board",
@@ -104,7 +104,7 @@
       "proof": [
         {
           "t": "open one",
-          "u": "https://vortx.ai/?s=gpnxkvkwz22ug4jeqexggiy63q"
+          "u": "https://vortx.ai/demos/?s=gpnxkvkwz22ug4jeqexggiy63q"
         }
       ]
     },
@@ -134,7 +134,7 @@
       "proof": [
         {
           "t": "try it",
-          "u": "https://vortx.ai/#agents"
+          "u": "https://vortx.ai/demos/#agents"
         }
       ]
     },
