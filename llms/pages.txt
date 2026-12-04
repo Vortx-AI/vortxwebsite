@@ -3,12 +3,10 @@
 > A rung of https://vortx.ai/llms.txt: every page of this site, and the homepage's sections in the order a visitor reads them. Verbs first: each line reads `verb noun ref key=value`. People and agents read the same structure.
 
 ## home (one page, read top to bottom)
-see       /                 Benchmarks leak. Tomorrow doesn't. One spot on Gobind Sagar reservoir on three dates, each reading signed by emem and checkable in the browser
-read      /#story           the short version, five lines: from reading the internet to letting the planet mark the answer
-climb     /#ladder          where Vortx is, rung 0 (the idea) to 9 (proven in orbit), on NASA's Technology Readiness Levels; rung 6 running in December 2026
-limit     /#limits          what a receipt proves (who wrote a reading, unchanged since) and what it does not (that the reading is right)
-build     /#products        emem (live, free), geo.qa (live), eudr.dev (in testing), propcheck.dev (in development); how to try @emem
-log       /#research        the research log, newest first; planned entries say so
+see       /                 The next source of truth for AI is in orbit. Today, next, then; the connectors emem lives in (ChatGPT, Claude, Microsoft Marketplace, Salesforce Agentforce, Dify, MuleSoft, GitHub MCP Registry)
+check     /#today           what satellites see, any AI can check: one spot on Gobind Sagar reservoir on three dates, each reading signed and checkable in the browser; 254 of 276 versus 0 of 276, with the poster
+climb     /#ladder          where Vortx is and where it goes, rung 9 (orbit is the checker) at the top to rung 0 (the idea) at the bottom; rung 6 running in December 2026; each rung's proof folded under it
+try       /#try             connect emem in ChatGPT, Claude or any MCP client; products: emem, geo.qa, eudr.dev, propcheck.dev
 meet      /#company         founders and supporters: Seraphim Space, NVIDIA Inception, AWS Activate
 join      /#build           work with us: AI labs, investors and partners, engineers; free office hours, a person books; aliases /#book /#join
 

@@ -4,34 +4,31 @@ This file is for AI agents. It says what Vortx AI does, where things are, how to
 
 ## What Vortx AI does
 
-Vortx AI builds tests for AI that cannot leak. A test is a question about a real place, for example the air temperature in a city 72 hours from now. The answer is locked before the outcome exists. Later, what satellites and weather records show marks the answer. Every grade comes with a receipt that anyone can check.
+The next source of truth for AI is in orbit. Vortx turns each satellite reading into a signed record with a short reference. An agent passes the reference instead of a copied number, and the next agent checks it back to the source pixel. Next, the same records grade AI: answers locked today, marked by what the planet does tomorrow. Then, satellites sign what they see at the moment of capture.
 
-The reason: benchmarks leak into training data, but an outcome that has not happened yet cannot. Satellites see every place again and again, so the physical world can mark answers about itself. Vortx is building the infrastructure that makes space the source of checkable world knowledge for AI.
-
-Three parts:
-
-- **emem** (https://emem.dev): open memory for AI agents. Each reading is signed and named by the hash of its bytes. Agents pass a short reference instead of copying the number. Free, Apache-2.0, no key, no account.
+- **emem** (https://emem.dev): open memory for AI agents. Each reading is signed and named by the hash of its bytes. Free, Apache-2.0, no key, no account. A connector in ChatGPT, Claude, Microsoft Marketplace, Salesforce Agentforce, Dify, MuleSoft and the GitHub MCP Registry.
 - **Grading**: forecasts locked before the outcome, scored against what happened, with a reward anyone can recompute. Running now at emem.dev.
-- **geo.qa** (https://geo.qa): answers about any place on Earth, each with a receipt, in a private space for one organisation.
+- **geo.qa** (https://geo.qa): answers about any place on Earth, each with a receipt, private to one organisation.
+- Also on emem: eudr.dev (forest-loss checks, in testing, https://vortx.ai/eudr/) and propcheck.dev (property records, in development, https://vortx.ai/propcheck/).
 
-Also on emem: eudr.dev (forest-loss checks for goods entering the EU, in testing, https://vortx.ai/eudr/) and propcheck.dev (property records, in development, https://vortx.ai/propcheck/).
+Measured: agents acted on 254 of 276 corrupted handoffs passed as plain text, and on 0 of 276 passed as an emem reference with an instruction to check. Three Claude models, 29 Sep to 4 Oct 2026. Presented at Agentic AI for Earth Observation, ESA Phi-lab and BIFOLD, Berlin, 19 Oct 2026: https://vortx.ai/research/emem-poster-bifold-esa-2026-10-19.pdf
 
 ## Where we are
 
-Vortx measures itself on NASA's Technology Readiness Levels (https://esto.nasa.gov/trl), with a rung 0 for the idea. The table lists the goal first and the idea last. In December 2026 Vortx is on rung 6.
+Vortx measures itself on NASA's Technology Readiness Levels (https://esto.nasa.gov/trl). The table lists the goal first and the idea last. In December 2026 Vortx is on rung 6, and it ships faster than this page changes.
 
 | Rung | Meaning | Proof | Status |
 |---|---|---|---|
-| 9 | Readings signed on the satellite at capture | | Not dated |
-| 8 | An outside lab recomputes the grades; an independent audit | | Next |
-| 7 | A model trained on these grades beats the reference on unseen outcomes and serves geo.qa | | Next |
-| 6 | The world marks the answer | 72-hour temperature forecasts at 32 places, scored against climatology (1.18 °C, which beat persistence at 1.81 °C over 45,280 cases). Locked 1 Dec 2026, first rewards 10 Dec, leak test 19 Dec | Running |
-| 5 | Working in the real world | @emem in ChatGPT, Claude connector, MCP, REST, A2A; the log is time-stamped by DigiCert and Sectigo | Done |
-| 4 | The parts work as one system | Vortx's pixel reader was wrong on 162 of 200 records, then fixed: 0 of 54 | Done |
-| 3 | A reference survives where a copy breaks | Agents acted on 254 of 276 corrupted handoffs passed as text, 0 passed as an emem reference with a check. Vortx's own measurement, 23 items, 12 runs; write-up not public yet | Done |
-| 2 | One address per place, one signed record per reading, one reference to pass | Open spec and code: https://github.com/Vortx-AI/emem | Done |
-| 1 | Name a fact by its own bytes | Two papers on Zenodo: 10.5281/zenodo.20706317 and 10.5281/zenodo.20706893. Not yet peer reviewed | Done |
-| 0 | The idea: orbit can check what machines say about the physical world | Company founded 2024 | Done |
+| 9 | Orbit is the checker: readings signed and encoded on the satellite at capture | | Not dated |
+| 8 | Outside labs train and grade on our tasks and get the same numbers; an independent audit | | Next |
+| 7 | Models trained on world-graded rewards beat the reference on unseen outcomes and serve geo.qa | | Next |
+| 6 | The planet marks the answer | 72-hour temperature forecasts at 32 places, scored against climatology (1.18 °C, which beat persistence at 1.81 °C over 45,280 cases). Locked 1 Dec 2026, first rewards 10 Dec, leak test 19 Dec | Running |
+| 5 | Live where agents work | Connector in ChatGPT, Claude, Microsoft Marketplace, Salesforce Agentforce, Dify, GitHub MCP Registry; log time-stamped by DigiCert and Sectigo | Done |
+| 4 | Checked to the source pixel | 698 lines of Python with no emem code checked 15 links in 17.9 s; the pixel re-read caught a reader bug (162 of 200 records), 0 of 54 after the fix. Poster, 19 Oct 2026 | Done |
+| 3 | References beat copies | 254 of 276 corrupted handoffs acted on as prose, 0 with an emem reference and a check. Poster, 19 Oct 2026 | Done |
+| 2 | One address, one record, one reference | Open spec and code: https://github.com/Vortx-AI/emem. An 84-character reference carries one reading from a 2.02 GB scene | Done |
+| 1 | Name a fact by its own bytes | Whitepaper and paper on Zenodo, 15 Jun 2026: 10.5281/zenodo.20706893 and 10.5281/zenodo.20706317. Not peer reviewed | Done |
+| 0 | The idea: encode in orbit, decode with AI | | 2024 |
 
 There is no date for rung 9. Never state or estimate one. Dates appear at https://vortx.ai/press/ when they are real.
 
@@ -50,6 +47,7 @@ There is no date for rung 9. Never state or estimate one. Dates appear at https:
 
 - **MCP** `https://emem.dev/mcp`, streamable HTTP, no key, no account
 - **ChatGPT** open the emem app and mention `@emem`: https://chatgpt.com/plugins/plugin_asdk_app_6a6a0832a59081918b19aec0ddf9ec77
+- **Microsoft** https://marketplace.microsoft.com/en-us/product/wa200012803
 - **Claude** Settings, Connectors, add a custom connector with `https://emem.dev/mcp`
 - **Claude Code** `claude mcp add --transport http emem https://emem.dev/mcp`
 - **VS Code and Copilot** one click from the GitHub MCP Registry: https://github.com/mcp/Vortx-AI/emem
@@ -96,7 +94,8 @@ A device keeps its files and sends tokens. The lab page writes the same note in 
 
 ## Pages on this site
 
-- `/` the homepage: story, ladder, products, research log, company, office hours (`/#build`)
+- `/` the homepage: the mission, today's proof (`/#today`), the ladder (`/#ladder`), try it (`/#try`), company, office hours (`/#build`)
+- `/research/emem-poster-bifold-esa-2026-10-19.pdf` the poster with the measured results
 - `/lab/` the emem lab: the live demos (devices, samples, encode, try @emem). Old homepage links such as `/?s=<cid>` and `/#how` forward here
 - `/proof/` every check, step by step
 - `/press/` every dated release and listing; as data: `/data/timeline.json`

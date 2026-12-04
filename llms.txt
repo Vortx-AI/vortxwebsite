@@ -1,14 +1,17 @@
 # Vortx AI
 
-> Vortx AI builds tests for AI that cannot leak: questions about real places, locked before the answer exists, then marked by what satellites and weather records show next. Every grade comes with a receipt anyone can check. It runs on emem, our open, signed memory for AI agents (free, Apache-2.0, https://emem.dev).
+> The next source of truth for AI is in orbit. Vortx turns each satellite reading into a signed record with a short reference that any AI agent can check back to the source pixel. Next, the same records grade AI: answers locked today, marked by what the planet does tomorrow. The open memory is emem (free, Apache-2.0, https://emem.dev).
 
-Why this matters: benchmarks leak into training data. An outcome that has not happened yet cannot. Satellites see every place again and again, so the physical world can mark answers about itself. Vortx is building the infrastructure that makes space the source of checkable world knowledge for AI.
+Today: every reading in emem is signed and checkable. In a study presented at Agentic AI for Earth Observation (ESA Phi-lab and BIFOLD, Berlin, 19 Oct 2026), agents acted on 254 of 276 corrupted handoffs passed as plain text and on 0 of 276 passed as an emem reference with an instruction to check. Poster: https://vortx.ai/research/emem-poster-bifold-esa-2026-10-19.pdf
 
-Where we are, December 2026: rung 6 of 9 on NASA's Technology Readiness Levels. Models forecast the air temperature 72 hours ahead at 32 places; each forecast is locked before the outcome exists and scored against what happened. The full ladder, with proof for each rung, is on the homepage.
+emem is a connector in ChatGPT, Claude, Microsoft Marketplace (https://marketplace.microsoft.com/en-us/product/wa200012803), Salesforce Agentforce, Dify, MuleSoft and the GitHub MCP Registry.
+
+Where we are, December 2026: rung 6 of 9 on NASA's Technology Readiness Levels. Vortx ships faster than its pages change; when this file and a live endpoint disagree, trust the endpoint.
 
 ## Start here
 
-- [Homepage](https://vortx.ai/): the story, the readiness ladder 0 to 9, products, research log, company, office hours
+- [Homepage](https://vortx.ai/): the mission, today's proof, the readiness ladder 9 to 0, how to try emem, company, office hours
+- [Poster](https://vortx.ai/research/emem-poster-bifold-esa-2026-10-19.pdf): the measured results, ESA Phi-lab and BIFOLD workshop, Berlin, 19 Oct 2026
 - [agents.md](https://vortx.ai/agents.md): the long guide for agents, in one file
 - [emem](https://emem.dev): the open memory. MCP server at https://emem.dev/mcp, no key, no account
 - [geo.qa](https://geo.qa): answers about any place on Earth, each with a receipt, private to one organisation
@@ -18,21 +21,23 @@ Where we are, December 2026: rung 6 of 9 on NASA's Technology Readiness Levels. 
 
 ## The ladder (the goal first, the idea last)
 
-9 proven in orbit: readings signed on the satellite at capture (not dated; never state or estimate a date)
-8 checked by others: an outside lab recomputes the grades; an independent audit (next)
-7 trained and serving: a model trained on these grades beats the reference on unseen outcomes and serves geo.qa (next)
-6 the world marks the answer: 72-hour forecasts at 32 places against climatology (1.18 °C, which beat persistence at 1.81 °C over 45,280 cases); locked 1 Dec 2026, first rewards 10 Dec, leak test 19 Dec (running)
-5 working in the real world: @emem in ChatGPT, Claude connector, MCP, REST, A2A; log time-stamped by DigiCert and Sectigo (done)
-4 parts tested together: our pixel reader was wrong on 162 of 200 records, fixed, 0 of 54 after (done)
-3 proof of concept: agents acted on 254 of 276 corrupted handoffs passed as text, 0 passed as an emem reference with a check; our own measurement, write-up not public yet (done)
-2 the concept: one address per place, one signed record per reading, one short reference to pass (done)
-1 basic principles: name a fact by its own bytes; two papers on Zenodo, not yet peer reviewed (done)
-0 the idea: orbit can check what machines say about the physical world (done)
+9 orbit is the checker: satellites sign and encode each reading at capture; any model's claim about the physical world can be checked against what orbit saw (not dated; never state or estimate a date)
+8 checked by others: outside labs train and grade on our tasks and get the same numbers; an independent audit (next)
+7 models that learned from the planet: models trained on world-graded rewards beat the reference on unseen outcomes and answer questions on geo.qa (next)
+6 the planet marks the answer: 72-hour temperature forecasts at 32 places, locked before the outcome, scored against climatology (1.18 °C, which beat persistence at 1.81 °C over 45,280 cases); locked 1 Dec 2026, first rewards 10 Dec, leak test 19 Dec (running)
+5 live where agents work: connector in ChatGPT, Claude, Microsoft Marketplace, Salesforce Agentforce, Dify, GitHub MCP Registry; log time-stamped by DigiCert and Sectigo (done)
+4 checked to the source pixel: 698 lines of Python with no emem code checked 15 links in 17.9 s; the pixel re-read caught a bug in our reader, 162 of 200 records, 0 of 54 after the fix; poster, 19 Oct 2026 (done)
+3 references beat copies: 254 of 276 corrupted handoffs acted on as prose, 0 with an emem reference and a check; three Claude models, 29 Sep to 4 Oct 2026; poster, 19 Oct 2026 (done)
+2 one address, one record, one reference: open spec and code, Apache-2.0; an 84-character reference carries one reading from a 2.02 GB scene (done)
+1 the principle: name a fact by its own bytes; whitepaper and paper on Zenodo, 15 Jun 2026, not peer reviewed (done)
+0 the idea: encode in orbit, decode with AI (2024)
 
 ## Connect an agent to emem
 
 - MCP: https://emem.dev/mcp, streamable HTTP, no key, no account
 - ChatGPT: open the emem app and mention @emem
+- Microsoft: https://marketplace.microsoft.com/en-us/product/wa200012803
+- Salesforce Agentforce: add https://emem.dev/mcp as a remote MCP server
 - Claude: Settings, Connectors, add a custom connector with https://emem.dev/mcp
 - Claude Code: `claude mcp add --transport http emem https://emem.dev/mcp`
 - SDKs: `pip install ememdev` and `npm i @vortxai/emem`
@@ -56,7 +61,7 @@ Vortx AI Private Limited, Bengaluru, India. CIN U72200JH2024PTC023101. Founders:
 Fetch only what you need. Each file below states its size and its cid26 = base32(blake3(bytes)[0:16]), lowercase and unpadded, so you can check what you fetch.
 
 plug      https://vortx.ai/llms/plug.txt  size=1847  cid26=ybu26jaxa6dg6f5y34z3jzvq2q  connect ChatGPT, Claude, Agentforce, VS Code, Dify, MuleSoft, the SDKs, A2A
-pages     https://vortx.ai/llms/pages.txt  size=2285  cid26=oehynqhugziexd7pukfxfg7rv4  every page of this site and every section of the homepage
+pages     https://vortx.ai/llms/pages.txt  size=2246  cid26=lsvh2hgxjbcodxk6ovtlcztuyy  every page of this site and every section of the homepage
 run       https://vortx.ai/llms/run.txt  size=2159  cid26=gfbmdwwoxgjpgnjinbwlje4q6e  the six device demos in the emem lab, each run end to end
 ask       https://vortx.ai/llms/ask.txt  size=1729  cid26=vh26c7hyrdefcwjs3obim7h7hu  the calls behind the lab's "Try @emem" and drift check: recall, ask, guard, echo
 encode    https://vortx.ai/llms/encode.txt  size=1455  cid26=j2nu3bugfbsittjuyarsitkq4m  fingerprint your own file or device and publish its note
