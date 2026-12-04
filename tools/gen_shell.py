@@ -33,7 +33,7 @@ FOOT = [
     ("Reach", [("Office hours", "/#build"), ("avijeet@vortx.ai", "mailto:avijeet@vortx.ai"), ("Contact", "/contact.html"),
                ("Terms", "/terms.html"), ("Privacy", "/privacy.html"), ("Refunds", "/refund.html"), ("Shipping", "/shipping.html")]),
 ]
-TAGLINE = "AI that proves its answers against reality."
+TAGLINE = "AI graded by what happens next."
 LINKEDIN = "https://www.linkedin.com/company/vortxai/"
 FONTS = '<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">'
 SHELL_CSS = '<link rel="stylesheet" href="/shell.css">'
