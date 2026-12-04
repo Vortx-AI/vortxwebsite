@@ -3,11 +3,11 @@
 > A rung of https://vortx.ai/llms.txt: every page of this site, and the homepage's sections in the order a visitor reads them. Verbs first: each line reads `verb noun ref key=value`. People and agents read the same structure.
 
 ## home (one page, read top to bottom, a story in seven scenes)
-see       /                 Ground truth, from orbit. The next source of truth for AI is in orbit; emem is a connector in ChatGPT, Claude, Microsoft Marketplace, Salesforce Agentforce, Dify, MuleSoft and the GitHub MCP Registry
+see       /                 Ground truth, from orbit. The next source of truth for AI is in orbit; type @emem in ChatGPT or Claude; emem is also a connector in Microsoft Marketplace, Salesforce Agentforce, Dify, MuleSoft and the GitHub MCP Registry
 see       /#story           every copy drifts: one Keylong vegetation reading (0.4709, 25 Sep 2026) handed over eight ways; then the measurement: 254 of 276 corrupted handoffs acted on as plain text, 0 of 276 as an emem reference with a check; the poster
 check     /#today           so we built emem: one 2.02 GB scene, one 84-character signed reference, checkable in the browser; one spot on Gobind Sagar reservoir on three dates; then the planet grades AI: forecasts locked 1 Dec 2026, scored against what happens
 climb     /#ladder          where Vortx is and where it goes, rung 9 (orbit is the checker) at the top to rung 0 (the idea) at the bottom; rung 6 running in December 2026; each rung's proof folded under it; the vision closes the story
-try       /#try             connect emem in ChatGPT, Claude or any MCP client; products: emem, geo.qa, eudr.dev, propcheck.dev
+try       /#try             type @emem in ChatGPT or Claude, or connect any MCP client; products: emem, geo.qa, eudr.dev, propcheck.dev
 meet      /#company         founders and supporters: Seraphim Space, NVIDIA Inception, AWS Activate
 join      /#build           work with us: AI labs, investors and partners, engineers; free office hours, a person books; aliases /#book /#join
 

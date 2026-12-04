@@ -177,12 +177,23 @@ h3 { font: 500 19px/1.35 var(--sans); }
 .state { padding-top: 4px; text-align: right; font: 13px var(--mono); color: var(--muted); }
 .rung.done .state { color: var(--green); }
 .rung.now .state { color: var(--orange); }
-.rung details { margin-top: 4px; }
-.rung summary { display: inline-block; cursor: pointer; list-style: none; color: var(--blue); font-size: 14px; }
+.rung-body details { margin-top: 4px; }
+.rung-body details > summary { display: inline-block; cursor: pointer; list-style: none; color: var(--blue); font-size: 14px; }
 .rung summary::-webkit-details-marker { display: none; }
-.rung summary::before { content: "+ "; font-family: var(--mono); }
-.rung details[open] summary::before { content: "− "; }
-.rung details p { font-size: 15px; color: var(--muted); }
+.rung-body details > summary::before { content: "+ "; font-family: var(--mono); }
+.rung-body details[open] > summary::before { content: "− "; }
+.rung-body details p { font-size: 15px; color: var(--muted); }
+/* folded rungs: number and title on one row, the rest opens on a tap */
+.rung.fold { padding: 10px 0; }
+.rung.fold .rung-n { width: 40px; height: 40px; justify-self: center; font-size: 16px; }
+details.rung-body { margin: 0; }
+details.rung-body > summary { display: flex; align-items: center; gap: 10px; min-height: 40px; cursor: pointer; list-style: none; }
+details.rung-body > summary::after { content: "+"; font: 15px var(--mono); color: var(--blue); }
+details.rung-body[open] > summary::after { content: "−"; }
+details.rung-body > summary:hover h3 { color: var(--text); }
+details.rung-body > p { margin: 2px 0 8px; }
+.rung.fold .state { padding-top: 11px; }
+.rung-body .proof { font-size: 15px; color: var(--muted) !important; }
 
 /* 7. the finale */
 .finale { position: relative; min-height: 640px; display: flex; align-items: center; overflow: hidden; text-align: center; }
@@ -254,6 +265,7 @@ h3 { font: 500 19px/1.35 var(--sans); }
 }
 @media (max-width: 720px) {
   :root { --gutter: 20px; }
+  h1 { font-size: min(calc((100vw - 2 * var(--gutter)) / 8.4), 76px); }
   body { font-size: 16px; }
   .menu { display: block; }
   .nav { display: none; position: absolute; top: 58px; left: 0; right: 0; flex-direction: column; align-items: flex-start; gap: 0; padding: 8px 20px 20px; background: var(--bg); border-bottom: 1px solid var(--line); }
@@ -276,7 +288,11 @@ h3 { font: 500 19px/1.35 var(--sans); }
   .rung::before, .rung::after { left: 21px; }
   .rung:first-child::before, .rung:first-child::after, .rung.now::after { top: 38px; }
   .rung:last-child::before, .rung:last-child::after { height: 38px; }
-  .rung .state { grid-column: 2; text-align: left; padding-top: 0; }
+  .rung .state, .rung.fold .state { grid-column: 2; text-align: left; padding-top: 0; }
+  .rung.fold .rung-n { width: 34px; height: 34px; font-size: 14px; }
+  details.rung-body > summary { min-height: 34px; }
+  .h1-lead { display: none; }
+  .h1-word { text-transform: capitalize; }
   .finale { min-height: 560px; }
   .hours { flex-direction: column; align-items: flex-start; }
 }

@@ -6,7 +6,7 @@ This file is for AI agents. It says what Vortx AI does, where things are, how to
 
 The next source of truth for AI is in orbit. Vortx turns each satellite reading into a signed record with a short reference. An agent passes the reference instead of a copied number, and the next agent checks it back to the source pixel. Next, the same records grade AI: answers locked today, marked by what the planet does tomorrow. Then, satellites sign what they see at the moment of capture.
 
-- **emem** (https://emem.dev): open memory for AI agents. Each reading is signed and named by the hash of its bytes. Free, Apache-2.0, no key, no account. A connector in ChatGPT, Claude, Microsoft Marketplace, Salesforce Agentforce, Dify, MuleSoft and the GitHub MCP Registry.
+- **emem** (https://emem.dev): open memory for AI agents. Each reading is signed and named by the hash of its bytes. Free, Apache-2.0, no key, no account. Called with @emem in ChatGPT and Claude; a connector in Microsoft Marketplace, Salesforce Agentforce, Dify, MuleSoft and the GitHub MCP Registry.
 - **Grading**: forecasts locked before the outcome, scored against what happened, with a reward anyone can recompute. Running now at emem.dev.
 - **geo.qa** (https://geo.qa): answers about any place on Earth, each with a receipt, private to one organisation.
 - Also on emem: eudr.dev (forest-loss checks, in testing, https://vortx.ai/eudr/) and propcheck.dev (property records, in development, https://vortx.ai/propcheck/).
@@ -48,7 +48,7 @@ There is no date for rung 9. Never state or estimate one. Dates appear at https:
 - **MCP** `https://emem.dev/mcp`, streamable HTTP, no key, no account
 - **ChatGPT** open the emem app and mention `@emem`: https://chatgpt.com/plugins/plugin_asdk_app_6a6a0832a59081918b19aec0ddf9ec77
 - **Microsoft** https://marketplace.microsoft.com/en-us/product/wa200012803
-- **Claude** Settings, Connectors, add a custom connector with `https://emem.dev/mcp`
+- **Claude** add the emem plugin from the Claude directory, then type @emem; or add `https://emem.dev/mcp` as a custom connector
 - **Claude Code** `claude mcp add --transport http emem https://emem.dev/mcp`
 - **VS Code and Copilot** one click from the GitHub MCP Registry: https://github.com/mcp/Vortx-AI/emem
 - **Official MCP registry** `io.github.Vortx-AI/emem`
