@@ -12,6 +12,28 @@
   "entries": [
     {
       "date": "2026-12-04",
+      "kind": "research",
+      "verb": "sign",
+      "noun": "a season ahead: forecasts for 400 farm fields in Narsinghpur district, scored from June 2027",
+      "what": "sealed in emem's public log before the rabi season ends; Sentinel-2 scores them on or after 10 June 2027",
+      "card": [
+        "400 fields · Narsinghpur district, India · rabi 2026-27",
+        "back-test: drop-day CRPS 11.85 days (best baseline 14.73)",
+        "scored by Sentinel-2 from 10 Jun 2027"
+      ],
+      "proof": [
+        {
+          "t": "the seal",
+          "u": "https://emem.dev/memories/by_attester/k572x7go/narsinghpur-rabi-2026-27-forecast-seal.md"
+        },
+        {
+          "t": "the homepage",
+          "u": "https://vortx.ai/#today"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
       "kind": "vortx",
       "verb": "relaunch",
       "noun": "vortx.ai as one story: benchmarks leak, tomorrow doesn't",

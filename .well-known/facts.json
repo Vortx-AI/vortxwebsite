@@ -1,7 +1,7 @@
 {
   "schema": "vortx.facts.v1",
   "note": "The numbers this site states, each with the source that can refute it: emem's own counts and the home page's sample figures. kind=structural and kind=floor are asserted in copy and change only by decision; tools/drift_check.py checks that the copy still says them. kind=live is never typed into any page: the page fetches it at view time, and the weekly run only checks that its source still answers and derives. If a value here and a live endpoint disagree, trust the endpoint and fix this file.",
-  "as_of": "2026-09-27",
+  "as_of": "2026-12-04",
   "facts": {
     "emem.token_types": {
       "value": 9,
@@ -62,6 +62,54 @@
       "source": "https://vortx.ai/press/#listed",
       "derive": "the dated listings on the newsroom",
       "kind": "structural"
+    },
+    "poster.handoffs.text_acted": {
+      "value": 254,
+      "source": "https://vortx.ai/research/emem-poster-bifold-esa-2026-10-19.pdf",
+      "derive": "corrupted handoffs acted on as prose, of 276, three Claude models pooled",
+      "kind": "structural"
+    },
+    "poster.handoffs.reference_acted": {
+      "value": 0,
+      "source": "https://vortx.ai/research/emem-poster-bifold-esa-2026-10-19.pdf",
+      "derive": "corrupted handoffs acted on with an emem reference and a check, of 276",
+      "kind": "structural"
+    },
+    "rlvr.deck.climatology_qs": {
+      "value": "1.18",
+      "source": "https://emem.dev/rlvr",
+      "derive": "the reference to beat: climatology mean quantile score in degrees C",
+      "kind": "structural"
+    },
+    "rlvr.deck.persistence_qs": {
+      "value": "1.81",
+      "source": "https://emem.dev/rlvr",
+      "derive": "persistence mean quantile score in degrees C",
+      "kind": "structural"
+    },
+    "rlvr.deck.hindcast_cases": {
+      "value": "45,280",
+      "source": "https://emem.dev/rlvr",
+      "derive": "hindcast cases behind the reference",
+      "kind": "structural"
+    },
+    "rlvr.seal.narsinghpur.fields": {
+      "value": 400,
+      "source": "https://emem.dev/memories/by_attester/k572x7go/narsinghpur-rabi-2026-27-forecast-seal.md",
+      "derive": "the sealed note: 400 fields, Narsinghpur district, rabi 2026-27",
+      "kind": "structural"
+    },
+    "rlvr.seal.narsinghpur.dropday_crps": {
+      "value": "11.85",
+      "source": "https://emem.dev/memories/by_attester/k572x7go/narsinghpur-rabi-2026-27-forecast-seal.md",
+      "derive": "back-test headline: NDVI drop day CRPS in days",
+      "kind": "structural"
+    },
+    "rlvr.seal.narsinghpur.dropday_crps_baseline": {
+      "value": "14.73",
+      "source": "https://emem.dev/memories/by_attester/k572x7go/narsinghpur-rabi-2026-27-forecast-seal.md",
+      "derive": "back-test headline: best baseline drop day CRPS in days",
+      "kind": "structural"
     }
   },
   "checks": [
@@ -73,6 +121,17 @@
     { "fact": "site.sample.file_size", "file": "lab/index.html", "pattern": "<b>{value}</b>" },
     { "fact": "site.sample.raw_context_tokens", "file": "lab/index.html", "pattern": "<b>{value}</b>" },
     { "fact": "site.sample.token_bytes", "file": "lab/index.html", "pattern": "<b>{value} bytes</b>" },
-    { "fact": "site.listings", "file": "lab/index.html", "pattern": "All {value} listings" }
+    { "fact": "site.listings", "file": "lab/index.html", "pattern": "All {value} listings" },
+    { "fact": "poster.handoffs.text_acted", "file": "index.html", "pattern": "class=\"bad\">{value} of 276" },
+    { "fact": "poster.handoffs.reference_acted", "file": "index.html", "pattern": "class=\"good\">{value} of 276" },
+    { "fact": "rlvr.deck.climatology_qs", "file": "index.html", "pattern": "miss par\">{value} °C" },
+    { "fact": "rlvr.deck.persistence_qs", "file": "index.html", "pattern": "miss slow\">{value} °C" },
+    { "fact": "rlvr.deck.hindcast_cases", "file": "index.html", "pattern": "over {value} hindcast cases" },
+    { "fact": "rlvr.deck.climatology_qs", "file": "research/rlvr/index.html", "pattern": "score of {value} °C over" },
+    { "fact": "rlvr.deck.persistence_qs", "file": "research/rlvr/index.html", "pattern": "against {value} °C for persistence" },
+    { "fact": "rlvr.deck.hindcast_cases", "file": "research/rlvr/index.html", "pattern": "over {value} hindcast cases" },
+    { "fact": "rlvr.seal.narsinghpur.fields", "file": "index.html", "pattern": "Forecasts for {value} farm fields" },
+    { "fact": "rlvr.seal.narsinghpur.dropday_crps", "file": "index.html", "pattern": "forecast scored {value} days" },
+    { "fact": "rlvr.seal.narsinghpur.dropday_crps_baseline", "file": "index.html", "pattern": "against {value} for the best baseline" }
   ]
 }

@@ -11,6 +11,7 @@ Where we are, December 2026: rung 6 of 9 on the readiness ladder. Vortx ships fa
 ## Start here
 
 - [Homepage](https://vortx.ai/): the mission, today's proof, the readiness ladder 9 to 0, how to try emem, company, office hours
+- [A season, sealed](https://emem.dev/memories/by_attester/k572x7go/narsinghpur-rabi-2026-27-forecast-seal.md): forecasts for 400 farm fields in Narsinghpur district, India, sealed 4 Dec 2026, scored by Sentinel-2 on or after 10 Jun 2027
 - [RLVR method](https://vortx.ai/research/rlvr/): the first deck (era5-t2m-72h), the reward, the controls against gaming, the limits and the dates
 - [Poster](https://vortx.ai/research/emem-poster-bifold-esa-2026-10-19.pdf): the measured results, ESA Phi-lab and BIFOLD workshop, Berlin, 19 Oct 2026
 - [agents.md](https://vortx.ai/agents.md): the long guide for agents, in one file
