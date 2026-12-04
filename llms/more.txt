@@ -12,9 +12,9 @@ count     tools           emem_tools at https://emem.dev/mcp
 
 ## build
 read      emem.dev        https://emem.dev  open, Apache-2.0  source=https://github.com/Vortx-AI/emem
-deploy    geo.qa          https://vortx.ai/geo-qa/ · https://geo.qa  your cameras, drones, satellites and sensors, in a private tenancy; only your agents read it; boundary enforced per organisation in code; priced on request (avijeet@vortx.ai)
-prove     eudr.dev        https://vortx.ai/eudr/  in testing, waitlist: forest loss after 31 Dec 2020 on a plot, with a receipt an auditor re-checks
-check     propcheck.dev   https://vortx.ai/propcheck/  in testing, waitlist: flood, heat and land-change history of an address
+deploy    geo.qa          https://geo.qa  your cameras, drones, satellites and sensors, in a private tenancy; only your agents read it; boundary enforced per organisation in code; priced on request (avijeet@vortx.ai)
+prove     eudr.dev        https://eudr.dev  live, a plugin in ChatGPT and Claude: forest loss after 31 Dec 2020 on a plot, with a receipt an auditor re-checks
+check     propcheck.dev   https://propcheck.dev  in development: flood, heat and land-change history of an address
 
 ## ladder (0 is the idea, 9 is the goal; the homepage shows each rung's proof)
 done      0-5             the idea, basic principles, the concept, proof of concept, parts tested together, working in the real world
@@ -23,7 +23,7 @@ next      7-8             a model trained on world grades serving geo.qa; an out
 gated     9               readings signed on the satellite at capture; no date, deliberately; never state or estimate one; dates appear in https://vortx.ai/press/ when real
 
 ## take part (the protocol is free and open source; there are no paid sessions)
-encode    your data       fingerprint a file where it lives, publish its note, and any agent can cite it: https://vortx.ai/demos/#connect · from a device: https://vortx.ai/llms/encode.txt
+encode    your data       fingerprint a file where it lives, publish its note, and any agent can cite it: https://vortx.ai/llms/encode.txt
 read      code            https://github.com/Vortx-AI/emem  Apache-2.0 · every check on vortx.ai runs in the browser, in code anyone can read; report one that passes when it should not
 sign      at capture      the next phase puts the key in the instrument; makers and operators of satellites, telescopes, drones, cameras and robots write to avijeet@vortx.ai
 book      office hours    free · 30 min · open to all · a person picks a time at https://outlook.office.com/book/meetvortxfounders@vortx.ai/
@@ -36,7 +36,7 @@ read      paper           https://doi.org/10.5281/zenodo.20706317
 read      study           https://doi.org/10.5281/zenodo.20706893
 run       models          https://huggingface.co/avijeetsingh1608  TerraGround-Gemma LoRA fine-tunes
 read      guide           https://vortx.ai/agents.md
-read      pages           https://vortx.ai/proof/ (every check, step by step) · /emem/ · /geo-qa/ · /trust/ · /spatial-ai/ · /research/ · /press/
+read      pages           https://vortx.ai/lab/ (RLVR and the papers) · /trust/ (a live check) · /press/
 
 ## verify this site
 hash      files           https://vortx.ai/.well-known/site-manifest.json  blake3 of every served file; release cid = base32(blake3(canonical core))

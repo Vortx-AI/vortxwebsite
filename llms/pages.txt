@@ -3,20 +3,20 @@
 > A rung of https://vortx.ai/llms.txt: every page of this site, and the homepage's sections in the order a visitor reads them. Verbs first: each line reads `verb noun ref key=value`. People and agents read the same structure.
 
 ## home (one page, read top to bottom, a story in seven scenes)
-see       /                 Benchmarks leak. Tomorrow doesn't. Vortx builds AI that proves its answers against reality, trained with rewards from what the planet does; type @emem in ChatGPT or Claude; emem is also a connector in Microsoft Marketplace, Salesforce Agentforce, Dify, MuleSoft and the GitHub MCP Registry
+see       /                 Benchmarks leak. Tomorrow doesn't. Vortx is building AI that proves its answers against reality: every answer sealed before the outcome exists, then rewarded by what the planet does; type @emem in ChatGPT or Claude; emem is also a connector in Microsoft Marketplace, Salesforce Agentforce, Dify, MuleSoft and the GitHub MCP Registry
 see       /#story           every copy drifts: one Keylong vegetation reading (0.4709, 25 Sep 2026) handed over eight ways; then the measurement: 254 of 276 corrupted handoffs acted on as plain text, 0 of 276 as an emem reference with a check; the poster
-check     /#today           so we built emem: one 2.02 GB scene, one 84-character signed reference, checkable in the browser; one spot on Gobind Sagar reservoir on three dates; then trained on tomorrow: answers sealed 1 Dec 2026, a reward only for beating climatology (1.18 °C off; persistence 1.81 °C); temperature is the first task; floods, crops, forests and reservoirs next
+check     /#today           so we built emem: one 2.02 GB scene, one 84-character signed reference, checkable in the browser; one spot on Gobind Sagar reservoir on three dates; then graded by tomorrow: answers sealed 1 Dec 2026, a reward only for beating climatology (1.18 °C off; persistence 1.81 °C); temperature is the first task; floods, crops, forests and reservoirs next
 climb     /#ladder          where Vortx is and where it goes, rung 9 (orbit is the checker) at the top to rung 0 (the idea) at the bottom; rung 6 running in December 2026; each rung's proof folded under it; the vision closes the story
 try       /#try             type @emem in ChatGPT or Claude, or connect any MCP client; products: emem, geo.qa, eudr.dev, propcheck.dev
 meet      /#company         founders and supporters: Seraphim Space, NVIDIA Inception, AWS Activate
 join      /#build           work with us: AI labs, investors and partners, engineers; free office hours, a person books; aliases /#book /#join
 
 ## pages
-read      /lab/             the lab: tasks open now (live), the task, the bar to beat, the reward, a sealed season, seven steps, ways to game it, replay and live, limits, dates
-try       /demos/           the live emem demos that used to be the homepage (devices, samples, encode, try @emem); old links /?s=<cid> and /#how, /#agents, /#samples, /#start, /#plan forward here
+read      /lab/             RLVR, the lab: tasks open now (live), the task, the bar to beat, the reward, a sealed season, seven steps, ways to game it, replay and live, limits, dates, the papers
 news      /press/           every release, upgrade and listing, dated; each date re-read live from the record that owns it; as data: /data/timeline.json
 watch     /press/#watch     the story on camera from the Seraphim Space pitch (Vimeo, 19 Jun 2025), in five chapters
-check     /proof/           every check, step by step: handoff, observers, token family, files, trust chain
-read      /emem/ the protocol · /geo-qa/ · /eudr/ · /propcheck/ · /trust/ trust and security · /spatial-ai/ · /research/ papers and models
+check     /trust/           one signed reading (Keylong, 25 Sep 2026), checked live in the browser
+go        products          https://emem.dev · https://geo.qa · https://eudr.dev · https://propcheck.dev, each on its own site
+retired   old pages         /emem/ /geo-qa/ /eudr/ /propcheck/ forward to their sites; /spatial-ai/ to /#story; /proof/ to /trust/; /demos/ and /research/ to /lab/
 reach     /contact.html · /terms.html · /privacy.html · /refund.html · /shipping.html
 define    /prose/<cid26>.md the glossary: every term and verb on the site, one meaning each (its name is in llms.txt)

@@ -39,24 +39,6 @@
       "kind": "live",
       "rendered": "[data-loghead] on every page, its ed25519 signature verified in the browser"
     },
-    "site.sample.file_size": {
-      "value": "351.0 MB",
-      "source": "https://vortx-ai.github.io/ememdemo/llms.txt",
-      "derive": "size= on the twlpco5kin6qlz5eplt2pjm7n4 line (Sentinel-2B over Bengaluru, 12 May 2026); the home page also reads it from the source by HEAD",
-      "kind": "structural"
-    },
-    "site.sample.raw_context_tokens": {
-      "value": "~223M",
-      "source": "https://vortx-ai.github.io/ememdemo/llms.txt",
-      "derive": "raw= on the twlpco5kin6qlz5eplt2pjm7n4 line: the file's bytes as base64, in context tokens",
-      "kind": "structural"
-    },
-    "site.sample.token_bytes": {
-      "value": 43,
-      "source": "https://vortx.ai/demos/#how",
-      "derive": "len(utf8('emem:tree:twlpco5kin6qlz5eplt2pjm7n4#row=68')), the token the home page's satellite run sends",
-      "kind": "structural"
-    },
     "site.listings": {
       "value": 19,
       "source": "https://vortx.ai/press/#listed",
@@ -113,15 +95,9 @@
     }
   },
   "checks": [
-    { "fact": "emem.token_types", "file": "proof/index.html", "pattern": "nine token shapes" },
+    { "fact": "emem.token_types", "file": ".well-known/agent-card.json", "pattern": "nine token shapes" },
     { "fact": "emem.token_types", "file": "llms/token.txt", "pattern": "nine token shapes" },
-    { "fact": "emem.token_types", "file": "emem/index.html", "pattern": "Nine kinds of" },
-    { "fact": "emem.fanout_min_readings", "file": "demos/index.html", "pattern": "twenty-plus signed readings" },
     { "fact": "emem.fanout_min_readings", "file": "agents.md", "pattern": "twenty-plus signed readings" },
-    { "fact": "site.sample.file_size", "file": "demos/index.html", "pattern": "<b>{value}</b>" },
-    { "fact": "site.sample.raw_context_tokens", "file": "demos/index.html", "pattern": "<b>{value}</b>" },
-    { "fact": "site.sample.token_bytes", "file": "demos/index.html", "pattern": "<b>{value} bytes</b>" },
-    { "fact": "site.listings", "file": "demos/index.html", "pattern": "All {value} listings" },
     { "fact": "poster.handoffs.text_acted", "file": "index.html", "pattern": "class=\"bad\">{value} of 276" },
     { "fact": "poster.handoffs.reference_acted", "file": "index.html", "pattern": "class=\"good\">{value} of 276" },
     { "fact": "rlvr.deck.climatology_qs", "file": "index.html", "pattern": "miss par\">{value} °C" },

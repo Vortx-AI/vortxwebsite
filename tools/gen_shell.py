@@ -20,14 +20,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SKIP = {"research/rlvr/index.html", "log/index.html"}  # a forward and a raw log view: no shell
 
-NAV = [("Story", "/#story"), ("Ladder", "/#ladder"), ("Lab", "/lab/"), ("Press", "/press/")]
+NAV = [("Story", "/#story"), ("Ladder", "/#ladder"), ("RLVR", "/lab/"), ("Press", "/press/")]
 CTA = ("Office hours", "/#build")
 FOOT = [
-    ("Read", [("Lab", "/lab/"), ("Research", "/research/"), ("Poster", "/research/emem-poster-bifold-esa-2026-10-19.pdf"),
-              ("Whitepaper", "https://doi.org/10.5281/zenodo.20706893"), ("Press", "/press/"), ("Trust", "/trust/"), ("Proof", "/proof/")]),
-    ("Products", [("emem", "/emem/"), ("geo.qa", "/geo-qa/"), ("eudr.dev", "/eudr/"), ("propcheck.dev", "/propcheck/"),
-                  ("Spatial AI", "/spatial-ai/"), ("Demos", "/demos/")]),
-    ("Build", [("GitHub", "https://github.com/Vortx-AI/emem"), ("emem docs", "https://emem.dev"), ("MCP server", "https://emem.dev/mcp"),
+    ("Read", [("RLVR", "/lab/"), ("Whitepaper", "https://doi.org/10.5281/zenodo.20706893"),
+              ("Poster", "/research/emem-poster-bifold-esa-2026-10-19.pdf"), ("Press", "/press/"), ("Trust", "/trust/")]),
+    ("Products", [("emem", "https://emem.dev"), ("geo.qa", "https://geo.qa"), ("eudr.dev", "https://eudr.dev"),
+                  ("propcheck.dev", "https://propcheck.dev")]),
+    ("Build", [("GitHub", "https://github.com/Vortx-AI/emem"), ("Protocol", "https://emem.dev/docs/protocol.html"), ("MCP server", "https://emem.dev/mcp"),
                ("Verify a receipt", "https://emem.dev/verify"), ("llms.txt", "/llms.txt"), ("agents.md", "/agents.md")]),
     # operational: this column stays exactly as it is
     ("Reach", [("Office hours", "/#build"), ("avijeet@vortx.ai", "mailto:avijeet@vortx.ai"), ("Contact", "/contact.html"),
@@ -47,6 +47,8 @@ def pages():
         rel = p.relative_to(ROOT).as_posix()
         if rel.split("/")[0] in ("vendor", "tools", "node_modules") or rel in SKIP:
             continue
+        if 'http-equiv="refresh"' in p.read_text(encoding="utf-8")[:2000]:
+            continue  # a forward to another page carries no shell
         out.append(rel)
     return out
 

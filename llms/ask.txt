@@ -1,9 +1,9 @@
 # vortx.ai · ask
 
-> A rung of https://vortx.ai/llms.txt: the calls behind "Try @emem" (https://vortx.ai/demos/#decode) and the drift check (https://vortx.ai/demos/#why), with their bodies: recall, ask, guard, catch, echo. Verbs first: each line reads `verb noun ref key=value`.
+> A rung of https://vortx.ai/llms.txt: the calls behind @emem and the drift check, with their bodies: recall, ask, guard, catch, echo. Verbs first: each line reads `verb noun ref key=value`.
 
 ## ask (the calls behind Try @emem and the drift check)
-recall    facts           POST https://emem.dev/v1/recall {"place":"Cubbon Park, Bengaluru","bands":["indices.ndvi"]}  → facts[] at cell defi.zb493.yiwo.zcb4e, oldest first (fact_order=tslot_ascending), each with value_verbatim, sources[0].captured_at, memory_token; the newest is decoded live at https://vortx.ai/demos/#hero
+recall    facts           POST https://emem.dev/v1/recall {"place":"Cubbon Park, Bengaluru","bands":["indices.ndvi"]}  → facts[] at cell defi.zb493.yiwo.zcb4e, oldest first (fact_order=tslot_ascending), each with value_verbatim, sources[0].captured_at, memory_token
 ask       question        POST https://emem.dev/v1/ask {"q":"is this place flood-prone","place":"Ashok Nagar, Ranchi"}  fans out to twenty-plus signed readings under one receipt
 gate      draft           POST https://emem.dev/v1/guard/verdict  deny=PROV_SIG|PROV_BYTES|PROV_DRIFT  fix=refresh_token|remove_reference|contact_admin|cite_observation
 catch     drift           POST https://emem.dev/v1/guard/verdict {"texts":["… NDVI of 0.81 [emem:fact:defi.zb493.yiwo.zcb4e:eheadieomxr2zusgh4nx7mfisrtme23ztjiluyrfve64xoap6hka]"]}  → deny PROV_VALUE fix=correct_value; the rounded 0.767 → allow (a rounding passes the guard; echo flags it)
