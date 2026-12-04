@@ -1,8 +1,8 @@
 {
   "schema": "vortx.site_manifest.v1",
-  "cid": "5c56cauahedhhrforqhuxfowbkbdscsdoljhy3llfwq5cfggdhia",
-  "commit": "3cd90b120b9416247ef8835dffb7ac98fedb850f",
-  "generated_at": "2026-12-04T16:30:37Z",
+  "cid": "4p2jhvwdl2ebiair6kdt6yztpwzrjl3yrmqah5dj23af3fuy7jvq",
+  "commit": "ef6a04000881ffb180265e9acffd11ae0ae6d900",
+  "generated_at": "2026-12-04T16:33:37Z",
   "files": {
     ".nojekyll": {
       "blake3": "v4jutopv7gq2nicajxvdnxgjjgn4wjojvxarfn6mtkj4vza7gjra",
@@ -17,7 +17,7 @@
       "bytes": 3796
     },
     "404.html": {
-      "blake3": "ugibgruffvw3zojsd5s6uaoth32kk3zs3shhylxevj23aylblnca",
+      "blake3": "ajmw5j4idnzi5nl3274zavewirxmssghfmpzsb5ekt6ax4xp75da",
       "bytes": 8818
     },
     "CNAME": {
@@ -25,8 +25,8 @@
       "bytes": 8
     },
     "agents.md": {
-      "blake3": "jvrj3ibx4g5krl3cjcmecf4w6oixp4lidtxkmahlta6hox4alzuq",
-      "bytes": 10038
+      "blake3": "fpldre634jv3xk4qe56koj2cqzbns5ubztdepxbzd2f5vfonmkwq",
+      "bytes": 10028
     },
     "apple-touch-icon.png": {
       "blake3": "tmchv7hjynhrjydegkd3acu7oa3qh372hxubq42iwxv2zs3fy2pq",
@@ -629,7 +629,7 @@
       "bytes": 55044
     },
     "contact.html": {
-      "blake3": "fflffnbo66swlbbodhalrfbq65zwpnil4yeekfp6vjsyycseyaza",
+      "blake3": "vj3qy3vrkj3wssf7ffwmogw4qxlgt7tdd7bldphslyybm5afqflq",
       "bytes": 11795
     },
     "content/words.md": {
@@ -665,11 +665,11 @@
       "bytes": 752
     },
     "emem/index.html": {
-      "blake3": "rqokkfmn52lkvxas7awoh76zj6bmisigcfbwn7427ie26r4rweuq",
+      "blake3": "3tn5nziri2zdppdcjstm25jb3u7enfs4knmbfs2fq7cokvwou2fq",
       "bytes": 33061
     },
     "eudr/index.html": {
-      "blake3": "zpcjw26j6fqp5grt3x6dy3yulqqtcvmjuvpwqzwzbupl4epbyoya",
+      "blake3": "eu4pc7jy2evi52w35omlrhkrkn6s3pyh5juq3g7rwgy5kwjuh6kq",
       "bytes": 14958
     },
     "favicon.ico": {
@@ -677,7 +677,7 @@
       "bytes": 4286
     },
     "geo-qa/index.html": {
-      "blake3": "hrfm3vxdngjyqy6as2gqx47d46w7uxt67rzv6jjdzibepslli6sa",
+      "blake3": "ljtanpajtyaijw3znmgopukaov7ls6atggscy5yrtqxhbxslhfva",
       "bytes": 14114
     },
     "home-v2.css": {
@@ -689,7 +689,7 @@
       "bytes": 77121
     },
     "index.html": {
-      "blake3": "xpl6xfbiwj2dyqau5scuf7j2iu3pq4vl24xe3afqt54l5yhzzcfa",
+      "blake3": "kmxewykup2266cs5cmligpvexomzmc4tffyiharlmrm6hitkazsq",
       "bytes": 29176
     },
     "js/agents.js": {
@@ -793,12 +793,12 @@
       "bytes": 6379
     },
     "lab/index.html": {
-      "blake3": "jorpatmxucjjbthdnk5lyocgiaealztavavbkbukgr3smyf3ipha",
+      "blake3": "cdfmor2dorunc2kqkqc3hw55t5hm4odgqzhczkbhzyo2i755uovq",
       "bytes": 64055
     },
     "llms.txt": {
-      "blake3": "w5axmfptlchoeum3hrxihsx4qyr3zcnek6g7h3iummze2g77fmxq",
-      "bytes": 7582
+      "blake3": "lgmhvmhgfqns5vqnmopt5if3oqlm7fzxyh7wo7mezyjt6bu6r7wa",
+      "bytes": 7568
     },
     "llms/ask.txt": {
       "blake3": "vh26c7hyrdefcwjs3obim7h7hxssrrwfhksdinf2am5wtais7cua",
@@ -817,8 +817,8 @@
       "bytes": 1854
     },
     "llms/more.txt": {
-      "blake3": "wqz4cebssq35cwbh5fa7erapav7xxtpmr5rfqeyn7noggfcsemba",
-      "bytes": 4046
+      "blake3": "sbkbfxb5r3tr6fmukn3z4juxm3hmhvu7row2rysgtlekgfg2szaa",
+      "bytes": 4016
     },
     "llms/pages.txt": {
       "blake3": "befldqxut7dulolidaajpz6sjjhkxp75u6wruslzldc4sdfvtpma",
@@ -845,11 +845,11 @@
       "bytes": 2277
     },
     "log/index.html": {
-      "blake3": "h4m6hjcf4g32axcwhj3zvn6hwnptic55eogoyuycql65h7iv42sq",
+      "blake3": "6gachncb2cvl3igljd26ebcghahftenpr6cykn462acfjcgxxe5q",
       "bytes": 1060
     },
     "press/index.html": {
-      "blake3": "xyqydrluymllb5mvylmaitdhdcspgmpzp4r6f2aa2pi6smsapz4q",
+      "blake3": "6s33agyedlzn7am77p6l5v2rfqivoqzzjeqgkiwur4666fd436ha",
       "bytes": 90988
     },
     "press/press.css": {
@@ -857,15 +857,15 @@
       "bytes": 14665
     },
     "privacy.html": {
-      "blake3": "z4wqivsgav67raxtifn7lgpx3m7mpyvtf4yirv25icns5juladia",
+      "blake3": "gt6ytb3bhmypi7eb3d4vfcu3ibiactfnnmjh4leubckewwrwps2a",
       "bytes": 15626
     },
     "proof/index.html": {
-      "blake3": "blqvyefreceioqtafje7iuhkylyy4i3mdhsewmz7nzkkj2eskq7a",
+      "blake3": "j67j6bb2wjgeajzsyaz2pzufdm6vxn4eldjmiyd5kc6z7hpkno5a",
       "bytes": 42135
     },
     "propcheck/index.html": {
-      "blake3": "eabwr24lodjmqap5i45kt5nm23elr66itr35tndzk477wedlla3q",
+      "blake3": "pqa2ul5rmol5upmfoiulv2h7uqqtyotlqy7j666rr6ibriyvwzea",
       "bytes": 15310
     },
     "prose/njj3qbsmkzl2amub7vqfovnr7m.md": {
@@ -873,7 +873,7 @@
       "bytes": 13504
     },
     "refund.html": {
-      "blake3": "xh6fit3zex3b2efyk77lblm2ganp2fmb6iomjc2by4x2x43ijcfa",
+      "blake3": "37hzkfu4zgx3ppi5oravjktaz56ncuhkjbs42ctv3lcpxnl7m56a",
       "bytes": 12084
     },
     "research/emem-poster-bifold-esa-2026-10-19.pdf": {
@@ -881,7 +881,7 @@
       "bytes": 2409178
     },
     "research/index.html": {
-      "blake3": "5xi7bdloukhocmudwpcpmlksh6harcxyonktex332iew25r3chfa",
+      "blake3": "sxjlzzbfn4ulhvhbmnm27iybm2qfnjhwox76snw2dnwsgbmtji2a",
       "bytes": 29438
     },
     "robots.txt": {
@@ -889,7 +889,7 @@
       "bytes": 61
     },
     "shipping.html": {
-      "blake3": "wsd63o6uqrw5itiyrwmotgic4ddj3ylk4itlmgsgmuuo3fkpbhla",
+      "blake3": "x2yfcxagwizdvya5hvrtajokfwvaq5x2htc3qrtqrbcmhwqiik2q",
       "bytes": 11779
     },
     "site.css": {
@@ -901,7 +901,7 @@
       "bytes": 2289
     },
     "spatial-ai/index.html": {
-      "blake3": "pyqebtyvn5aoftuanlqmyo6imsdezcow75wtnyl5htbd6ltrccqq",
+      "blake3": "zvijin2dfg45nsnc3gbiejoloin7i4pk5lm345ekqgyxchs5jldq",
       "bytes": 23808
     },
     "style.css": {
@@ -909,11 +909,11 @@
       "bytes": 110758
     },
     "terms.html": {
-      "blake3": "2axby5hxgza67enze3gvc6rnwv6gmc5i5lj4bnshqdixgmavwinq",
+      "blake3": "zoic6qdaupdyet7q7fqb3evehx6jygehmzfpncztqu5soiwx3sqa",
       "bytes": 13200
     },
     "trust/index.html": {
-      "blake3": "c4sxc47ynlywhta5jq4jr7fgxoqoejwzff7v6wc2tyuz6r62i2ma",
+      "blake3": "shksnua237fiatkfs5xztvr4k7nhrrifv44b3ic5htj67e6hzhgq",
       "bytes": 20019
     },
     "vendor/emem-verify-core.js": {
