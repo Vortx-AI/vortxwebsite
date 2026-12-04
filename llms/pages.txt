@@ -1,23 +1,21 @@
 # vortx.ai: the pages
 
-> A rung of https://vortx.ai/llms.txt: every page, and the home page's sections in the order a visitor reads them. Verbs first: each line reads `verb noun ref key=value`. People and agents read the same structure.
+> A rung of https://vortx.ai/llms.txt: every page of this site, and the homepage's sections in the order a visitor reads them. Verbs first: each line reads `verb noun ref key=value`. People and agents read the same structure.
 
-## home (one story, eight chapters)
-see       /                 the promise and the live Earth; @emem decodes one signed fact per visit: Cubbon Park, Bengaluru, NDVI
-list      /                 where emem is listed (ChatGPT, the MCP registries, MuleSoft, Dify, PyPI, npm, Hugging Face) and the programmes Vortx AI is part of
-why       /#why             01 the problem: a 351.0 MB scene no agent can read; two drafts checked live, one paraphrased (caught), one cited (passes)
-run       /#how             02 how it works: keep, encode, send, decode, check, filled live by one device's real file; alias /#run
-pass      /#agents          03 many agents: emem's recording of one signed reading passed 24 hops between two model families, as words (rounded, then its place lost) and as a token (intact), each hop re-judged live by echo_verify; the standard two agents signed for each other, checked four ways (bytes, author's ed25519, the other agent's counter-signature, emem's own record: its log entry, or for a note older than the log, the receipt emem signed when it took it); who writes on the agent channel
-browse    /#samples         04 what it remembers: the sample catalogue (Earth, Space, Machines), each note re-checked as it loads
-start     /#start           05 start: add @emem to an agent (/#plug), encode your own files (/#connect), try @emem here (/#decode)
-build     /#products        06 products: emem.dev (live, free), geo.qa (private tenancy), eudr.dev and propcheck.dev (in testing)
-plan      /#plan            07 the plan: protocol shipped (the log, and since your last visit a consistency proof), payload in design (its trace rule run live on emem's test telescope trace, as signed and with one byte changed, and rebuilt in the browser), ground segment next, launch gated, not dated; alias /#mission
-join      /#build           08 build with us: encode your own data, read and try to break the code, sign at capture; free office hours, a person books; alias /#book
-open      /?s=<cid>         any sample, opened on the page (a globe pin, a card): it runs end to end, its picture drawn from bytes checked here
+## home (one page, read top to bottom, a story in seven scenes)
+see       /                 Ground truth, from orbit. The next source of truth for AI is in orbit; type @emem in ChatGPT or Claude; emem is also a connector in Microsoft Marketplace, Salesforce Agentforce, Dify, MuleSoft and the GitHub MCP Registry
+see       /#story           every copy drifts: one Keylong vegetation reading (0.4709, 25 Sep 2026) handed over eight ways; then the measurement: 254 of 276 corrupted handoffs acted on as plain text, 0 of 276 as an emem reference with a check; the poster
+check     /#today           so we built emem: one 2.02 GB scene, one 84-character signed reference, checkable in the browser; one spot on Gobind Sagar reservoir on three dates; then the planet grades AI: forecasts locked 1 Dec 2026, scored against what happens
+climb     /#ladder          where Vortx is and where it goes, rung 9 (orbit is the checker) at the top to rung 0 (the idea) at the bottom; rung 6 running in December 2026; each rung's proof folded under it; the vision closes the story
+try       /#try             type @emem in ChatGPT or Claude, or connect any MCP client; products: emem, geo.qa, eudr.dev, propcheck.dev
+meet      /#company         founders and supporters: Seraphim Space, NVIDIA Inception, AWS Activate
+join      /#build           work with us: AI labs, investors and partners, engineers; free office hours, a person books; aliases /#book /#join
 
 ## pages
+try       /lab/             the emem lab: the live demos that used to be the homepage (devices, samples, encode, try @emem); old links /?s=<cid> and /#how, /#agents, /#samples, /#start, /#plan forward here
 news      /press/           every release, upgrade and listing, dated; each date re-read live from the record that owns it; as data: /data/timeline.json
-watch     /press/#watch     the story on camera from the Seraphim Space pitch (Vimeo, 19 Jun 2025), in five chapters, each video dated by its platform
+watch     /press/#watch     the story on camera from the Seraphim Space pitch (Vimeo, 19 Jun 2025), in five chapters
 check     /proof/           every check, step by step: handoff, observers, token family, files, trust chain
-read      /emem/ the protocol · /geo-qa/ private tenancy · /eudr/ · /propcheck/ · /trust/ trust and security · /spatial-ai/ what spatial AI is · /research/ papers and models
+read      /emem/ the protocol · /geo-qa/ · /eudr/ · /propcheck/ · /trust/ trust and security · /spatial-ai/ · /research/ papers and models
+reach     /contact.html · /terms.html · /privacy.html · /refund.html · /shipping.html
 define    /prose/<cid26>.md the glossary: every term and verb on the site, one meaning each (its name is in llms.txt)

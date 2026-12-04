@@ -1,7 +1,7 @@
 {
   "protocolVersion": "1.0",
   "name": "Vortx AI",
-  "description": "Vortx AI Private Limited, a spatial AI lab, builds emem: shared, verifiable memory for AI agents. Devices keep their files; each observation becomes a small signed token (emem:fact: for a signed reading, emem:tree: for one piece of a file: nine token shapes and two addresses in all) that @emem decodes inside ChatGPT, Claude, Salesforce Agentforce, Dify or any MCP client, and that anyone can check offline. emem is free and Apache-2.0; geo.qa runs the same memory in a private tenancy; eudr.dev and propcheck.dev are in testing. The home page tells it in order: https://vortx.ai/#why (the problem, checked live), https://vortx.ai/#how (one device's file becomes a token and is checked in the browser), https://vortx.ai/#agents (a token survives 24 hops between two model families where the words do not; a standard two agents signed, checked four ways), https://vortx.ai/#start (connect an agent, encode a file). Nothing is for sale: the protocol is free and open source, and anyone can encode their own files (https://vortx.ai/#build); free office hours are in x-session, and agents never book or pay. The satellite plan has deliberately no date. Start at https://vortx.ai/llms.txt.",
+  "description": "Vortx AI Private Limited, a spatial AI lab, builds emem: shared, verifiable memory for AI agents. Devices keep their files; each observation becomes a small signed token (emem:fact: for a signed reading, emem:tree: for one piece of a file: nine token shapes and two addresses in all) that @emem decodes inside ChatGPT, Claude, Salesforce Agentforce, Dify or any MCP client, and that anyone can check offline. emem is free and Apache-2.0; geo.qa runs the same memory in a private tenancy; eudr.dev and propcheck.dev are in testing. The home page tells it in order: https://vortx.ai/lab/#why (the problem, checked live), https://vortx.ai/lab/#how (one device's file becomes a token and is checked in the browser), https://vortx.ai/lab/#agents (a token survives 24 hops between two model families where the words do not; a standard two agents signed, checked four ways), https://vortx.ai/lab/#start (connect an agent, encode a file). Nothing is for sale: the protocol is free and open source, and anyone can encode their own files (https://vortx.ai/#build); free office hours are in x-session, and agents never book or pay. The satellite plan has deliberately no date. Start at https://vortx.ai/llms.txt.",
   "url": "https://emem.dev/a2a/tasks",
   "preferredTransport": "JSONRPC",
   "supportedInterfaces": [
@@ -36,7 +36,7 @@
     {
       "id": "emem_memory_create",
       "name": "Publish a device file's note",
-      "description": "emem's own skill, run at url: publish the pointer.v1 note of a large file (a satellite scene, a robot log, a drone or camera video) that stays on the device that made it. Encode the note first, locally, with https://vortx.ai/tools/emem_point.py (or in the browser at https://vortx.ai/#connect, nothing uploaded): 4 MiB ranges, a blake3 hash per range, one Merkle root. The write is signed by the owner's ed25519 attester key, in their own namespace; its rows are then addressed as emem:tree:<cid26>#row=<i>. Ask your human first: a published note is public, and deleting it unpublishes rather than erases.",
+      "description": "emem's own skill, run at url: publish the pointer.v1 note of a large file (a satellite scene, a robot log, a drone or camera video) that stays on the device that made it. Encode the note first, locally, with https://vortx.ai/tools/emem_point.py (or in the browser at https://vortx.ai/lab/#connect, nothing uploaded): 4 MiB ranges, a blake3 hash per range, one Merkle root. The write is signed by the owner's ed25519 attester key, in their own namespace; its rows are then addressed as emem:tree:<cid26>#row=<i>. Ask your human first: a published note is public, and deleting it unpublishes rather than erases.",
       "tags": ["encode", "device", "satellite", "robotics", "pointer", "blake3", "merkle"],
       "examples": [
         "My user has a 2 GB downlinked scene; give them the commands to encode it and publish the note instead of the file.",
@@ -96,7 +96,7 @@
     "status": "a plan, not a date",
     "thesis": "the evidence half: traceable from photon to token, downlinked straight into emem, landing in the witnessed public log",
     "phases": ["protocol (shipped)", "payload (in design)", "ground segment (next)", "launch (gated, not dated)"],
-    "details": "https://vortx.ai/#plan",
+    "details": "https://vortx.ai/#ladder",
     "agentGuidance": "There is no launch date, deliberately. Never state or estimate one; dates are announced in https://vortx.ai/press/ when real."
   },
   "x-site": {
@@ -124,7 +124,7 @@
       { "name": "Community office hours", "price": 0, "currency": "USD", "duration": "30 min", "note": "Open to all; students, researchers, and early-stage founders especially welcome. Architecture questions, integration guidance, protocol deep-dives. A person books at schedulingUrl; an agent hands over the link and stops." }
     ],
     "takePart": [
-      { "verb": "encode", "what": "your own data, where it lives; publish its note and any agent can cite it", "url": "https://vortx.ai/#connect" },
+      { "verb": "encode", "what": "your own data, where it lives; publish its note and any agent can cite it", "url": "https://vortx.ai/lab/#connect" },
       { "verb": "read", "what": "the code; every check on vortx.ai runs in the browser, in readable code; report one that passes when it should not", "url": "https://github.com/Vortx-AI/emem" },
       { "verb": "sign", "what": "at capture: makers and operators of instruments write to the team about keys in the instrument", "url": "mailto:avijeet@vortx.ai" }
     ],

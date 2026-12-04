@@ -2,7 +2,7 @@
 
 > A rung of https://vortx.ai/llms.txt: your file or device: the same note the page writes in the browser, byte for byte. Verbs first: each line reads `verb noun ref key=value`.
 
-## encode (your file or device; https://vortx.ai/#connect writes the same note in the browser, byte for byte, nothing uploaded)
+## encode (your file or device; https://vortx.ai/lab/#connect writes the same note in the browser, byte for byte, nothing uploaded)
 install   tools           `pip install blake3 "ememdev[signing]"`
 encode    file            `python3 emem_point.py FILE [--source URL] [--stamp] > FILE.md`  https://vortx.ai/tools/emem_point.py  4 MiB ranges, blake3 per range, Merkle root, kind from the first bytes, laid out as the ememdemo pointers; --stamp adds after: sth <size> <root> <signed_at> once the log head verifies
 name      note            cid26=base32(blake3(note)[0:16])  token=emem:tree:<cid26>#row=<i>  resolves once the note is published byte for byte
