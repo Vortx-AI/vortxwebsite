@@ -47,6 +47,8 @@ h3 { font: 500 19px/1.35 var(--sans); }
 .top { position: sticky; top: 0; z-index: 5; background: rgba(13, 17, 23, 0.86); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(255, 255, 255, 0.06); }
 .top-in { display: flex; align-items: center; justify-content: space-between; height: 58px; }
 .brand { display: inline-flex; align-items: center; gap: 9px; color: var(--text); text-decoration: none; font: 500 17px var(--sans); }
+.brand picture { display: inline-flex; }
+.top .brand img { width: 28px; height: 28px; }
 .brand b { font-weight: 500; color: var(--muted); }
 .nav { display: flex; align-items: center; gap: 26px; }
 .nav a { color: var(--muted); text-decoration: none; font-size: 15px; }
