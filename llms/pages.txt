@@ -12,6 +12,7 @@ meet      /#company         founders and supporters: Seraphim Space, NVIDIA Ince
 join      /#build           work with us: AI labs, investors and partners, engineers; free office hours, a person books; aliases /#book /#join
 
 ## pages
+read      /research/rlvr/   the RLVR method: task, reward, seven steps, ways to game it and the control for each, replay and live, limits, dates
 try       /lab/             the emem lab: the live demos that used to be the homepage (devices, samples, encode, try @emem); old links /?s=<cid> and /#how, /#agents, /#samples, /#start, /#plan forward here
 news      /press/           every release, upgrade and listing, dated; each date re-read live from the record that owns it; as data: /data/timeline.json
 watch     /press/#watch     the story on camera from the Seraphim Space pitch (Vimeo, 19 Jun 2025), in five chapters

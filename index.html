@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr" data-words="njj3qbsmkzl2amub7vqfovnr7m" data-words-size="13504" data-llms-size="7824">
+<html lang="en" dir="ltr" data-words="njj3qbsmkzl2amub7vqfovnr7m" data-words-size="13504" data-llms-size="7971">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
@@ -222,20 +222,20 @@
           <li>Did it learn from its last miss?</li>
         </ul>
         <h3 class="sub reveal">The first task.</h3>
-        <div class="race reveal" role="img" aria-label="Average miss on 72-hour temperature forecasts at 32 places: persistence 1.81 °C, climatology 1.18 °C. AI models are sealed; first marks 10 December 2026.">
-          <div class="lane"><p class="who">Persistence<small>tomorrow looks like today</small></p><div class="track"><span class="bar slow"></span></div><p class="miss slow">1.81 °C off</p></div>
-          <div class="lane"><p class="who">Climatology<small>the usual for that date</small></p><div class="track"><span class="bar par"></span></div><p class="miss par">1.18 °C off</p></div>
+        <div class="race reveal" role="img" aria-label="Mean quantile score on 72-hour temperature forecasts at 32 places, in degrees Celsius, lower is better: persistence 1.81, climatology 1.18. AI models are sealed; first rewards 10 December 2026.">
+          <div class="lane"><p class="who">Persistence<small>tomorrow looks like today</small></p><div class="track"><span class="bar slow"></span></div><p class="miss slow">1.81 °C</p></div>
+          <div class="lane"><p class="who">Climatology<small>the usual for that date</small></p><div class="track"><span class="bar par"></span></div><p class="miss par">1.18 °C</p></div>
           <div class="lane ai"><p class="who">AI models<small>answers sealed 1 Dec</small></p><div class="track"><span class="bar sealed"></span></div><p class="miss" data-after="2026-12-10" data-then="Marked. See emem.dev">Marked 10 Dec</p></div>
         </div>
-        <p class="note reveal">Average miss on 72-hour temperature at 32 places, over 45,280 cases. Shorter wins. A model earns a reward only when it misses by less than climatology, and anyone can recompute the reward.</p>
+        <p class="note reveal">Mean quantile score on 72-hour temperature at 32 places, in °C, over 45,280 hindcast cases. Shorter wins. The reference, the better of persistence and climatology, gates the reward: beat it or earn nothing. <a href="/research/rlvr/">Read the method</a>.</p>
         <ol class="timeline reveal">
           <li class="past" data-d="2026-12-01"><span class="d">1 Dec</span><span class="c">Answers sealed</span></li>
           <li data-d="2026-12-07"><span class="d">7 Dec</span><span class="c">Data frozen</span></li>
           <li data-d="2026-12-10"><span class="d">10 Dec</span><span class="c">First rewards</span></li>
           <li data-d="2026-12-19"><span class="d">19 Dec</span><span class="c">Leak test published</span></li>
         </ol>
-        <p class="say reveal">Every reward leaves a trail anyone can re-run and challenge. Floods, crops, forests and reservoirs come next, from readings emem already signs.</p>
-        <p class="note reveal">Running now at <a href="https://emem.dev">emem.dev</a>.</p>
+        <p class="say reveal">RL learns to game any reward it can. So every forecast is sealed and time-stamped by DigiCert and Sectigo before the outcome exists, and every reward can be re-run from the bytes it cites. Floods, crops, forests and reservoirs come next.</p>
+        <p class="note reveal">Running now at <a href="https://emem.dev/rlvr">emem.dev</a>. The task, the reward, the controls and the limits: <a href="/research/rlvr/">the method note</a>.</p>
       </div>
     </section>
 
@@ -274,6 +274,7 @@
               <p class="here">We are here, December 2026</p>
               <h3>Rewards from reality</h3>
               <p>Answers sealed before the outcome, rewarded by what happened.</p>
+              <details><summary>Proof</summary><p>Deck era5-t2m-72h: 72-hour temperature at 32 places across five climate groups, outcome from ERA5, reward re-derivable by anyone. <a href="/research/rlvr/">The method note</a>.</p></details>
             </div>
             <span class="state">Running</span>
           </li>

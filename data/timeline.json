@@ -42,17 +42,17 @@
       "what": "72-hour temperature at 32 places; a reward only for beating climatology; first rewards 10 Dec, leak test 19 Dec",
       "card": [
         "72-hour 2 m temperature · 32 places",
-        "beat climatology: 1.18 °C off (persistence 1.81 °C)",
+        "reference: climatology, quantile score 1.18 °C (persistence 1.81 °C)",
         "sealed 1 Dec · rewards 10 Dec · leak test 19 Dec"
       ],
       "proof": [
         {
-          "t": "the bar to beat",
-          "u": "https://vortx.ai/#ladder"
+          "t": "the method",
+          "u": "https://vortx.ai/research/rlvr/"
         },
         {
-          "t": "running at emem.dev",
-          "u": "https://emem.dev"
+          "t": "the board",
+          "u": "https://emem.dev/scoreboard?tab=rlvr"
         }
       ]
     },
