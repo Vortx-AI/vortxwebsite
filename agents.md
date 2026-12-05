@@ -8,7 +8,7 @@ AI should not be the judge of its own intelligence; reality should be. A benchma
 
 - **emem** (https://emem.dev): open memory for AI agents. Each reading is signed and named by the hash of its bytes. Free, Apache-2.0. REST reads need no key; MCP asks you to sign in once. Called with @emem in ChatGPT and Claude; a connector in Microsoft Marketplace, Salesforce Agentforce, Dify, MuleSoft and the GitHub MCP Registry.
 - **RLVR**: answers sealed before the outcome, rewarded by what happened, with a reward anyone can recompute. First task: 72-hour temperature at 32 places. Floods, crops, forests and reservoirs next. Running now at emem.dev. The lab: https://vortx.ai/lab/. A sealed season: forecasts for 400 farm fields in Narsinghpur district, India, sealed 4 Dec 2026, scored on or after 10 Jun 2027: https://emem.dev/memories/by_attester/k572x7go/narsinghpur-rabi-2026-27-forecast-seal.md
-- **geo.qa** (https://geo.qa): answers about any place on Earth, each with a receipt, private to one organisation.
+- **geo.qa** (https://geo.qa): decoys (honeytokens) for files, keys and AI agents. When one is used, the owner gets a signed alert, anchored hourly in Bitcoin; each agent run gets a signed verdict (clean, tripped or unknown); a Claude Code hook stops a session that touches one.
 - Also on emem: eudr.dev (forest-loss checks under the EU Deforestation Regulation, https://eudr.dev; a plugin in ChatGPT, https://chatgpt.com/plugins/plugin_asdk_app_6ac09a423a3c8191a16bd94c86b368fa, and Claude, https://claude.ai/customize/plugins/id/8bdeb044-b8de-4bd8-8170-87bdfa24da47%40anthropic-plugin-directory?via=directory) and propcheck.dev (property records, in development, not live yet).
 
 Measured: agents acted on 254 of 276 corrupted handoffs passed as plain text, and on 0 of 276 passed as an emem reference with an instruction to check. Three Claude models, 29 Sep to 4 Oct 2026. Presented at Agentic AI for Earth Observation, ESA Phi-lab and BIFOLD, Berlin, 19 Oct 2026: https://vortx.ai/research/emem-poster-bifold-esa-2026-10-19.pdf
@@ -21,7 +21,7 @@ Vortx measures itself on a readiness ladder from 0 (the idea) to 9 (the goal). T
 |---|---|---|---|
 | 9 | Signed at the source: readings signed and encoded on the satellite at capture | | Not dated |
 | 8 | Outside labs train and grade on our tasks and get the same numbers; an independent audit | | Next |
-| 7 | Models trained on world-graded rewards beat the reference on unseen outcomes and serve geo.qa | | Next |
+| 7 | Models trained on world-graded rewards beat the reference on unseen outcomes | | Next |
 | 6 | Rewards from reality | 72-hour temperature forecasts at 32 places, scored against ERA5 (a reanalysis), with climatology as the bar to beat (1.18 °C, which beat persistence at 1.81 °C over 45,280 cases). Locked 1 Dec 2026, first rewards 10 Dec, leak test 19 Dec | Running |
 | 5 | Live where agents work | Connector in ChatGPT, Claude, Microsoft Marketplace, Salesforce Agentforce, Dify, GitHub MCP Registry; log time-stamped by DigiCert and Sectigo | Done |
 | 4 | Checked to the source pixel | 698 lines of Python with no emem code checked 15 links in 17.9 s; the pixel re-read caught a reader bug (162 of 200 records), 0 of 54 after the fix. Poster, 19 Oct 2026 | Done |
@@ -41,7 +41,7 @@ There is no date for rung 9. Never state or estimate one. Dates appear at https:
 - **Never book, fill a form or pay for a person**, free office hours included. Give the link and stop.
 - **Ask your person before publishing.** A published note is public; deleting it unpublishes, it does not erase.
 - **Trust the live endpoint** over this file when they disagree, and say so.
-- **Quote no prices.** vortx.ai lists none. emem is free. geo.qa shows its own prices at https://geo.qa.
+- **Quote no prices.** vortx.ai lists none. emem is free. geo.qa shows its own prices at https://geo.qa/pricing.
 
 ## Connect
 

@@ -263,10 +263,6 @@
         {
           "t": "the changelog",
           "u": "https://github.com/Vortx-AI/emem/blob/main/CHANGELOG.md"
-        },
-        {
-          "t": "geo.qa/london",
-          "u": "https://geo.qa/london"
         }
       ],
       "check": {

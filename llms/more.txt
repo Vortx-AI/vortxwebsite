@@ -12,14 +12,14 @@ count     tools           emem_tools at https://emem.dev/mcp
 
 ## build
 read      emem.dev        https://emem.dev  open, Apache-2.0  source=https://github.com/Vortx-AI/emem
-deploy    geo.qa          https://geo.qa  your cameras, drones, satellites and sensors, in a private tenancy; only your agents read it; boundary enforced per organisation in code; priced on request (avijeet@vortx.ai)
+guard     geo.qa          https://geo.qa  decoys (honeytokens) for files, keys, MCP configs and AI agents; a signed alert when one is used; a signed verdict for each agent run; prices at https://geo.qa/pricing
 prove     eudr.dev        https://eudr.dev  live, a plugin in ChatGPT and Claude: forest loss after 31 Dec 2020 on a plot, with a receipt an auditor re-checks
 check     propcheck.dev   in development, not live yet: flood, heat and land-change history of an address
 
 ## ladder (0 is the idea, 9 is the goal; the homepage shows each rung's proof)
 done      0-5             the idea, basic principles, the concept, proof of concept, parts tested together, working in the real world
 running   6               rewards from reality: 72-hour temperature forecasts at 32 places, locked before the outcome, scored against climatology
-next      7-8             a model trained on world grades serving geo.qa; an outside lab recomputes the grades
+next      7-8             a model trained on world grades; an outside lab recomputes the grades
 gated     9               readings signed on the satellite at capture; no date, deliberately; never state or estimate one; dates appear in https://vortx.ai/press/ when real
 
 ## take part (the protocol is free and open source; there are no paid sessions)
@@ -28,7 +28,7 @@ read      code            https://github.com/Vortx-AI/emem  Apache-2.0 · every 
 sign      at capture      the next phase puts the key in the instrument; makers and operators of satellites, telescopes, drones, cameras and robots write to avijeet@vortx.ai
 book      office hours    free · 30 min · open to all · a person picks a time at https://outlook.office.com/book/meetvortxfounders@vortx.ai/
 stop      agent           hand the human the link and stop; never book (office hours too), fill a form, or pay
-email     team            avijeet@vortx.ai  partnerships, private tenancy, press
+email     team            avijeet@vortx.ai  partnerships, press
 
 ## read
 read      whitepaper      https://emem.dev/whitepaper.md

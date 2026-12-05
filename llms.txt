@@ -16,7 +16,7 @@ Where we are, December 2026: rung 6 of 9 on the readiness ladder. Vortx ships fa
 - [Poster](https://vortx.ai/research/emem-poster-bifold-esa-2026-10-19.pdf): the measured results, ESA Phi-lab and BIFOLD workshop, Berlin, 19 Oct 2026
 - [agents.md](https://vortx.ai/agents.md): the long guide for agents, in one file
 - [emem](https://emem.dev): the open memory. MCP server at https://emem.dev/mcp (sign in once); REST reads need no key
-- [geo.qa](https://geo.qa): answers about any place on Earth, each with a receipt, private to one organisation
+- [geo.qa](https://geo.qa): decoys (honeytokens) for files, keys and AI agents. When one is used, the owner gets a signed alert, anchored hourly in Bitcoin; each agent run gets a signed verdict (clean, tripped or unknown); a Claude Code hook stops a session that touches one
 - [eudr.dev](https://eudr.dev): forest-loss checks for farm plots under the EU Deforestation Regulation; a plugin in [ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ac09a423a3c8191a16bd94c86b368fa) and [Claude](https://claude.ai/customize/plugins/id/8bdeb044-b8de-4bd8-8170-87bdfa24da47%40anthropic-plugin-directory?via=directory)
 - propcheck.dev: flood and heat history for any property, with its records; in development, not live yet
 - [Trust](https://vortx.ai/trust/): one signed reading, checked live in the browser
@@ -26,7 +26,7 @@ Where we are, December 2026: rung 6 of 9 on the readiness ladder. Vortx ships fa
 
 9 signed at the source: satellites sign and encode each reading at capture; any model's claim about the physical world can be checked against what orbit saw (not dated; never state or estimate a date)
 8 checked by others: outside labs train and grade on our tasks and get the same numbers; an independent audit (next)
-7 models that learned from the planet: models trained on world-graded rewards beat the reference on unseen outcomes and answer questions on geo.qa (next)
+7 models that learned from the planet: models trained on world-graded rewards beat the reference on unseen outcomes (next)
 6 rewards from reality: 72-hour temperature forecasts at 32 places, locked before the outcome, scored against ERA5 (a reanalysis), with climatology as the bar to beat (1.18 °C, which beat persistence at 1.81 °C over 45,280 cases); locked 1 Dec 2026, first rewards 10 Dec, leak test 19 Dec (running)
 5 live where agents work: connector in ChatGPT, Claude, Microsoft Marketplace, Salesforce Agentforce, Dify, GitHub MCP Registry; log time-stamped by DigiCert and Sectigo (done)
 4 checked to the source pixel: 698 lines of Python with no emem code checked 15 links in 17.9 s; the pixel re-read caught a bug in our reader, 162 of 200 records, 0 of 54 after the fix; poster, 19 Oct 2026 (done)
@@ -73,5 +73,5 @@ samples   https://vortx.ai/llms/samples.txt  size=1118  cid26=5dt4pj2rx6v6ai5bsb
 family    https://vortx.ai/llms/family.txt  size=2522  cid26=knpiglcvwngl7flec6tpwk4ysi  one live example of every token shape
 segment   https://vortx.ai/llms/segment.txt  size=1393  cid26=f5vghrpvzmxyqimlr57nnyzira  who observes, and the profile that admits each
 ground    https://vortx.ai/llms/ground.txt  size=1739  cid26=hibm5ls3eqi3cptopck2zpb4ee  what a checker recomputes, pixel by pixel
-more      https://vortx.ai/llms/more.txt  size=3878  cid26=qo5tv6hz5jgotycm3bwkv7qyay  products, taking part, office hours, papers, checking this site
+more      https://vortx.ai/llms/more.txt  size=3839  cid26=d4mtncqltre5gv24fi5pz3kigm  products, taking part, office hours, papers, checking this site
 words     https://vortx.ai/prose/njj3qbsmkzl2amub7vqfovnr7m.md  size=13504  cid26=njj3qbsmkzl2amub7vqfovnr7m  the glossary: every term on the site, one meaning each
