@@ -1,8 +1,8 @@
 {
   "schema": "vortx.site_manifest.v1",
-  "cid": "mqbmjokwqdqsmomdjxea33p337uwc7gjf4vf33pno3vmh6zccmma",
-  "commit": "331077cff3375c279d2039b1a1c6a8f341e863e4",
-  "generated_at": "2026-12-05T20:27:55Z",
+  "cid": "k5j3uglgu6j3vhwm7gexfp6lsysxv7y4nqkaohn46b3fuxb5jwha",
+  "commit": "7e66e5efeb18ecb62a8c165d2b1f08be27d65fbe",
+  "generated_at": "2026-12-18T20:46:09Z",
   "files": {
     ".nojekyll": {
       "blake3": "v4jutopv7gq2nicajxvdnxgjjgn4wjojvxarfn6mtkj4vza7gjra",
@@ -25,8 +25,8 @@
       "bytes": 8
     },
     "agents.md": {
-      "blake3": "z2vnae4i2oxkgmksx7gkh2pfcir337lql52d5fbtfwoo7e3aqpzq",
-      "bytes": 11077
+      "blake3": "2c5ejxxmvowxkgkfxwhzukztdj3izudyn5ibbgbbtr3vs545iwfa",
+      "bytes": 11019
     },
     "apple-touch-icon.png": {
       "blake3": "tmchv7hjynhrjydegkd3acu7oa3qh372hxubq42iwxv2zs3fy2pq",
@@ -693,8 +693,8 @@
       "bytes": 21746
     },
     "index.html": {
-      "blake3": "clt67h6u5o5xqztwx3bbjzdtdprdwqjtvzmgbh3b6us2xe4v7tta",
-      "bytes": 32341
+      "blake3": "knwddsjjciyc52xwe74y5imnu7ezhxqehxd5dvprooym3zpsfdpa",
+      "bytes": 32225
     },
     "js/encoder.js": {
       "blake3": "tcweuu5uyz56jzx2srkmwxn5sd2rshiievclo3murcxew3ebenla",
@@ -801,8 +801,8 @@
       "bytes": 1064
     },
     "press/index.html": {
-      "blake3": "pkgcnbwz36pu7gg2zxufle7nkycezq4pjcmmpwa4xoofkglgwfdq",
-      "bytes": 91018
+      "blake3": "6zupv6ab4wdcif45udl6p224t4pzulznthu5ctws42iwyxv6yx4a",
+      "bytes": 90960
     },
     "press/press.css": {
       "blake3": "j6j3vfpbowf6bngfssoyimykjgmdrukfoxdsj4d7kzhhzhroftaa",
